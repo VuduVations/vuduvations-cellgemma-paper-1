@@ -1,0 +1,1734 @@
+{
+  "schema": "vuduvations.mcos.alphafold_structural_archive.v1",
+  "generated_at_utc": "2026-12-07T18:35:38.858802+00:00",
+  "archive_sha256": "adc2fff6ae1c30cd0cd0d8c3259766cb4bb83d7a1c02b76b47ff87e72e0c1817",
+  "license_notice": "All 3D protein coordinates sourced from the Google DeepMind / EMBL-EBI AlphaFold Protein Structure Database under CC-BY-4.0 (commercial & open-science permissible).",
+  "epistemic_notice": "AlphaFold DB structures provide predicted 3D protein conformations and per-residue pLDDT confidence. High structural confidence indicates a folded domain suitable for docking evaluation, not proof that a CellGemma-flagged compound binds that protein directly.",
+  "summary": {
+    "total_proteins": 19,
+    "folded_druggable_candidates": 16,
+    "mixed_domain_partially_disordered": 1,
+    "intrinsically_disordered_blocked_from_docking": 2,
+    "docking_eligible_count": 17
+  },
+  "proteins": [
+    {
+      "gene": "FNDC3B",
+      "cohort": "Core Tier-1 Oncology (A549/PANC-1)",
+      "pilot_role": "Metastasis / EMT scaffold (Vaborbactam, Cephalothin, Praziquantel)",
+      "uniprot_accession": "Q53EP0",
+      "uniprot_id": "FND3B_HUMAN",
+      "protein_name": "Fibronectin type III domain-containing protein 3B",
+      "sequence_length": 1204,
+      "subcellular_locations": [
+        "Membrane"
+      ],
+      "experimental_pdb_count": 0,
+      "experimental_pdb_examples": [],
+      "alphafold_entry_id": "AF-Q53EP0-F1",
+      "alphafold_model_version": 6,
+      "alphafold_global_metric_plddt": 75.38,
+      "alphafold_pdb_url": "https://alphafold.ebi.ac.uk/files/AF-Q53EP0-F1-model_v6.pdb",
+      "alphafold_cif_url": "https://alphafold.ebi.ac.uk/files/AF-Q53EP0-F1-model_v6.cif",
+      "alphafold_license": "CC-BY-4.0 (Google DeepMind & EMBL-EBI AlphaFold Protein Structure Database)",
+      "pdb_file_bytes": 767393,
+      "pdb_sha256": "81fb2107ac73d89abca9650bc55174248093ba392ece42725ffa03b51394c8a5",
+      "atom_count": 9332,
+      "residue_count_in_pdb": 1204,
+      "mean_plddt": 75.4,
+      "pct_very_high_plddt_90plus": 39.2,
+      "pct_confident_plddt_70_90": 30.4,
+      "pct_confident_plus_70plus": 69.6,
+      "pct_low_plddt_50_70": 9.1,
+      "pct_disordered_plddt_lt50": 21.3,
+      "confident_residue_count": 838,
+      "confident_residue_span": [
+        265,
+        1202
+      ],
+      "radius_of_gyration_angstrom": 103.41,
+      "core_bounding_box": {
+        "center": [
+          -19.34,
+          2.25,
+          4.25
+        ],
+        "min": [
+          -146.87,
+          -42.08,
+          -135.44
+        ],
+        "max": [
+          68.46,
+          72.41,
+          127.19
+        ],
+        "size": [
+          215.33,
+          114.49,
+          262.63
+        ]
+      },
+      "structural_gate_status": "FOLDED_DRUGGABLE_CANDIDATE",
+      "structural_gate_reason": "Well-folded 3D domain (69.6% residues pLDDT >= 70; mean 75.4). Eligible for Option 2 local 3D ligand docking & Option 3 co-folding.",
+      "docking_eligible": true,
+      "docking_runs": [
+        {
+          "drug": "Vaborbactam",
+          "category": "Flagship A549 (5/5) & PANC-1 (3/5) Target",
+          "status": "DOCKED",
+          "best_affinity_kcal_mol": -2.06,
+          "n_contacts_4a": 4,
+          "contact_residues": [
+            "ASP613 (3.2Å)",
+            "LEU642 (3.3Å)",
+            "LYS644 (3.5Å)",
+            "THR641 (3.9Å)"
+          ],
+          "interpretation": "Weak direct rigid-pocket fit (favors upstream/indirect pathway hypothesis) (-2.06 kcal/mol) on AlphaFold human FNDC3B. [Boron mapped to C surrogate for rigid Vina; native B evaluated in Option 3 Boltz]"
+        }
+      ],
+      "boltz_runs": []
+    },
+    {
+      "gene": "SERPINE1",
+      "cohort": "Core Tier-1 Oncology (A549/PANC-1/HS-578T)",
+      "pilot_role": "PAI-1 extracellular invasion & fibrosis driver (Vaborbactam, Cephalothin)",
+      "uniprot_accession": "P05121",
+      "uniprot_id": "PAI1_HUMAN",
+      "protein_name": "Plasminogen activator inhibitor 1",
+      "sequence_length": 402,
+      "subcellular_locations": [
+        "Secreted"
+      ],
+      "experimental_pdb_count": 29,
+      "experimental_pdb_examples": [
+        "1A7C",
+        "1B3K",
+        "1C5G",
+        "1DB2",
+        "1DVM",
+        "1DVN"
+      ],
+      "alphafold_entry_id": "AF-P05121-F1",
+      "alphafold_model_version": 6,
+      "alphafold_global_metric_plddt": 88.88,
+      "alphafold_pdb_url": "https://alphafold.ebi.ac.uk/files/AF-P05121-F1-model_v6.pdb",
+      "alphafold_cif_url": "https://alphafold.ebi.ac.uk/files/AF-P05121-F1-model_v6.cif",
+      "alphafold_license": "CC-BY-4.0 (Google DeepMind & EMBL-EBI AlphaFold Protein Structure Database)",
+      "pdb_file_bytes": 263330,
+      "pdb_sha256": "751a02d2349abbcd425536b0f30383f9bc853b81dcfa271fa6c90ce586a3811d",
+      "atom_count": 3171,
+      "residue_count_in_pdb": 402,
+      "mean_plddt": 88.9,
+      "pct_very_high_plddt_90plus": 80.3,
+      "pct_confident_plddt_70_90": 8.7,
+      "pct_confident_plus_70plus": 89.1,
+      "pct_low_plddt_50_70": 2.5,
+      "pct_disordered_plddt_lt50": 8.5,
+      "confident_residue_count": 358,
+      "confident_residue_span": [
+        28,
+        402
+      ],
+      "radius_of_gyration_angstrom": 20.9,
+      "core_bounding_box": {
+        "center": [
+          -0.84,
+          -0.61,
+          1.24
+        ],
+        "min": [
+          -28.07,
+          -19.04,
+          -27.45
+        ],
+        "max": [
+          26.9,
+          24.13,
+          29.06
+        ],
+        "size": [
+          54.97,
+          43.17,
+          56.51
+        ]
+      },
+      "structural_gate_status": "FOLDED_DRUGGABLE_CANDIDATE",
+      "structural_gate_reason": "Well-folded 3D domain (89.1% residues pLDDT >= 70; mean 88.9). Eligible for Option 2 local 3D ligand docking & Option 3 co-folding.",
+      "docking_eligible": true,
+      "docking_runs": [
+        {
+          "drug": "Cephalothin",
+          "category": "Graduated TNBC Breast (HS-578T · 3/3 expressing)",
+          "status": "DOCKED",
+          "best_affinity_kcal_mol": -6.13,
+          "n_contacts_4a": 12,
+          "contact_residues": [
+            "TYR102 (2.8Å)",
+            "THR116 (2.8Å)",
+            "PHE140 (3.1Å)",
+            "THR117 (3.2Å)",
+            "MET68 (3.2Å)",
+            "ASP118 (3.2Å)",
+            "LEU98 (3.3Å)",
+            "HIS166 (3.5Å)"
+          ],
+          "interpretation": "Moderate surface/cleft complementarity (-6.13 kcal/mol) on AlphaFold human SERPINE1."
+        },
+        {
+          "drug": "Vaborbactam",
+          "category": "Graduated A549/PANC-1 Invasion Target (4/5 A549)",
+          "status": "DOCKED",
+          "best_affinity_kcal_mol": -6.77,
+          "n_contacts_4a": 10,
+          "contact_residues": [
+            "PHE140 (3.0Å)",
+            "TYR60 (3.1Å)",
+            "LEU98 (3.1Å)",
+            "SER64 (3.1Å)",
+            "ARG99 (3.1Å)",
+            "ARG141 (3.2Å)",
+            "TYR102 (3.4Å)",
+            "LYS103 (3.7Å)"
+          ],
+          "interpretation": "Moderate surface/cleft complementarity (-6.77 kcal/mol) on AlphaFold human SERPINE1. [Boron mapped to C surrogate for rigid Vina; native B evaluated in Option 3 Boltz]"
+        }
+      ],
+      "boltz_runs": [
+        {
+          "drug": "Vaborbactam",
+          "category": "Graduated A549/PANC-1 Invasion Target (Native Boron Co-Fold)",
+          "status": "COFOLDED",
+          "confidence_score": 0.8527,
+          "ptm": 0.8973,
+          "iptm": 0.7947,
+          "ligand_iptm": 0.7947,
+          "complex_plddt": 0.8672,
+          "affinity_pred_value": null,
+          "affinity_probability_binary": null,
+          "runtime_seconds": null,
+          "interpretation": "Moderate-to-high 3D interface confidence (ipTM=0.795) for Vaborbactam x human SERPINE1."
+        }
+      ]
+    },
+    {
+      "gene": "PDE4D",
+      "cohort": "Core Tier-1 Oncology (NCI-H460)",
+      "pilot_role": "cAMP phosphodiesterase survival driver (Pentazocine, Vaborbactam, Praziquantel)",
+      "uniprot_accession": "Q08499",
+      "uniprot_id": "PDE4D_HUMAN",
+      "protein_name": "3',5'-cyclic-AMP phosphodiesterase 4D",
+      "sequence_length": 809,
+      "subcellular_locations": [
+        "Apical cell membrane",
+        "Cytoplasm",
+        "Membrane",
+        "Cytoplasm, cytoskeleton"
+      ],
+      "experimental_pdb_count": 122,
+      "experimental_pdb_examples": [
+        "1E9K",
+        "1MKD",
+        "1OYN",
+        "1PTW",
+        "1Q9M",
+        "1TB7"
+      ],
+      "alphafold_entry_id": "AF-Q08499-F1",
+      "alphafold_model_version": 6,
+      "alphafold_global_metric_plddt": 67.44,
+      "alphafold_pdb_url": "https://alphafold.ebi.ac.uk/files/AF-Q08499-F1-model_v6.pdb",
+      "alphafold_cif_url": "https://alphafold.ebi.ac.uk/files/AF-Q08499-F1-model_v6.cif",
+      "alphafold_license": "CC-BY-4.0 (Google DeepMind & EMBL-EBI AlphaFold Protein Structure Database)",
+      "pdb_file_bytes": 527471,
+      "pdb_sha256": "b0c06c76e458e9e4dcafb11db99ee185d99414c999541e171f2debbd72fa286b",
+      "atom_count": 6400,
+      "residue_count_in_pdb": 809,
+      "mean_plddt": 67.44,
+      "pct_very_high_plddt_90plus": 38.3,
+      "pct_confident_plddt_70_90": 14.2,
+      "pct_confident_plus_70plus": 52.5,
+      "pct_low_plddt_50_70": 7.2,
+      "pct_disordered_plddt_lt50": 40.3,
+      "confident_residue_count": 425,
+      "confident_residue_span": [
+        77,
+        714
+      ],
+      "radius_of_gyration_angstrom": 25.9,
+      "core_bounding_box": {
+        "center": [
+          -2.24,
+          3.9,
+          -3.42
+        ],
+        "min": [
+          -44.98,
+          -27.7,
+          -33.08
+        ],
+        "max": [
+          52.46,
+          44.34,
+          20.68
+        ],
+        "size": [
+          97.44,
+          72.04,
+          53.76
+        ]
+      },
+      "structural_gate_status": "MIXED_DOMAIN_PARTIALLY_DISORDERED",
+      "structural_gate_reason": "Structured core (425 residues pLDDT >= 70, 52.5%) with flexible/disordered tails (40.3% pLDDT < 50). Eligible for ordered-domain docking only; flag disordered loops.",
+      "docking_eligible": true,
+      "docking_runs": [
+        {
+          "drug": "Pentazocine",
+          "category": "Graduated NCI-H460 Lung (5/5 PDE4D)",
+          "status": "DOCKED",
+          "best_affinity_kcal_mol": -8.74,
+          "n_contacts_4a": 11,
+          "contact_residues": [
+            "GLN671 (2.8Å)",
+            "TYR461 (3.3Å)",
+            "PHE642 (3.5Å)",
+            "HIS462 (3.6Å)",
+            "PHE674 (3.7Å)",
+            "ILE638 (3.7Å)",
+            "ASN623 (3.7Å)",
+            "ASP620 (3.7Å)"
+          ],
+          "interpretation": "Strong in-silico pocket fit (-8.74 kcal/mol) on AlphaFold human PDE4D."
+        },
+        {
+          "drug": "Vaborbactam",
+          "category": "Graduated NCI-H460 Lung (4/5 PDE4D)",
+          "status": "DOCKED",
+          "best_affinity_kcal_mol": -6.68,
+          "n_contacts_4a": 14,
+          "contact_residues": [
+            "HIS462 (3.4Å)",
+            "ILE638 (3.4Å)",
+            "LEU621 (3.5Å)",
+            "ASN623 (3.5Å)",
+            "GLN671 (3.5Å)",
+            "PHE674 (3.6Å)",
+            "ASP620 (3.6Å)",
+            "PRO624 (3.6Å)"
+          ],
+          "interpretation": "Moderate surface/cleft complementarity (-6.68 kcal/mol) on AlphaFold human PDE4D. [Boron mapped to C surrogate for rigid Vina; native B evaluated in Option 3 Boltz]"
+        },
+        {
+          "drug": "Praziquantel",
+          "category": "Graduated NCI-H460 Lung (3/5 PDE4D)",
+          "status": "DOCKED",
+          "best_affinity_kcal_mol": -8.72,
+          "n_contacts_4a": 9,
+          "contact_residues": [
+            "PHE642 (3.4Å)",
+            "HIS462 (3.4Å)",
+            "ILE638 (3.6Å)",
+            "GLN671 (3.6Å)",
+            "ASN623 (3.6Å)",
+            "PHE674 (3.7Å)",
+            "MET575 (3.7Å)",
+            "MET659 (3.8Å)"
+          ],
+          "interpretation": "Strong in-silico pocket fit (-8.72 kcal/mol) on AlphaFold human PDE4D."
+        }
+      ],
+      "boltz_runs": [
+        {
+          "drug": "Pentazocine",
+          "category": "Graduated NCI-H460 Lung (5/5 PDE4D · Option 2 #1 -8.74)",
+          "status": "COFOLDED",
+          "confidence_score": 0.9235,
+          "ptm": 0.9429,
+          "iptm": 0.972,
+          "ligand_iptm": 0.972,
+          "complex_plddt": 0.9114,
+          "affinity_pred_value": null,
+          "affinity_probability_binary": null,
+          "runtime_seconds": null,
+          "interpretation": "High-confidence 3D protein-ligand interface (ipTM=0.972) for Pentazocine x human PDE4D."
+        },
+        {
+          "drug": "Praziquantel",
+          "category": "Graduated NCI-H460 Lung (3/5 PDE4D · Option 2 #2 -8.72)",
+          "status": "COFOLDED",
+          "confidence_score": 0.9082,
+          "ptm": 0.9417,
+          "iptm": 0.9404,
+          "ligand_iptm": 0.9404,
+          "complex_plddt": 0.9001,
+          "affinity_pred_value": null,
+          "affinity_probability_binary": null,
+          "runtime_seconds": null,
+          "interpretation": "High-confidence 3D protein-ligand interface (ipTM=0.940) for Praziquantel x human PDE4D."
+        },
+        {
+          "drug": "Vaborbactam",
+          "category": "Graduated NCI-H460 Lung (4/5 PDE4D · Native Boron Co-Fold)",
+          "status": "COFOLDED",
+          "confidence_score": 0.9189,
+          "ptm": 0.9416,
+          "iptm": 0.9512,
+          "ligand_iptm": 0.9512,
+          "complex_plddt": 0.9108,
+          "affinity_pred_value": null,
+          "affinity_probability_binary": null,
+          "runtime_seconds": null,
+          "interpretation": "High-confidence 3D protein-ligand interface (ipTM=0.951) for Vaborbactam x human PDE4D."
+        }
+      ]
+    },
+    {
+      "gene": "KYNU",
+      "cohort": "Core Multi-Target Oncology",
+      "pilot_role": "Kynureninase tryptophan-immune pathway enzyme",
+      "uniprot_accession": "Q16719",
+      "uniprot_id": "KYNU_HUMAN",
+      "protein_name": "Kynureninase",
+      "sequence_length": 465,
+      "subcellular_locations": [
+        "Cytoplasm, cytosol"
+      ],
+      "experimental_pdb_count": 3,
+      "experimental_pdb_examples": [
+        "2HZP",
+        "3E9K",
+        "7S3V"
+      ],
+      "alphafold_entry_id": "AF-Q16719-F1",
+      "alphafold_model_version": 6,
+      "alphafold_global_metric_plddt": 95.44,
+      "alphafold_pdb_url": "https://alphafold.ebi.ac.uk/files/AF-Q16719-F1-model_v6.pdb",
+      "alphafold_cif_url": "https://alphafold.ebi.ac.uk/files/AF-Q16719-F1-model_v6.cif",
+      "alphafold_license": "CC-BY-4.0 (Google DeepMind & EMBL-EBI AlphaFold Protein Structure Database)",
+      "pdb_file_bytes": 305612,
+      "pdb_sha256": "23b61b15ecdab19e43e23da1de5e4dce737c2fe2923adc83e914cd7721d51ac2",
+      "atom_count": 3689,
+      "residue_count_in_pdb": 465,
+      "mean_plddt": 95.43,
+      "pct_very_high_plddt_90plus": 92.5,
+      "pct_confident_plddt_70_90": 4.1,
+      "pct_confident_plus_70plus": 96.6,
+      "pct_low_plddt_50_70": 2.4,
+      "pct_disordered_plddt_lt50": 1.1,
+      "confident_residue_count": 449,
+      "confident_residue_span": [
+        7,
+        461
+      ],
+      "radius_of_gyration_angstrom": 23.02,
+      "core_bounding_box": {
+        "center": [
+          0.6,
+          0.03,
+          1.04
+        ],
+        "min": [
+          -33.5,
+          -30.24,
+          -33.08
+        ],
+        "max": [
+          31.43,
+          21.11,
+          31.25
+        ],
+        "size": [
+          64.93,
+          51.35,
+          64.33
+        ]
+      },
+      "structural_gate_status": "FOLDED_DRUGGABLE_CANDIDATE",
+      "structural_gate_reason": "Well-folded 3D domain (96.6% residues pLDDT >= 70; mean 95.4). Eligible for Option 2 local 3D ligand docking & Option 3 co-folding.",
+      "docking_eligible": true,
+      "docking_runs": [],
+      "boltz_runs": []
+    },
+    {
+      "gene": "IGFBP4",
+      "cohort": "Core Multi-Target Oncology",
+      "pilot_role": "IGF signaling modulator",
+      "uniprot_accession": "P22692",
+      "uniprot_id": "IBP4_HUMAN",
+      "protein_name": "Insulin-like growth factor-binding protein 4",
+      "sequence_length": 258,
+      "subcellular_locations": [
+        "Secreted"
+      ],
+      "experimental_pdb_count": 4,
+      "experimental_pdb_examples": [
+        "1WQJ",
+        "2DSP",
+        "2DSQ",
+        "2DSR"
+      ],
+      "alphafold_entry_id": "AF-P22692-F1",
+      "alphafold_model_version": 6,
+      "alphafold_global_metric_plddt": 77.25,
+      "alphafold_pdb_url": "https://alphafold.ebi.ac.uk/files/AF-P22692-F1-model_v6.pdb",
+      "alphafold_cif_url": "https://alphafold.ebi.ac.uk/files/AF-P22692-F1-model_v6.cif",
+      "alphafold_license": "CC-BY-4.0 (Google DeepMind & EMBL-EBI AlphaFold Protein Structure Database)",
+      "pdb_file_bytes": 162809,
+      "pdb_sha256": "f3e76819bfc6f3da34477ad5a463042d2a065a2b857fea9781c4c5d02e30cfa1",
+      "atom_count": 1941,
+      "residue_count_in_pdb": 258,
+      "mean_plddt": 77.26,
+      "pct_very_high_plddt_90plus": 36.8,
+      "pct_confident_plddt_70_90": 31.0,
+      "pct_confident_plus_70plus": 67.8,
+      "pct_low_plddt_50_70": 20.2,
+      "pct_disordered_plddt_lt50": 12.0,
+      "confident_residue_count": 175,
+      "confident_residue_span": [
+        23,
+        249
+      ],
+      "radius_of_gyration_angstrom": 21.5,
+      "core_bounding_box": {
+        "center": [
+          -1.77,
+          -0.27,
+          -3.07
+        ],
+        "min": [
+          -24.9,
+          -29.79,
+          -28.39
+        ],
+        "max": [
+          25.2,
+          26.21,
+          20.2
+        ],
+        "size": [
+          50.1,
+          56.0,
+          48.59
+        ]
+      },
+      "structural_gate_status": "FOLDED_DRUGGABLE_CANDIDATE",
+      "structural_gate_reason": "Well-folded 3D domain (67.8% residues pLDDT >= 70; mean 77.3). Eligible for Option 2 local 3D ligand docking & Option 3 co-folding.",
+      "docking_eligible": true,
+      "docking_runs": [],
+      "boltz_runs": []
+    },
+    {
+      "gene": "VCL",
+      "cohort": "Core MCOS Safety / Cytoskeletal Gate",
+      "pilot_role": "Vinculin focal-adhesion structural integrity marker",
+      "uniprot_accession": "P18206",
+      "uniprot_id": "VINC_HUMAN",
+      "protein_name": "Vinculin",
+      "sequence_length": 1134,
+      "subcellular_locations": [
+        "Cell membrane",
+        "Cell junction, adherens junction",
+        "Cell junction, focal adhesion",
+        "Cytoplasm, cytoskeleton"
+      ],
+      "experimental_pdb_count": 37,
+      "experimental_pdb_examples": [
+        "1RKC",
+        "1RKE",
+        "1SYQ",
+        "1TR2",
+        "1YDI",
+        "2GWW"
+      ],
+      "alphafold_entry_id": "AF-P18206-F1",
+      "alphafold_model_version": 6,
+      "alphafold_global_metric_plddt": 86.56,
+      "alphafold_pdb_url": "https://alphafold.ebi.ac.uk/files/AF-P18206-F1-model_v6.pdb",
+      "alphafold_cif_url": "https://alphafold.ebi.ac.uk/files/AF-P18206-F1-model_v6.cif",
+      "alphafold_license": "CC-BY-4.0 (Google DeepMind & EMBL-EBI AlphaFold Protein Structure Database)",
+      "pdb_file_bytes": 712799,
+      "pdb_sha256": "fe6e28e2a6c14a897a41496e84c655526b5a0148ce4e923a80f562153c5cce9a",
+      "atom_count": 8664,
+      "residue_count_in_pdb": 1134,
+      "mean_plddt": 86.59,
+      "pct_very_high_plddt_90plus": 63.4,
+      "pct_confident_plddt_70_90": 25.4,
+      "pct_confident_plus_70plus": 88.8,
+      "pct_low_plddt_50_70": 6.3,
+      "pct_disordered_plddt_lt50": 4.9,
+      "confident_residue_count": 1007,
+      "confident_residue_span": [
+        2,
+        1133
+      ],
+      "radius_of_gyration_angstrom": 33.2,
+      "core_bounding_box": {
+        "center": [
+          -5.13,
+          0.42,
+          -4.46
+        ],
+        "min": [
+          -50.97,
+          -36.03,
+          -56.58
+        ],
+        "max": [
+          38.49,
+          57.75,
+          39.65
+        ],
+        "size": [
+          89.46,
+          93.78,
+          96.23
+        ]
+      },
+      "structural_gate_status": "FOLDED_DRUGGABLE_CANDIDATE",
+      "structural_gate_reason": "Well-folded 3D domain (88.8% residues pLDDT >= 70; mean 86.6). Eligible for Option 2 local 3D ligand docking & Option 3 co-folding.",
+      "docking_eligible": true,
+      "docking_runs": [],
+      "boltz_runs": []
+    },
+    {
+      "gene": "ICAM1",
+      "cohort": "Core MCOS Safety / Stress Gate",
+      "pilot_role": "Inflammatory adhesion / cellular stress marker",
+      "uniprot_accession": "P05362",
+      "uniprot_id": "ICAM1_HUMAN",
+      "protein_name": "Intercellular adhesion molecule 1",
+      "sequence_length": 532,
+      "subcellular_locations": [
+        "Cell membrane"
+      ],
+      "experimental_pdb_count": 14,
+      "experimental_pdb_examples": [
+        "1D3E",
+        "1D3I",
+        "1D3L",
+        "1IAM",
+        "1IC1",
+        "1MQ8"
+      ],
+      "alphafold_entry_id": "AF-P05362-F1",
+      "alphafold_model_version": 6,
+      "alphafold_global_metric_plddt": 88.44,
+      "alphafold_pdb_url": "https://alphafold.ebi.ac.uk/files/AF-P05362-F1-model_v6.pdb",
+      "alphafold_cif_url": "https://alphafold.ebi.ac.uk/files/AF-P05362-F1-model_v6.cif",
+      "alphafold_license": "CC-BY-4.0 (Google DeepMind & EMBL-EBI AlphaFold Protein Structure Database)",
+      "pdb_file_bytes": 336149,
+      "pdb_sha256": "068aed8110abc9238fd1b399a9bb2942f59e55d1496fda1fe528a1bf79da11ec",
+      "atom_count": 4060,
+      "residue_count_in_pdb": 532,
+      "mean_plddt": 88.42,
+      "pct_very_high_plddt_90plus": 74.8,
+      "pct_confident_plddt_70_90": 14.1,
+      "pct_confident_plus_70plus": 88.9,
+      "pct_low_plddt_50_70": 4.9,
+      "pct_disordered_plddt_lt50": 6.2,
+      "confident_residue_count": 473,
+      "confident_residue_span": [
+        28,
+        508
+      ],
+      "radius_of_gyration_angstrom": 61.72,
+      "core_bounding_box": {
+        "center": [
+          -1.92,
+          -0.18,
+          -9.94
+        ],
+        "min": [
+          -80.09,
+          -35.04,
+          -103.46
+        ],
+        "max": [
+          89.11,
+          25.65,
+          64.75
+        ],
+        "size": [
+          169.2,
+          60.69,
+          168.21
+        ]
+      },
+      "structural_gate_status": "FOLDED_DRUGGABLE_CANDIDATE",
+      "structural_gate_reason": "Well-folded 3D domain (88.9% residues pLDDT >= 70; mean 88.4). Eligible for Option 2 local 3D ligand docking & Option 3 co-folding.",
+      "docking_eligible": true,
+      "docking_runs": [],
+      "boltz_runs": []
+    },
+    {
+      "gene": "HSP90AB1",
+      "cohort": "Core Chaperone Oncology",
+      "pilot_role": "Heat-shock protein 90-beta folding chaperone (Cephalothin)",
+      "uniprot_accession": "P08238",
+      "uniprot_id": "HS90B_HUMAN",
+      "protein_name": "Heat shock protein HSP 90-beta",
+      "sequence_length": 724,
+      "subcellular_locations": [
+        "Cytoplasm",
+        "Melanosome",
+        "Nucleus",
+        "Secreted"
+      ],
+      "experimental_pdb_count": 32,
+      "experimental_pdb_examples": [
+        "1QZ2",
+        "1UYM",
+        "2L6J",
+        "3FWV",
+        "3NMQ",
+        "3PRY"
+      ],
+      "alphafold_entry_id": "AF-P08238-F1",
+      "alphafold_model_version": 6,
+      "alphafold_global_metric_plddt": 84.31,
+      "alphafold_pdb_url": "https://alphafold.ebi.ac.uk/files/AF-P08238-F1-model_v6.pdb",
+      "alphafold_cif_url": "https://alphafold.ebi.ac.uk/files/AF-P08238-F1-model_v6.cif",
+      "alphafold_license": "CC-BY-4.0 (Google DeepMind & EMBL-EBI AlphaFold Protein Structure Database)",
+      "pdb_file_bytes": 482192,
+      "pdb_sha256": "75c815860d364b78595fe99dc44398357733e279ea386beca9164c66004c84ff",
+      "atom_count": 5848,
+      "residue_count_in_pdb": 724,
+      "mean_plddt": 84.34,
+      "pct_very_high_plddt_90plus": 56.8,
+      "pct_confident_plddt_70_90": 26.9,
+      "pct_confident_plus_70plus": 83.7,
+      "pct_low_plddt_50_70": 7.6,
+      "pct_disordered_plddt_lt50": 8.7,
+      "confident_residue_count": 606,
+      "confident_residue_span": [
+        12,
+        690
+      ],
+      "radius_of_gyration_angstrom": 36.94,
+      "core_bounding_box": {
+        "center": [
+          -3.56,
+          3.69,
+          -2.6
+        ],
+        "min": [
+          -51.07,
+          -22.35,
+          -48.29
+        ],
+        "max": [
+          45.6,
+          52.8,
+          58.51
+        ],
+        "size": [
+          96.67,
+          75.15,
+          106.8
+        ]
+      },
+      "structural_gate_status": "FOLDED_DRUGGABLE_CANDIDATE",
+      "structural_gate_reason": "Well-folded 3D domain (83.7% residues pLDDT >= 70; mean 84.3). Eligible for Option 2 local 3D ligand docking & Option 3 co-folding.",
+      "docking_eligible": true,
+      "docking_runs": [],
+      "boltz_runs": []
+    },
+    {
+      "gene": "RICTOR",
+      "cohort": "Core mTORC2 Oncology",
+      "pilot_role": "mTORC2 complex subunit (Vaborbactam, Cephalothin)",
+      "uniprot_accession": "Q6R327",
+      "uniprot_id": "RICTR_HUMAN",
+      "protein_name": "Rapamycin-insensitive companion of mTOR",
+      "sequence_length": 1708,
+      "subcellular_locations": [
+        "Cell membrane",
+        "Endoplasmic reticulum membrane",
+        "Lysosome membrane"
+      ],
+      "experimental_pdb_count": 16,
+      "experimental_pdb_examples": [
+        "5ZCS",
+        "6ZWM",
+        "6ZWO",
+        "7PE7",
+        "7PE8",
+        "7PE9"
+      ],
+      "alphafold_entry_id": "AF-Q6R327-F1",
+      "alphafold_model_version": 6,
+      "alphafold_global_metric_plddt": 65.94,
+      "alphafold_pdb_url": "https://alphafold.ebi.ac.uk/files/AF-Q6R327-F1-model_v6.pdb",
+      "alphafold_cif_url": "https://alphafold.ebi.ac.uk/files/AF-Q6R327-F1-model_v6.cif",
+      "alphafold_license": "CC-BY-4.0 (Google DeepMind & EMBL-EBI AlphaFold Protein Structure Database)",
+      "pdb_file_bytes": 1108484,
+      "pdb_sha256": "1c414ed7c77f96d89fcb563b581964b13b3ac8bf8de951cd239bece424bbad36",
+      "atom_count": 13504,
+      "residue_count_in_pdb": 1708,
+      "mean_plddt": 65.96,
+      "pct_very_high_plddt_90plus": 26.8,
+      "pct_confident_plddt_70_90": 33.1,
+      "pct_confident_plus_70plus": 59.8,
+      "pct_low_plddt_50_70": 4.4,
+      "pct_disordered_plddt_lt50": 35.8,
+      "confident_residue_count": 1022,
+      "confident_residue_span": [
+        26,
+        1694
+      ],
+      "radius_of_gyration_angstrom": 36.83,
+      "core_bounding_box": {
+        "center": [
+          1.25,
+          -0.27,
+          1.92
+        ],
+        "min": [
+          -41.26,
+          -37.86,
+          -40.57
+        ],
+        "max": [
+          57.17,
+          40.23,
+          60.64
+        ],
+        "size": [
+          98.43,
+          78.09,
+          101.21
+        ]
+      },
+      "structural_gate_status": "FOLDED_DRUGGABLE_CANDIDATE",
+      "structural_gate_reason": "Well-folded 3D domain (59.8% residues pLDDT >= 70; mean 66.0). Eligible for Option 2 local 3D ligand docking & Option 3 co-folding.",
+      "docking_eligible": true,
+      "docking_runs": [],
+      "boltz_runs": []
+    },
+    {
+      "gene": "FTH1",
+      "cohort": "Core Ferroptosis / Iron Oncology",
+      "pilot_role": "Ferritin heavy chain iron storage (Vaborbactam, Praziquantel, Pentazocine)",
+      "uniprot_accession": "P02794",
+      "uniprot_id": "FRIH_HUMAN",
+      "protein_name": "Ferritin heavy chain",
+      "sequence_length": 183,
+      "subcellular_locations": [
+        "Cytoplasm",
+        "Lysosome",
+        "Cytoplasmic vesicle, autophagosome"
+      ],
+      "experimental_pdb_count": 166,
+      "experimental_pdb_examples": [
+        "1FHA",
+        "21HO",
+        "21KV",
+        "21KW",
+        "21LE",
+        "28JY"
+      ],
+      "alphafold_entry_id": "AF-P02794-F1",
+      "alphafold_model_version": 6,
+      "alphafold_global_metric_plddt": 95.31,
+      "alphafold_pdb_url": "https://alphafold.ebi.ac.uk/files/AF-P02794-F1-model_v6.pdb",
+      "alphafold_cif_url": "https://alphafold.ebi.ac.uk/files/AF-P02794-F1-model_v6.cif",
+      "alphafold_license": "CC-BY-4.0 (Google DeepMind & EMBL-EBI AlphaFold Protein Structure Database)",
+      "pdb_file_bytes": 125954,
+      "pdb_sha256": "eaf1275c39d90e4b584a386d7cac59665fb3d6d8c4040ca8e1632e380a55d2b2",
+      "atom_count": 1492,
+      "residue_count_in_pdb": 183,
+      "mean_plddt": 95.35,
+      "pct_very_high_plddt_90plus": 92.9,
+      "pct_confident_plddt_70_90": 2.2,
+      "pct_confident_plus_70plus": 95.1,
+      "pct_low_plddt_50_70": 1.6,
+      "pct_disordered_plddt_lt50": 3.3,
+      "confident_residue_count": 174,
+      "confident_residue_span": [
+        5,
+        178
+      ],
+      "radius_of_gyration_angstrom": 18.28,
+      "core_bounding_box": {
+        "center": [
+          0.36,
+          1.33,
+          1.31
+        ],
+        "min": [
+          -29.11,
+          -13.09,
+          -24.05
+        ],
+        "max": [
+          23.76,
+          11.29,
+          25.84
+        ],
+        "size": [
+          52.87,
+          24.38,
+          49.89
+        ]
+      },
+      "structural_gate_status": "FOLDED_DRUGGABLE_CANDIDATE",
+      "structural_gate_reason": "Well-folded 3D domain (95.1% residues pLDDT >= 70; mean 95.3). Eligible for Option 2 local 3D ligand docking & Option 3 co-folding.",
+      "docking_eligible": true,
+      "docking_runs": [],
+      "boltz_runs": []
+    },
+    {
+      "gene": "SCD",
+      "cohort": "Core Lipid Metabolism Oncology",
+      "pilot_role": "Stearoyl-CoA desaturase-1 lipid biosynthesis",
+      "uniprot_accession": "O00767",
+      "uniprot_id": "SCD_HUMAN",
+      "protein_name": "Stearoyl-CoA desaturase",
+      "sequence_length": 359,
+      "subcellular_locations": [
+        "Endoplasmic reticulum membrane"
+      ],
+      "experimental_pdb_count": 1,
+      "experimental_pdb_examples": [
+        "4ZYO"
+      ],
+      "alphafold_entry_id": "AF-O00767-F1",
+      "alphafold_model_version": 6,
+      "alphafold_global_metric_plddt": 89.38,
+      "alphafold_pdb_url": "https://alphafold.ebi.ac.uk/files/AF-O00767-F1-model_v6.pdb",
+      "alphafold_cif_url": "https://alphafold.ebi.ac.uk/files/AF-O00767-F1-model_v6.cif",
+      "alphafold_license": "CC-BY-4.0 (Google DeepMind & EMBL-EBI AlphaFold Protein Structure Database)",
+      "pdb_file_bytes": 244700,
+      "pdb_sha256": "3d2fa4862df50b7194d51da4cac54d9f1b7dd9ac61771870bf075fb3f8f9651a",
+      "atom_count": 2944,
+      "residue_count_in_pdb": 359,
+      "mean_plddt": 89.35,
+      "pct_very_high_plddt_90plus": 83.8,
+      "pct_confident_plddt_70_90": 3.3,
+      "pct_confident_plus_70plus": 87.2,
+      "pct_low_plddt_50_70": 1.1,
+      "pct_disordered_plddt_lt50": 11.7,
+      "confident_residue_count": 313,
+      "confident_residue_span": [
+        44,
+        356
+      ],
+      "radius_of_gyration_angstrom": 19.46,
+      "core_bounding_box": {
+        "center": [
+          -4.12,
+          2.5,
+          -2.7
+        ],
+        "min": [
+          -28.73,
+          -16.47,
+          -31.96
+        ],
+        "max": [
+          20.87,
+          23.54,
+          25.3
+        ],
+        "size": [
+          49.6,
+          40.01,
+          57.26
+        ]
+      },
+      "structural_gate_status": "FOLDED_DRUGGABLE_CANDIDATE",
+      "structural_gate_reason": "Well-folded 3D domain (87.2% residues pLDDT >= 70; mean 89.4). Eligible for Option 2 local 3D ligand docking & Option 3 co-folding.",
+      "docking_eligible": true,
+      "docking_runs": [],
+      "boltz_runs": []
+    },
+    {
+      "gene": "SOD2",
+      "cohort": "Core Oxidative Defense Oncology",
+      "pilot_role": "Mitochondrial superoxide dismutase-2 (Vaborbactam)",
+      "uniprot_accession": "P04179",
+      "uniprot_id": "SODM_HUMAN",
+      "protein_name": "Superoxide dismutase [Mn], mitochondrial",
+      "sequence_length": 222,
+      "subcellular_locations": [
+        "Mitochondrion matrix"
+      ],
+      "experimental_pdb_count": 48,
+      "experimental_pdb_examples": [
+        "1AP5",
+        "1AP6",
+        "1EM1",
+        "1JA8",
+        "1LUV",
+        "1LUW"
+      ],
+      "alphafold_entry_id": "AF-P04179-F1",
+      "alphafold_model_version": 6,
+      "alphafold_global_metric_plddt": 93.19,
+      "alphafold_pdb_url": "https://alphafold.ebi.ac.uk/files/AF-P04179-F1-model_v6.pdb",
+      "alphafold_cif_url": "https://alphafold.ebi.ac.uk/files/AF-P04179-F1-model_v6.cif",
+      "alphafold_license": "CC-BY-4.0 (Google DeepMind & EMBL-EBI AlphaFold Protein Structure Database)",
+      "pdb_file_bytes": 147176,
+      "pdb_sha256": "0026b2340645c3f3ee0859b500ec0defca461c8167edd0f20e2a1ff16f7ea20d",
+      "atom_count": 1750,
+      "residue_count_in_pdb": 222,
+      "mean_plddt": 93.19,
+      "pct_very_high_plddt_90plus": 88.3,
+      "pct_confident_plddt_70_90": 1.4,
+      "pct_confident_plus_70plus": 89.6,
+      "pct_low_plddt_50_70": 5.4,
+      "pct_disordered_plddt_lt50": 5.0,
+      "confident_residue_count": 199,
+      "confident_residue_span": [
+        24,
+        222
+      ],
+      "radius_of_gyration_angstrom": 17.33,
+      "core_bounding_box": {
+        "center": [
+          -5.12,
+          2.18,
+          -2.15
+        ],
+        "min": [
+          -27.23,
+          -14.46,
+          -24.36
+        ],
+        "max": [
+          14.46,
+          18.04,
+          24.82
+        ],
+        "size": [
+          41.69,
+          32.5,
+          49.18
+        ]
+      },
+      "structural_gate_status": "FOLDED_DRUGGABLE_CANDIDATE",
+      "structural_gate_reason": "Well-folded 3D domain (89.6% residues pLDDT >= 70; mean 93.2). Eligible for Option 2 local 3D ligand docking & Option 3 co-folding.",
+      "docking_eligible": true,
+      "docking_runs": [
+        {
+          "drug": "Vaborbactam",
+          "category": "Graduated PANC-1 Oxidative Target",
+          "status": "DOCKED",
+          "best_affinity_kcal_mol": -5.0,
+          "n_contacts_4a": 9,
+          "contact_residues": [
+            "ASN209 (2.7Å)",
+            "GLY110 (3.0Å)",
+            "GLU211 (3.0Å)",
+            "ASN108 (3.1Å)",
+            "TRP210 (3.3Å)",
+            "SER106 (3.4Å)",
+            "GLY109 (3.5Å)",
+            "PRO32 (3.5Å)"
+          ],
+          "interpretation": "Weak direct rigid-pocket fit (favors upstream/indirect pathway hypothesis) (-5.00 kcal/mol) on AlphaFold human SOD2. [Boron mapped to C surrogate for rigid Vina; native B evaluated in Option 3 Boltz]"
+        }
+      ],
+      "boltz_runs": []
+    },
+    {
+      "gene": "HSPD1",
+      "cohort": "Core Mitochondrial Chaperone",
+      "pilot_role": "Mitochondrial HSP60 chaperone (Eliglustat)",
+      "uniprot_accession": "P10809",
+      "uniprot_id": "CH60_HUMAN",
+      "protein_name": "60 kDa heat shock protein, mitochondrial",
+      "sequence_length": 573,
+      "subcellular_locations": [
+        "Mitochondrion matrix",
+        "Cell surface"
+      ],
+      "experimental_pdb_count": 31,
+      "experimental_pdb_examples": [
+        "4PJ1",
+        "6HT7",
+        "6MRC",
+        "6MRD",
+        "7AZP",
+        "7L7S"
+      ],
+      "alphafold_entry_id": "AF-P10809-F1",
+      "alphafold_model_version": 6,
+      "alphafold_global_metric_plddt": 88.12,
+      "alphafold_pdb_url": "https://alphafold.ebi.ac.uk/files/AF-P10809-F1-model_v6.pdb",
+      "alphafold_cif_url": "https://alphafold.ebi.ac.uk/files/AF-P10809-F1-model_v6.cif",
+      "alphafold_license": "CC-BY-4.0 (Google DeepMind & EMBL-EBI AlphaFold Protein Structure Database)",
+      "pdb_file_bytes": 353726,
+      "pdb_sha256": "1a0d59db79cbfca9787b49421ee62a7143be96acbdd7526ac10f204acb07f988",
+      "atom_count": 4273,
+      "residue_count_in_pdb": 573,
+      "mean_plddt": 88.13,
+      "pct_very_high_plddt_90plus": 70.0,
+      "pct_confident_plddt_70_90": 20.8,
+      "pct_confident_plus_70plus": 90.8,
+      "pct_low_plddt_50_70": 2.6,
+      "pct_disordered_plddt_lt50": 6.6,
+      "confident_residue_count": 520,
+      "confident_residue_span": [
+        26,
+        551
+      ],
+      "radius_of_gyration_angstrom": 28.93,
+      "core_bounding_box": {
+        "center": [
+          -5.04,
+          0.7,
+          -0.25
+        ],
+        "min": [
+          -42.58,
+          -26.17,
+          -35.62
+        ],
+        "max": [
+          33.16,
+          29.72,
+          40.94
+        ],
+        "size": [
+          75.74,
+          55.89,
+          76.56
+        ]
+      },
+      "structural_gate_status": "FOLDED_DRUGGABLE_CANDIDATE",
+      "structural_gate_reason": "Well-folded 3D domain (90.8% residues pLDDT >= 70; mean 88.1). Eligible for Option 2 local 3D ligand docking & Option 3 co-folding.",
+      "docking_eligible": true,
+      "docking_runs": [
+        {
+          "drug": "Eliglustat",
+          "category": "Mitochondrial Chaperone Cross-Check",
+          "status": "DOCKED",
+          "best_affinity_kcal_mol": -5.75,
+          "n_contacts_4a": 15,
+          "contact_residues": [
+            "SER398 (2.9Å)",
+            "GLU368 (3.3Å)",
+            "GLY216 (3.4Å)",
+            "ALA319 (3.4Å)",
+            "LYS364 (3.5Å)",
+            "GLU215 (3.5Å)",
+            "LYS192 (3.5Å)",
+            "GLY360 (3.5Å)"
+          ],
+          "interpretation": "Moderate surface/cleft complementarity (-5.75 kcal/mol) on AlphaFold human HSPD1."
+        }
+      ],
+      "boltz_runs": []
+    },
+    {
+      "gene": "VDAC1",
+      "cohort": "Graduated TNBC Breast (HS-578T)",
+      "pilot_role": "Mitochondrial outer-membrane porin; DepMap -0.613 lethal in Hs 578T (Eliglustat)",
+      "uniprot_accession": "P21796",
+      "uniprot_id": "VDAC1_HUMAN",
+      "protein_name": "Non-selective voltage-gated ion channel VDAC1",
+      "sequence_length": 283,
+      "subcellular_locations": [
+        "Mitochondrion outer membrane",
+        "Cell membrane",
+        "Membrane raft"
+      ],
+      "experimental_pdb_count": 12,
+      "experimental_pdb_examples": [
+        "2JK4",
+        "2K4T",
+        "5JDP",
+        "5XDN",
+        "5XDO",
+        "6G6U"
+      ],
+      "alphafold_entry_id": "AF-P21796-F1",
+      "alphafold_model_version": 6,
+      "alphafold_global_metric_plddt": 93.06,
+      "alphafold_pdb_url": "https://alphafold.ebi.ac.uk/files/AF-P21796-F1-model_v6.pdb",
+      "alphafold_cif_url": "https://alphafold.ebi.ac.uk/files/AF-P21796-F1-model_v6.cif",
+      "alphafold_license": "CC-BY-4.0 (Google DeepMind & EMBL-EBI AlphaFold Protein Structure Database)",
+      "pdb_file_bytes": 181601,
+      "pdb_sha256": "efba60ab0f11e825e490f4378ac2716563849764d1f992bcb179fdf04884a780",
+      "atom_count": 2171,
+      "residue_count_in_pdb": 283,
+      "mean_plddt": 93.07,
+      "pct_very_high_plddt_90plus": 81.3,
+      "pct_confident_plddt_70_90": 18.4,
+      "pct_confident_plus_70plus": 99.6,
+      "pct_low_plddt_50_70": 0.4,
+      "pct_disordered_plddt_lt50": 0.0,
+      "confident_residue_count": 282,
+      "confident_residue_span": [
+        2,
+        283
+      ],
+      "radius_of_gyration_angstrom": 20.86,
+      "core_bounding_box": {
+        "center": [
+          -0.27,
+          3.4,
+          0.77
+        ],
+        "min": [
+          -22.86,
+          -18.55,
+          -21.75
+        ],
+        "max": [
+          22.75,
+          25.59,
+          22.0
+        ],
+        "size": [
+          45.61,
+          44.14,
+          43.75
+        ]
+      },
+      "structural_gate_status": "FOLDED_DRUGGABLE_CANDIDATE",
+      "structural_gate_reason": "Well-folded 3D domain (99.6% residues pLDDT >= 70; mean 93.1). Eligible for Option 2 local 3D ligand docking & Option 3 co-folding.",
+      "docking_eligible": true,
+      "docking_runs": [
+        {
+          "drug": "Eliglustat",
+          "category": "Graduated TNBC Breast (HS-578T · DepMap -0.613)",
+          "status": "DOCKED",
+          "best_affinity_kcal_mol": -6.11,
+          "n_contacts_4a": 14,
+          "contact_residues": [
+            "PHE219 (3.3Å)",
+            "PHE18 (3.4Å)",
+            "VAL237 (3.4Å)",
+            "LYS236 (3.4Å)",
+            "ASN238 (3.5Å)",
+            "ASN239 (3.5Å)",
+            "LEU262 (3.6Å)",
+            "THR19 (3.6Å)"
+          ],
+          "interpretation": "Moderate surface/cleft complementarity (-6.11 kcal/mol) on AlphaFold human VDAC1."
+        }
+      ],
+      "boltz_runs": [
+        {
+          "drug": "Eliglustat",
+          "category": "Graduated TNBC Breast (HS-578T · DepMap -0.613 · Dec 2025 Echo)",
+          "status": "COFOLDED",
+          "confidence_score": 0.8592,
+          "ptm": 0.8965,
+          "iptm": 0.7116,
+          "ligand_iptm": 0.7116,
+          "complex_plddt": 0.8961,
+          "affinity_pred_value": null,
+          "affinity_probability_binary": null,
+          "runtime_seconds": null,
+          "interpretation": "Moderate-to-high 3D interface confidence (ipTM=0.712) for Eliglustat x human VDAC1."
+        }
+      ]
+    },
+    {
+      "gene": "MARCKS",
+      "cohort": "Graduated TNBC Breast (HS-578T)",
+      "pilot_role": "Actin/PKC invasion regulator; 4/4 expressing + 6/6 seeds (Cephalothin)",
+      "uniprot_accession": "P29966",
+      "uniprot_id": "MARCS_HUMAN",
+      "protein_name": "Myristoylated alanine-rich C-kinase substrate",
+      "sequence_length": 332,
+      "subcellular_locations": [
+        "Cell membrane",
+        "Cytoplasm, cytoskeleton",
+        "Cytoplasm"
+      ],
+      "experimental_pdb_count": 0,
+      "experimental_pdb_examples": [],
+      "alphafold_entry_id": "AF-P29966-F1",
+      "alphafold_model_version": 6,
+      "alphafold_global_metric_plddt": 49.56,
+      "alphafold_pdb_url": "https://alphafold.ebi.ac.uk/files/AF-P29966-F1-model_v6.pdb",
+      "alphafold_cif_url": "https://alphafold.ebi.ac.uk/files/AF-P29966-F1-model_v6.cif",
+      "alphafold_license": "CC-BY-4.0 (Google DeepMind & EMBL-EBI AlphaFold Protein Structure Database)",
+      "pdb_file_bytes": 185408,
+      "pdb_sha256": "949a603c29d7e4ab799645e9bf0877f4fe75aa6b44d5aa96b72aba8fbec4139a",
+      "atom_count": 2214,
+      "residue_count_in_pdb": 332,
+      "mean_plddt": 49.57,
+      "pct_very_high_plddt_90plus": 0.0,
+      "pct_confident_plddt_70_90": 4.8,
+      "pct_confident_plus_70plus": 4.8,
+      "pct_low_plddt_50_70": 33.7,
+      "pct_disordered_plddt_lt50": 61.4,
+      "confident_residue_count": 16,
+      "confident_residue_span": [
+        155,
+        172
+      ],
+      "radius_of_gyration_angstrom": 53.67,
+      "core_bounding_box": {
+        "center": [
+          -5.4,
+          2.37,
+          -1.05
+        ],
+        "min": [
+          -16.31,
+          10.86,
+          -18.91
+        ],
+        "max": [
+          2.73,
+          15.79,
+          20.99
+        ],
+        "size": [
+          19.04,
+          4.93,
+          39.9
+        ]
+      },
+      "structural_gate_status": "INTRINSICALLY_DISORDERED_UPSTREAM_ONLY",
+      "structural_gate_reason": "Predominantly intrinsically disordered (61.4% pLDDT < 50; only 16 confident residues, mean pLDDT 49.6). No rigid canonical binding pocket — BLOCK direct lock-and-key docking; CellGemma suppression reflects upstream/indirect pathway regulation.",
+      "docking_eligible": false,
+      "docking_runs": [
+        {
+          "drug": "Cephalothin",
+          "category": "MCOS Disorder Gate Check (HS-578T 4/4 expressing)",
+          "status": "BLOCKED_INTRINSICALLY_DISORDERED",
+          "best_affinity_kcal_mol": null,
+          "n_contacts_4a": 0,
+          "contact_residues": [],
+          "interpretation": "BLOCKED by MCOS Structural Gate: human MARCKS is predominantly intrinsically disordered (mean pLDDT 49.57, 61.4% <50). No rigid canonical small-molecule pocket — CellGemma suppression reflects upstream/indirect regulation."
+        },
+        {
+          "drug": "Vaborbactam",
+          "category": "MCOS Disorder Gate Check",
+          "status": "BLOCKED_INTRINSICALLY_DISORDERED",
+          "best_affinity_kcal_mol": null,
+          "n_contacts_4a": 0,
+          "contact_residues": [],
+          "interpretation": "BLOCKED by MCOS Structural Gate: human MARCKS is predominantly intrinsically disordered (mean pLDDT 49.57, 61.4% <50). No rigid canonical small-molecule pocket — CellGemma suppression reflects upstream/indirect regulation."
+        }
+      ],
+      "boltz_runs": []
+    },
+    {
+      "gene": "PFKFB4",
+      "cohort": "Graduated TNBC Breast (HS-578T)",
+      "pilot_role": "Glycolytic/hypoxia kinase-phosphatase; 6/6 Eliglustat & 5/6 Vaborbactam seeds",
+      "uniprot_accession": "Q16877",
+      "uniprot_id": "F264_HUMAN",
+      "protein_name": "6-phosphofructo-2-kinase/fructose-2,6-bisphosphatase 4",
+      "sequence_length": 469,
+      "subcellular_locations": [],
+      "experimental_pdb_count": 0,
+      "experimental_pdb_examples": [],
+      "alphafold_entry_id": "AF-Q16877-F1",
+      "alphafold_model_version": 6,
+      "alphafold_global_metric_plddt": 92.44,
+      "alphafold_pdb_url": "https://alphafold.ebi.ac.uk/files/AF-Q16877-F1-model_v6.pdb",
+      "alphafold_cif_url": "https://alphafold.ebi.ac.uk/files/AF-Q16877-F1-model_v6.cif",
+      "alphafold_license": "CC-BY-4.0 (Google DeepMind & EMBL-EBI AlphaFold Protein Structure Database)",
+      "pdb_file_bytes": 314603,
+      "pdb_sha256": "ccf87ea37a67d9febe8ead6943e4bb2d38f38941ea92927baf225d56fa72c83a",
+      "atom_count": 3798,
+      "residue_count_in_pdb": 469,
+      "mean_plddt": 92.41,
+      "pct_very_high_plddt_90plus": 79.5,
+      "pct_confident_plddt_70_90": 15.6,
+      "pct_confident_plus_70plus": 95.1,
+      "pct_low_plddt_50_70": 3.0,
+      "pct_disordered_plddt_lt50": 1.9,
+      "confident_residue_count": 446,
+      "confident_residue_span": [
+        3,
+        469
+      ],
+      "radius_of_gyration_angstrom": 25.14,
+      "core_bounding_box": {
+        "center": [
+          -1.46,
+          0.39,
+          -1.31
+        ],
+        "min": [
+          -40.17,
+          -42.56,
+          -31.77
+        ],
+        "max": [
+          28.31,
+          26.84,
+          28.88
+        ],
+        "size": [
+          68.48,
+          69.4,
+          60.65
+        ]
+      },
+      "structural_gate_status": "FOLDED_DRUGGABLE_CANDIDATE",
+      "structural_gate_reason": "Well-folded 3D domain (95.1% residues pLDDT >= 70; mean 92.4). Eligible for Option 2 local 3D ligand docking & Option 3 co-folding.",
+      "docking_eligible": true,
+      "docking_runs": [
+        {
+          "drug": "Eliglustat",
+          "category": "Graduated TNBC Breast (HS-578T · 6/6 seeds)",
+          "status": "DOCKED",
+          "best_affinity_kcal_mol": -5.55,
+          "n_contacts_4a": 11,
+          "contact_residues": [
+            "GLU72 (2.8Å)",
+            "ASN74 (3.0Å)",
+            "ASP404 (3.3Å)",
+            "LYS57 (3.4Å)",
+            "ASP113 (3.5Å)",
+            "TYR78 (3.5Å)",
+            "PHE73 (3.6Å)",
+            "THR60 (3.6Å)"
+          ],
+          "interpretation": "Moderate surface/cleft complementarity (-5.55 kcal/mol) on AlphaFold human PFKFB4."
+        },
+        {
+          "drug": "Vaborbactam",
+          "category": "Graduated TNBC Breast (HS-578T · 5/6 seeds · 0/0/0 PubMed)",
+          "status": "DOCKED",
+          "best_affinity_kcal_mol": -6.55,
+          "n_contacts_4a": 13,
+          "contact_residues": [
+            "TYR428 (2.8Å)",
+            "THR53 (2.9Å)",
+            "GLY76 (3.2Å)",
+            "LYS173 (3.3Å)",
+            "ASN74 (3.4Å)",
+            "THR131 (3.5Å)",
+            "ARG80 (3.5Å)",
+            "ARG194 (3.5Å)"
+          ],
+          "interpretation": "Moderate surface/cleft complementarity (-6.55 kcal/mol) on AlphaFold human PFKFB4. [Boron mapped to C surrogate for rigid Vina; native B evaluated in Option 3 Boltz]"
+        }
+      ],
+      "boltz_runs": [
+        {
+          "drug": "Vaborbactam",
+          "category": "Graduated TNBC Breast (5/6 seeds · 0/0/0 PubMed · Native Boron)",
+          "status": "COFOLDED",
+          "confidence_score": 0.9156,
+          "ptm": 0.9256,
+          "iptm": 0.9383,
+          "ligand_iptm": 0.9383,
+          "complex_plddt": 0.9099,
+          "affinity_pred_value": null,
+          "affinity_probability_binary": null,
+          "runtime_seconds": null,
+          "interpretation": "High-confidence 3D protein-ligand interface (ipTM=0.938) for Vaborbactam x human PFKFB4."
+        }
+      ]
+    },
+    {
+      "gene": "IER3",
+      "cohort": "Graduated TNBC Breast (HS-578T)",
+      "pilot_role": "Immediate early response 3 survival regulator; 4/5 cells & 5/6 seeds (Cephalothin)",
+      "uniprot_accession": "P46695",
+      "uniprot_id": "IEX1_HUMAN",
+      "protein_name": "Radiation-inducible immediate-early gene IEX-1",
+      "sequence_length": 156,
+      "subcellular_locations": [
+        "Membrane"
+      ],
+      "experimental_pdb_count": 0,
+      "experimental_pdb_examples": [],
+      "alphafold_entry_id": "AF-P46695-F1",
+      "alphafold_model_version": 6,
+      "alphafold_global_metric_plddt": 65.25,
+      "alphafold_pdb_url": "https://alphafold.ebi.ac.uk/files/AF-P46695-F1-model_v6.pdb",
+      "alphafold_cif_url": "https://alphafold.ebi.ac.uk/files/AF-P46695-F1-model_v6.cif",
+      "alphafold_license": "CC-BY-4.0 (Google DeepMind & EMBL-EBI AlphaFold Protein Structure Database)",
+      "pdb_file_bytes": 101330,
+      "pdb_sha256": "0b6fdd85cf55d43cbc46d811a6b594dcdca5d43083d8352bef5cb3bcbf15d7cc",
+      "atom_count": 1190,
+      "residue_count_in_pdb": 156,
+      "mean_plddt": 65.28,
+      "pct_very_high_plddt_90plus": 11.5,
+      "pct_confident_plddt_70_90": 19.2,
+      "pct_confident_plus_70plus": 30.8,
+      "pct_low_plddt_50_70": 56.4,
+      "pct_disordered_plddt_lt50": 12.8,
+      "confident_residue_count": 48,
+      "confident_residue_span": [
+        9,
+        154
+      ],
+      "radius_of_gyration_angstrom": 31.37,
+      "core_bounding_box": {
+        "center": [
+          -9.71,
+          8.28,
+          -10.0
+        ],
+        "min": [
+          -37.21,
+          -12.33,
+          -68.86
+        ],
+        "max": [
+          31.9,
+          28.44,
+          22.4
+        ],
+        "size": [
+          69.11,
+          40.77,
+          91.26
+        ]
+      },
+      "structural_gate_status": "INTRINSICALLY_DISORDERED_UPSTREAM_ONLY",
+      "structural_gate_reason": "Predominantly intrinsically disordered (12.8% pLDDT < 50; only 48 confident residues, mean pLDDT 65.3). No rigid canonical binding pocket — BLOCK direct lock-and-key docking; CellGemma suppression reflects upstream/indirect pathway regulation.",
+      "docking_eligible": false,
+      "docking_runs": [
+        {
+          "drug": "Cephalothin",
+          "category": "MCOS Disorder Gate Check (HS-578T 4/5 cells)",
+          "status": "BLOCKED_INTRINSICALLY_DISORDERED",
+          "best_affinity_kcal_mol": null,
+          "n_contacts_4a": 0,
+          "contact_residues": [],
+          "interpretation": "BLOCKED by MCOS Structural Gate: human IER3 is predominantly intrinsically disordered (mean pLDDT 65.28, 12.8% <50). No rigid canonical small-molecule pocket — CellGemma suppression reflects upstream/indirect regulation."
+        }
+      ],
+      "boltz_runs": []
+    },
+    {
+      "gene": "UGCG",
+      "cohort": "Positive Control (Known Human Receptor)",
+      "pilot_role": "Glucosylceramide synthase — FDA-approved direct nM binding target of Eliglustat",
+      "uniprot_accession": "Q16739",
+      "uniprot_id": "CEGT_HUMAN",
+      "protein_name": "Ceramide glucosyltransferase",
+      "sequence_length": 394,
+      "subcellular_locations": [
+        "Golgi apparatus membrane"
+      ],
+      "experimental_pdb_count": 0,
+      "experimental_pdb_examples": [],
+      "alphafold_entry_id": "AF-Q16739-F1",
+      "alphafold_model_version": 6,
+      "alphafold_global_metric_plddt": 93.19,
+      "alphafold_pdb_url": "https://alphafold.ebi.ac.uk/files/AF-Q16739-F1-model_v6.pdb",
+      "alphafold_cif_url": "https://alphafold.ebi.ac.uk/files/AF-Q16739-F1-model_v6.cif",
+      "alphafold_license": "CC-BY-4.0 (Google DeepMind & EMBL-EBI AlphaFold Protein Structure Database)",
+      "pdb_file_bytes": 261953,
+      "pdb_sha256": "ac30202aa312b4380980b714ea4d8c045d16ddd0c3ad2e56ee5a14af0695dd99",
+      "atom_count": 3154,
+      "residue_count_in_pdb": 394,
+      "mean_plddt": 93.19,
+      "pct_very_high_plddt_90plus": 83.5,
+      "pct_confident_plddt_70_90": 15.7,
+      "pct_confident_plus_70plus": 99.2,
+      "pct_low_plddt_50_70": 0.5,
+      "pct_disordered_plddt_lt50": 0.3,
+      "confident_residue_count": 391,
+      "confident_residue_span": [
+        1,
+        392
+      ],
+      "radius_of_gyration_angstrom": 21.91,
+      "core_bounding_box": {
+        "center": [
+          1.0,
+          1.78,
+          0.3
+        ],
+        "min": [
+          -28.1,
+          -20.49,
+          -36.47
+        ],
+        "max": [
+          23.92,
+          23.27,
+          29.83
+        ],
+        "size": [
+          52.02,
+          43.76,
+          66.3
+        ]
+      },
+      "structural_gate_status": "FOLDED_DRUGGABLE_CANDIDATE",
+      "structural_gate_reason": "Well-folded 3D domain (99.2% residues pLDDT >= 70; mean 93.2). Eligible for Option 2 local 3D ligand docking & Option 3 co-folding.",
+      "docking_eligible": true,
+      "docking_runs": [
+        {
+          "drug": "Eliglustat",
+          "category": "Positive Control (Known nM Human Receptor)",
+          "status": "DOCKED",
+          "best_affinity_kcal_mol": -7.26,
+          "n_contacts_4a": 15,
+          "contact_residues": [
+            "TYR197 (3.1Å)",
+            "GLU291 (3.3Å)",
+            "TYR196 (3.4Å)",
+            "ARG280 (3.4Å)",
+            "GLU295 (3.5Å)",
+            "LEU284 (3.5Å)",
+            "TYR188 (3.5Å)",
+            "THR360 (3.6Å)"
+          ],
+          "interpretation": "Calibration Anchor: Moderate-to-strong in-silico pocket fit (-7.26 kcal/mol) on known human target UGCG."
+        }
+      ],
+      "boltz_runs": [
+        {
+          "drug": "Eliglustat",
+          "category": "Positive Control (Known nM Human Receptor)",
+          "status": "COFOLDED",
+          "confidence_score": 0.9092,
+          "ptm": 0.9359,
+          "iptm": 0.8339,
+          "ligand_iptm": 0.8339,
+          "complex_plddt": 0.928,
+          "affinity_pred_value": null,
+          "affinity_probability_binary": null,
+          "runtime_seconds": null,
+          "interpretation": "Calibration Anchor: High-confidence 3D protein-ligand interface (ipTM=0.834) on known human target UGCG."
+        }
+      ]
+    },
+    {
+      "gene": "SIGMAR1",
+      "cohort": "Positive Control (Known Human Receptor)",
+      "pilot_role": "Sigma-1 receptor — established high-affinity nM human receptor of Pentazocine",
+      "uniprot_accession": "Q99720",
+      "uniprot_id": "SGMR1_HUMAN",
+      "protein_name": "Sigma non-opioid intracellular receptor 1",
+      "sequence_length": 223,
+      "subcellular_locations": [
+        "Nucleus inner membrane",
+        "Nucleus outer membrane",
+        "Nucleus envelope",
+        "Cytoplasmic vesicle"
+      ],
+      "experimental_pdb_count": 5,
+      "experimental_pdb_examples": [
+        "5HK1",
+        "5HK2",
+        "6DJZ",
+        "6DK0",
+        "6DK1"
+      ],
+      "alphafold_entry_id": "AF-Q99720-F1",
+      "alphafold_model_version": 6,
+      "alphafold_global_metric_plddt": 93.69,
+      "alphafold_pdb_url": "https://alphafold.ebi.ac.uk/files/AF-Q99720-F1-model_v6.pdb",
+      "alphafold_cif_url": "https://alphafold.ebi.ac.uk/files/AF-Q99720-F1-model_v6.cif",
+      "alphafold_license": "CC-BY-4.0 (Google DeepMind & EMBL-EBI AlphaFold Protein Structure Database)",
+      "pdb_file_bytes": 149849,
+      "pdb_sha256": "620654ea5cc181580345eeca5906c04691a056ba307af403c02a19a1ca73cd6c",
+      "atom_count": 1783,
+      "residue_count_in_pdb": 223,
+      "mean_plddt": 93.69,
+      "pct_very_high_plddt_90plus": 86.1,
+      "pct_confident_plddt_70_90": 10.3,
+      "pct_confident_plus_70plus": 96.4,
+      "pct_low_plddt_50_70": 3.1,
+      "pct_disordered_plddt_lt50": 0.4,
+      "confident_residue_count": 215,
+      "confident_residue_span": [
+        6,
+        220
+      ],
+      "radius_of_gyration_angstrom": 18.24,
+      "core_bounding_box": {
+        "center": [
+          1.95,
+          -0.16,
+          -0.67
+        ],
+        "min": [
+          -20.03,
+          -21.18,
+          -29.31
+        ],
+        "max": [
+          22.31,
+          27.35,
+          15.54
+        ],
+        "size": [
+          42.34,
+          48.53,
+          44.85
+        ]
+      },
+      "structural_gate_status": "FOLDED_DRUGGABLE_CANDIDATE",
+      "structural_gate_reason": "Well-folded 3D domain (96.4% residues pLDDT >= 70; mean 93.7). Eligible for Option 2 local 3D ligand docking & Option 3 co-folding.",
+      "docking_eligible": true,
+      "docking_runs": [
+        {
+          "drug": "Pentazocine",
+          "category": "Positive Control (Known nM Human Receptor)",
+          "status": "DOCKED",
+          "best_affinity_kcal_mol": -7.92,
+          "n_contacts_4a": 16,
+          "contact_residues": [
+            "TYR120 (2.9Å)",
+            "GLU172 (3.0Å)",
+            "THR181 (3.2Å)",
+            "SER117 (3.2Å)",
+            "PHE133 (3.2Å)",
+            "MET93 (3.3Å)",
+            "ALA185 (3.3Å)",
+            "ASP126 (3.3Å)"
+          ],
+          "interpretation": "Calibration Anchor: Moderate-to-strong in-silico pocket fit (-7.92 kcal/mol) on known human target SIGMAR1."
+        }
+      ],
+      "boltz_runs": [
+        {
+          "drug": "Pentazocine",
+          "category": "Positive Control (Known nM Human Receptor)",
+          "status": "COFOLDED",
+          "confidence_score": 0.9549,
+          "ptm": 0.9089,
+          "iptm": 0.9714,
+          "ligand_iptm": 0.9714,
+          "complex_plddt": 0.9508,
+          "affinity_pred_value": 0.8545,
+          "affinity_probability_binary": 0.2744,
+          "runtime_seconds": null,
+          "interpretation": "Calibration Anchor: High-confidence 3D protein-ligand interface (ipTM=0.971, Boltz-2 bind prob 27.4%) on known human target SIGMAR1."
+        }
+      ]
+    }
+  ],
+  "option2_docking": {
+    "available": true,
+    "generated_at_utc": "2026-12-07T18:43:53.065980+00:00",
+    "engine": "AutoDock Vina v1.2.7 (Apache-2.0, native arm64) + RDKit ETKDGv3/MMFF94 + Meeko v0.8.0",
+    "audit_sha256": "7024772b3b305b11e8f45de981da66602b954f5ec0d4d890f4d3591bc5527287",
+    "summary": {
+      "total_pairs_evaluated": 16,
+      "docked_count": 13,
+      "blocked_disordered_count": 3,
+      "positive_control_mean_kcal_mol": -7.59,
+      "best_tier1_pair": "Pentazocine x PDE4D",
+      "best_tier1_affinity_kcal_mol": -8.74
+    }
+  },
+  "option3_boltz": {
+    "available": true,
+    "generated_at_utc": "2026-12-07T21:09:53.855771+00:00",
+    "engine": "Boltz-2 v2.2.1 (MIT License, AlphaFold-3-class biomolecular co-folding, Apple Silicon MPS)",
+    "audit_sha256": "76ae3c147678d65c978599ab642f927386aa513c0feecdf4875d9f7407028269",
+    "summary": {
+      "total_complexes_requested": 8,
+      "completed_complexes": 8,
+      "positive_control_mean_iptm": 0.903,
+      "best_tier1_complex": "Pentazocine x PDE4D",
+      "best_tier1_iptm": 0.972
+    }
+  },
+  "version": "V4.1",
+  "boltz2_affinity_policy": "Optional Boltz-2 affinity head omitted on 7/8 complexes per Sean's V4.1 decision; all 8/8 3D structures and ipTM/pTM/pLDDT metrics are complete and sealed."
+}

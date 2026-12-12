@@ -1,0 +1,376 @@
+{
+  "schema": "paper-1-public-companion-manifest",
+  "edition": "Paper 1 public companion",
+  "source_revision": "V4.1-r2",
+  "archived_companion_sha256": "1c08c957b4b58b65b19b800dcd88f60613f148ec9005cd7eaa48f05f80c32d32",
+  "license": "CC-BY-4.0 subject to upstream source terms",
+  "case_count": 28,
+  "candidate_record_count": 295,
+  "files": [
+    {
+      "path": "README_COMPANION.md",
+      "bytes": 402,
+      "sha256": "81553f0d394f2950010b98fc1be24d54d42193c826c6b71101e5528ec00d01e3"
+    },
+    {
+      "path": "README_SCHOLARLY_PUBLIC.md",
+      "bytes": 2380,
+      "sha256": "e65ad1e9514af1ea418734ee1bb82ef5a65710bd6794ba1b77d6e444c5dfd6e3"
+    },
+    {
+      "path": "atlas_3d.json",
+      "bytes": 144483,
+      "sha256": "95ca3f90fab68904750a6c647c671d76efffbc7b575f3e62dac43e9edebb3411"
+    },
+    {
+      "path": "bundles/mcos_audit_20261206T021552Z_58ec0a988b.json",
+      "bytes": 6308,
+      "sha256": "e919ccb9418cae9cc7999a53c4313c1e5e237dfee5b7bb477046d961e8fada58"
+    },
+    {
+      "path": "bundles/mcos_audit_20261206T044147Z_67ccd7ed60.json",
+      "bytes": 4495,
+      "sha256": "eb387753e602befadc0cedf2fd47683fb00b69f0ef5411752494010d4260a03f"
+    },
+    {
+      "path": "bundles/mcos_audit_20261206T054545Z_b02418e079.json",
+      "bytes": 4571,
+      "sha256": "8fbfed8598d5eef3b972b05295300abe940a6c62bfd16a9f9a0f65e2a50e644f"
+    },
+    {
+      "path": "bundles/mcos_audit_20261206T054718Z_e6aa061f3e.json",
+      "bytes": 4513,
+      "sha256": "fef1adb9fdbb8b1f70a638310d7fde10b24577bc2d5ee96211981b9c69e1800d"
+    },
+    {
+      "path": "bundles/mcos_audit_20261206T054851Z_6b2df2b172.json",
+      "bytes": 4539,
+      "sha256": "4162c6d49d419ce1c4f779f4704cf29114a6dd85e7e1ac715742edb71d132f90"
+    },
+    {
+      "path": "bundles/mcos_audit_20261206T081915Z_22179e207e.json",
+      "bytes": 2380,
+      "sha256": "1540a7da2ea1af696582801b772667383a676d0f8afc94ed5f00f9deb66b19fe"
+    },
+    {
+      "path": "bundles/mcos_audit_20261206T081940Z_8e6059877f.json",
+      "bytes": 1979,
+      "sha256": "e09ab010c5fffcb6c2191f0bb9d4287363808a741946834f0a612966069a091f"
+    },
+    {
+      "path": "bundles/mcos_audit_20261206T082049Z_2512c2c8de.json",
+      "bytes": 3876,
+      "sha256": "e8bde37e5706da6b0b228fdfc105d42f814d7d17341fdbdad5a3869e262eb652"
+    },
+    {
+      "path": "bundles/mcos_audit_20261206T082409Z_7134d714df.json",
+      "bytes": 7913,
+      "sha256": "dbc1e3d9c317621cdc9d40e4c21a9dbe9b6a2df275dfe320f56517330a5c37b8"
+    },
+    {
+      "path": "bundles/mcos_audit_20261206T195927Z_0ac95b952a.json",
+      "bytes": 4575,
+      "sha256": "861bd8ae5b80843f303b1e28cc2f9f515a81f591eed0821d7e70b7eba521e8c9"
+    },
+    {
+      "path": "bundles/mcos_audit_20261206T201210Z_6f9ddcb8d0.json",
+      "bytes": 4512,
+      "sha256": "41dd12715117dd7169bc514526fbb4703140cd385d4f095cb86b4c2eb6b28acc"
+    },
+    {
+      "path": "bundles/mcos_audit_20261206T201802Z_accb9bb64f.json",
+      "bytes": 1396,
+      "sha256": "ff5afea53a4dbd1a45d2badb7f8d0365ae2052b53d79238a0b93ca91fbc9ab57"
+    },
+    {
+      "path": "bundles/mcos_audit_20261206T201941Z_480a6889b9.json",
+      "bytes": 4521,
+      "sha256": "bb927c0b8ce2a957934da9c556c209ac50e196a5bde2dbc1e81ff4f0d0fffa68"
+    },
+    {
+      "path": "bundles/mcos_audit_20261206T204703Z_85930b4480.json",
+      "bytes": 4507,
+      "sha256": "5928fb753a370d7d19d2d9767814e14b835aae5b49a1173e96ac021c43e77dd0"
+    },
+    {
+      "path": "bundles/mcos_audit_20261206T210124Z_ba405de42b.json",
+      "bytes": 4543,
+      "sha256": "7aa50627d93b4d7ba72cae0ca24f99e38710db37de19e8d015943041dfea7a84"
+    },
+    {
+      "path": "bundles/mcos_audit_20261206T210757Z_ac77a983bb.json",
+      "bytes": 4480,
+      "sha256": "8c0fa1081b17e4bed7f0643a2f103575664e43598b2b18ef22a20e8e7b698604"
+    },
+    {
+      "path": "bundles/mcos_audit_20261206T211259Z_4b35ad55e5.json",
+      "bytes": 4494,
+      "sha256": "361e33d420f0bc44e61dc74c9715be799443f79765d0a5795a003128250944c5"
+    },
+    {
+      "path": "bundles/mcos_audit_20261206T211432Z_7438c28891.json",
+      "bytes": 4502,
+      "sha256": "9c7516bc0ff5f5aa13c2ab511c0ada5eb54db7359e7a8813c3492185902f376a"
+    },
+    {
+      "path": "bundles/mcos_audit_20261206T212142Z_a89cc924d2.json",
+      "bytes": 4543,
+      "sha256": "fce098f2bd8b363c20802e75cfcc3ccf10ae519aad8c9688fd26749dbba91a7e"
+    },
+    {
+      "path": "bundles/mcos_audit_20261206T212320Z_2fd65e967d.json",
+      "bytes": 4551,
+      "sha256": "705ab6f5810f01c6856acecb637bc1b9a9e602b553a295f3785848505489bc35"
+    },
+    {
+      "path": "bundles/mcos_audit_20261206T212458Z_a5afe24a45.json",
+      "bytes": 4536,
+      "sha256": "566fb2e7b7a9848cfdf67510b260b425b486c1bd5121abde29fac5e3f1d20c1c"
+    },
+    {
+      "path": "bundles/mcos_audit_20261207T021736Z_04832f64bd.json",
+      "bytes": 2513,
+      "sha256": "441a4f839e3d56222c7c13d2529bf9ee28303e60b59958aa55c65fca51b41dd7"
+    },
+    {
+      "path": "bundles/mcos_audit_20261207T021816Z_4cd7c28b41.json",
+      "bytes": 2534,
+      "sha256": "244a7f64ae2c3e57475e7fb94794d95605f01ac8c5accaac60bad42e12bd7c72"
+    },
+    {
+      "path": "bundles/mcos_audit_20261207T021856Z_4a70f20f1e.json",
+      "bytes": 2526,
+      "sha256": "9afcf3037d9f0c63c60836ef36e472276ab4322c09db397ed52afda5fcaf6222"
+    },
+    {
+      "path": "bundles/mcos_audit_20261207T021937Z_32f9c1f989.json",
+      "bytes": 2528,
+      "sha256": "78d15c06da435813228d505599dfff07df9eb2fa8bbf852da056a3df7a2ccebd"
+    },
+    {
+      "path": "bundles/mcos_audit_20261207T041721Z_b50e0e99fa.json",
+      "bytes": 2526,
+      "sha256": "7fa7f445578ad4b08697a1d7c150ea4a07ac3e1daf0888228c8a615dc8f4293f"
+    },
+    {
+      "path": "bundles/mcos_audit_20261207T041800Z_f867c31a06.json",
+      "bytes": 2529,
+      "sha256": "2ae3e9e1eea4f7fb9bcdfe9246d96e033f45c0f1d0cad3b11828898053f8622f"
+    },
+    {
+      "path": "bundles/mcos_audit_20261207T045705Z_7b5c8bea8e.json",
+      "bytes": 2523,
+      "sha256": "f029c5642ca23174eca7b09bb1a68cd98a0acef84b0a85fe84e51427750fab62"
+    },
+    {
+      "path": "bundles_index.json",
+      "bytes": 18719,
+      "sha256": "f86e450a60cbcaccb705e6606c3585acafc74bec768c24719d6b6c2bf61ca2ab"
+    },
+    {
+      "path": "cross_target_matrix.json",
+      "bytes": 88378,
+      "sha256": "b590f90a5eff2dab32dd41b6c13b0997827ba0426c55a64cbf55a1623cbee82c"
+    },
+    {
+      "path": "executive_summary.json",
+      "bytes": 5637,
+      "sha256": "0853add3ea491b9402c5d1f1e5733f5fd4de146a3eadecd2b95d3e9dcc91f9fc"
+    },
+    {
+      "path": "orthogonal_biology_public.json",
+      "bytes": 157480,
+      "sha256": "eb3f0440cfc11bbceb44279490954dc3b5946b4aa27fa76eea24e38d94a3be1d"
+    },
+    {
+      "path": "regulatory_references/FDA_cephalothin_drugsfda.json",
+      "bytes": 1632,
+      "sha256": "a9f6e9ba2737ab37a0427f740bc84870d9ae70d4b4797475e23c442b2ab38c94"
+    },
+    {
+      "path": "regulatory_references/FDA_eliglustat_openFDA_label.json",
+      "bytes": 104023,
+      "sha256": "ce8e2c5484b301ce633b41b8fe3170f5fcf27e5addd0a08419ee8c211c6256c4"
+    },
+    {
+      "path": "regulatory_references/FDA_pentazocine_openFDA_label.json",
+      "bytes": 100157,
+      "sha256": "5846fbe3f9d68a70f328f4a6e4e9ecdd6d4a19f05e29e3d45317acb85f9f9db7"
+    },
+    {
+      "path": "regulatory_references/FDA_praziquantel_openFDA_label.json",
+      "bytes": 43567,
+      "sha256": "2488c43f61d1ee1fdb81c924934fca7792dcb3df34dd46a0f3a81973add437ab"
+    },
+    {
+      "path": "regulatory_references/FDA_vaborbactam_openFDA_label.json",
+      "bytes": 101932,
+      "sha256": "6323dd4bb05ab3d151e6a980898e9674230118a03c5e951865fe0b4769653892"
+    },
+    {
+      "path": "structural_alphafold_overview.json",
+      "bytes": 59161,
+      "sha256": "d0f8fc24e1aed15243064c5dbb62965b0d165af11758934058ba48cb91d72279"
+    },
+    {
+      "path": "structural_proteins/FNDC3B.json",
+      "bytes": 89691,
+      "sha256": "606d4b295403d4f877c51483bf9c7c86ea9a87843f684c540ca83b07d2b03f74"
+    },
+    {
+      "path": "structural_proteins/FTH1.json",
+      "bytes": 27503,
+      "sha256": "fb39cf5c9d8ddea22b5afb4dea4c3a56f22e63904913025d968c4f05b51f192d"
+    },
+    {
+      "path": "structural_proteins/HSP90AB1.json",
+      "bytes": 52454,
+      "sha256": "cf31ffbe4c7f904992944e2e9db081ede8ba2d25df29b0afa786a3cda2b8b178"
+    },
+    {
+      "path": "structural_proteins/HSPD1.json",
+      "bytes": 87214,
+      "sha256": "ab595862bbd6124dea5eab7fc396e99c209171e5bc3c818883d4960d279e088b"
+    },
+    {
+      "path": "structural_proteins/ICAM1.json",
+      "bytes": 75638,
+      "sha256": "575c6a94925d88d0c50ed4396251563c660923edc676d19c5db104907b8e760a"
+    },
+    {
+      "path": "structural_proteins/IER3.json",
+      "bytes": 24437,
+      "sha256": "bdbfa27e605aca27781bde4a8275b1c2516f67ac6078366920fb133e09c88e91"
+    },
+    {
+      "path": "structural_proteins/IGFBP4.json",
+      "bytes": 37753,
+      "sha256": "37ae961b4eb6a24f46973583db739faa068b02c0cbdfef5c73096c82773d9c85"
+    },
+    {
+      "path": "structural_proteins/KYNU.json",
+      "bytes": 66280,
+      "sha256": "60b2bdfaaefcd5b81fdc9076643bb5b42cae371abb94be2fede7faca7638e497"
+    },
+    {
+      "path": "structural_proteins/MARCKS.json",
+      "bytes": 49397,
+      "sha256": "0c091c8f26f691f36ed926e57b0ff8d1b92cb92b98f9c59779980242ef3a001c"
+    },
+    {
+      "path": "structural_proteins/PDE4D.json",
+      "bytes": 275377,
+      "sha256": "f5503173f43bdc4a1d3027d53eca30d4fac061381dc1225547a78f4933bb9e55"
+    },
+    {
+      "path": "structural_proteins/PFKFB4.json",
+      "bytes": 161342,
+      "sha256": "f0e8b3bcb4ae1cc5de88e10d970b8729acf9a29430eff0c3c7e623719450885b"
+    },
+    {
+      "path": "structural_proteins/RICTOR.json",
+      "bytes": 120845,
+      "sha256": "1af43cb71024035d4f1169496b4c5f675bb25b433887a817f978504f8dc5bbdc"
+    },
+    {
+      "path": "structural_proteins/SCD.json",
+      "bytes": 51684,
+      "sha256": "5cf8b11a40e604f61ee76c2768fd9025bb6873b1ad49e1635a947808bcec0e05"
+    },
+    {
+      "path": "structural_proteins/SERPINE1.json",
+      "bytes": 139956,
+      "sha256": "26fcf296a5cd4de0f86228f675193335f1d6ee40659749015311b7d1eb0b196c"
+    },
+    {
+      "path": "structural_proteins/SIGMAR1.json",
+      "bytes": 80422,
+      "sha256": "18ab7700c75bc81e65e13e0517ce94984ba7f02a745be23879dac9f6e155a790"
+    },
+    {
+      "path": "structural_proteins/SOD2.json",
+      "bytes": 37132,
+      "sha256": "bbe8b40bb963d038c99e2925c686326ea0a89cb83f9c6434deb3675a964219ed"
+    },
+    {
+      "path": "structural_proteins/UGCG.json",
+      "bytes": 135585,
+      "sha256": "d4a71c9c3c1b2fc4c3a01ced9310d5bd2bdd8111234db6b900938621f50143c7"
+    },
+    {
+      "path": "structural_proteins/VCL.json",
+      "bytes": 80869,
+      "sha256": "fb596e9433280567ff442cdacebe8fe398568c33e93fe5d3f2aa6b836d1d227b"
+    },
+    {
+      "path": "structural_proteins/VDAC1.json",
+      "bytes": 101038,
+      "sha256": "e31d3f4868398e96138c465d4dc9a2200853837340b10ace3f54a0d87f9cb958"
+    },
+    {
+      "path": "validation_studies/a549_heterogeneity_and_dose_curve.json",
+      "bytes": 14860,
+      "sha256": "28e8a191211eced9816b4b5e74610fa4dcf94092d2f35aaceae4f29428ee3056"
+    },
+    {
+      "path": "validation_studies/a549_tier1_6pt_dose_titration.json",
+      "bytes": 45429,
+      "sha256": "00580234c1e2f6bab0c5f7f1827a90db1bdef1d401d872c4a42e4766e182dc49"
+    },
+    {
+      "path": "validation_studies/abhey_sebopsoriasis_independent_audit_v1.1.json",
+      "bytes": 176974,
+      "sha256": "b6bfa8ab83f45b66d9dc676a039a6eb33576207a5e0c03a49c01f393763adff6"
+    },
+    {
+      "path": "validation_studies/breast_bt474_5cell_replication.json",
+      "bytes": 39601,
+      "sha256": "b098a7f3d9d9fc68b8217ff68d9ab4417de9676f51a30645318eace10b75a1a5"
+    },
+    {
+      "path": "validation_studies/breast_hs578t_and_liver_hepg2_5cell_heterogeneity.json",
+      "bytes": 118587,
+      "sha256": "b0eb03b7e34a02fb4f714b2fc0dc9fde1d6aab85c771cb63a6e9bd0a153d9250"
+    },
+    {
+      "path": "validation_studies/ht29_colorectal_5cell_heterogeneity.json",
+      "bytes": 44351,
+      "sha256": "c2ef7506783037e95583f7db0f256598d6e12042ece6ee27d0506905706c4378"
+    },
+    {
+      "path": "validation_studies/k562_heterogeneity_and_dose_curve.json",
+      "bytes": 14696,
+      "sha256": "2749b8ad3be145b4b9d3db2079629ade5f037e5ba16c9b681d476268a32e6e4b"
+    },
+    {
+      "path": "validation_studies/ncih460_5cell_heterogeneity.json",
+      "bytes": 43075,
+      "sha256": "ea602edd226048191aa24698f729bd4c2e101d76ac9ab53ce7219eb7213696bc"
+    },
+    {
+      "path": "validation_studies/panc1_5cell_and_ncih460_lung_crossover.json",
+      "bytes": 18807,
+      "sha256": "e3d082af6b5f5e9397fa627e6054e2ce0b42a5a743ca00f22ddd986af02e930f"
+    },
+    {
+      "path": "validation_studies/panc1_ncih460_6pt_dose_titration.json",
+      "bytes": 66063,
+      "sha256": "328009ecc4772c82dac714c0c33f87d68bebc4038b545beea04290b51a445423"
+    },
+    {
+      "path": "validation_studies/pubmed_prior_art_sweep_2026-12-06.json",
+      "bytes": 42886,
+      "sha256": "5aedeab0b8f05e5910c292b6b4e284133ee9a536b1e23bae72b38758e8bf54e9"
+    },
+    {
+      "path": "validation_studies/tnbc_hs578t_depmap_and_prior_art.json",
+      "bytes": 5409,
+      "sha256": "4ebec04fbc16eaaddbe1169629779ac356c1e439eae678e38fef857c02a14125"
+    },
+    {
+      "path": "validation_studies/tnbc_hs578t_dose_and_seed_validation.json",
+      "bytes": 68187,
+      "sha256": "93ea3f1c89df8537a4a6bded211a63047a42431c29565fff78a23736bf8f1695"
+    }
+  ]
+}

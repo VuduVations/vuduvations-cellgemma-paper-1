@@ -1,0 +1,189 @@
+{
+  "study_id": "tnbc_hs578t_depmap_and_prior_art_2026-12-06",
+  "generated_at_utc": "2026-12-07T04:10:26Z",
+  "depmap_targets": {
+    "VDAC1": {
+      "symbol": "VDAC1",
+      "ensembl_id": "ENSG00000213585",
+      "approved_name": "voltage dependent anion channel 1",
+      "is_common_essential": true,
+      "hs578t_depmap": {
+        "depmapId": "ACH-000148",
+        "cellLineName": "Hs 578T",
+        "geneEffect": -0.6134,
+        "expression": 8.02751350402832
+      },
+      "a549_depmap": {
+        "depmapId": "ACH-000681",
+        "cellLineName": "A549",
+        "geneEffect": -0.8434
+      },
+      "breast_median_chronos": -0.6288,
+      "breast_essential_fraction": "41/54",
+      "pancancer_median_chronos": -0.6039,
+      "pancancer_essential_fraction": "912/1257"
+    },
+    "MARCKS": {
+      "symbol": "MARCKS",
+      "ensembl_id": "ENSG00000277443",
+      "approved_name": "myristoylated alanine rich protein kinase C substrate",
+      "is_common_essential": false,
+      "hs578t_depmap": {
+        "depmapId": "ACH-000148",
+        "cellLineName": "Hs 578T",
+        "geneEffect": 0.0529,
+        "expression": 6.375915050506592
+      },
+      "a549_depmap": {
+        "depmapId": "ACH-000681",
+        "cellLineName": "A549",
+        "geneEffect": 0.1021
+      },
+      "breast_median_chronos": -0.118,
+      "breast_essential_fraction": "3/54",
+      "pancancer_median_chronos": -0.1034,
+      "pancancer_essential_fraction": "32/1258"
+    },
+    "PFKFB4": {
+      "symbol": "PFKFB4",
+      "ensembl_id": "ENSG00000114268",
+      "approved_name": "6-phosphofructo-2-kinase/fructose-2,6-biphosphatase 4",
+      "is_common_essential": false,
+      "hs578t_depmap": {
+        "depmapId": "ACH-000148",
+        "cellLineName": "Hs 578T",
+        "geneEffect": -0.1206,
+        "expression": 5.083094120025635
+      },
+      "a549_depmap": {
+        "depmapId": "ACH-000681",
+        "cellLineName": "A549",
+        "geneEffect": -0.1992
+      },
+      "breast_median_chronos": -0.1732,
+      "breast_essential_fraction": "1/54",
+      "pancancer_median_chronos": -0.2044,
+      "pancancer_essential_fraction": "22/1258"
+    },
+    "IER3": {
+      "symbol": "IER3",
+      "ensembl_id": "ENSG00000137331",
+      "approved_name": "immediate early response 3",
+      "is_common_essential": false,
+      "hs578t_depmap": {
+        "depmapId": "ACH-000148",
+        "cellLineName": "Hs 578T",
+        "geneEffect": -0.191,
+        "expression": 10.079777717590332
+      },
+      "a549_depmap": {
+        "depmapId": "ACH-000681",
+        "cellLineName": "A549",
+        "geneEffect": -0.0812
+      },
+      "breast_median_chronos": -0.171,
+      "breast_essential_fraction": "3/54",
+      "pancancer_median_chronos": -0.1623,
+      "pancancer_essential_fraction": "48/1258"
+    },
+    "SERPINE1": {
+      "symbol": "SERPINE1",
+      "ensembl_id": "ENSG00000106366",
+      "approved_name": "serpin family E member 1",
+      "is_common_essential": false,
+      "hs578t_depmap": {
+        "depmapId": "ACH-000148",
+        "cellLineName": "Hs 578T",
+        "geneEffect": -0.0099,
+        "expression": 11.452581405639648
+      },
+      "a549_depmap": {
+        "depmapId": "ACH-000681",
+        "cellLineName": "A549",
+        "geneEffect": 0.0587
+      },
+      "breast_median_chronos": 0.0065,
+      "breast_essential_fraction": "0/54",
+      "pancancer_median_chronos": 0.0322,
+      "pancancer_essential_fraction": "0/1256"
+    }
+  },
+  "prior_art_sweep": [
+    {
+      "pair": "Eliglustat \u00d7 VDAC1",
+      "pubmed_tiab_count": 0,
+      "pubmed_top_pmids": [],
+      "epmc_tiab_count": 0,
+      "epmc_fulltext_count": 1
+    },
+    {
+      "pair": "Eliglustat \u00d7 PFKFB4",
+      "pubmed_tiab_count": 0,
+      "pubmed_top_pmids": [],
+      "epmc_tiab_count": 0,
+      "epmc_fulltext_count": 1
+    },
+    {
+      "pair": "Eliglustat \u00d7 Breast_Cancer",
+      "pubmed_tiab_count": 1,
+      "pubmed_top_pmids": [
+        "41406946"
+      ],
+      "epmc_tiab_count": 2,
+      "epmc_fulltext_count": 139
+    },
+    {
+      "pair": "Cephalothin \u00d7 MARCKS",
+      "pubmed_tiab_count": 0,
+      "pubmed_top_pmids": [],
+      "epmc_tiab_count": 0,
+      "epmc_fulltext_count": 3
+    },
+    {
+      "pair": "Cephalothin \u00d7 SERPINE1",
+      "pubmed_tiab_count": 0,
+      "pubmed_top_pmids": [],
+      "epmc_tiab_count": 0,
+      "epmc_fulltext_count": 13
+    },
+    {
+      "pair": "Cephalothin \u00d7 IER3",
+      "pubmed_tiab_count": 0,
+      "pubmed_top_pmids": [],
+      "epmc_tiab_count": 0,
+      "epmc_fulltext_count": 0
+    },
+    {
+      "pair": "Cephalothin \u00d7 Breast_Cancer",
+      "pubmed_tiab_count": 2,
+      "pubmed_top_pmids": [
+        "29436232",
+        "7805042"
+      ],
+      "epmc_tiab_count": 2,
+      "epmc_fulltext_count": 130
+    },
+    {
+      "pair": "Vaborbactam \u00d7 SERPINE1",
+      "pubmed_tiab_count": 0,
+      "pubmed_top_pmids": [],
+      "epmc_tiab_count": 0,
+      "epmc_fulltext_count": 7
+    },
+    {
+      "pair": "Vaborbactam \u00d7 PFKFB4",
+      "pubmed_tiab_count": 0,
+      "pubmed_top_pmids": [],
+      "epmc_tiab_count": 0,
+      "epmc_fulltext_count": 0
+    },
+    {
+      "pair": "Vaborbactam \u00d7 Breast_Cancer",
+      "pubmed_tiab_count": 0,
+      "pubmed_top_pmids": [],
+      "epmc_tiab_count": 0,
+      "epmc_fulltext_count": 60
+    }
+  ],
+  "study_sha256": "3540edcf77fa8a6ac53711e7d17193501c2d5efcf694892b01984e1ddbbb40c2"
+}

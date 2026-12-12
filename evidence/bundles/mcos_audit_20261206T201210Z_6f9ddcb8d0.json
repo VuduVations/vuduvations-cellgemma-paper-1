@@ -1,0 +1,142 @@
+{
+  "artifact_type": "paper_1_public_case_summary",
+  "case": "LIVE 11",
+  "case_reference": "mcos_audit_20261206T201210Z_6f9ddcb8d0",
+  "recorded_utc": "2026-12-06T20:12:10.717946+00:00",
+  "archived_case_file_sha256": "31dd8d0b0965f770a3d042d4cd6aebfd4879ef80bec3bc1f423b00d0b187cf8a",
+  "archived_receipt_sha256": "210c30a226bbc565c71b93483628f047b5ef91314de097f5f6c4b60371eab1f9",
+  "outcome_counts": {
+    "promoted": 0,
+    "assumption_flagged": 0,
+    "hard_vetoed": 0,
+    "below_threshold": 13
+  },
+  "context_reports": [
+    {
+      "cell_line": "A549",
+      "target_gene": "VCL",
+      "target_direction": "downregulate",
+      "model_id": "google/cellgemma-e4b (MLX-4bit)",
+      "candidates": [
+        {
+          "candidate_name": "Vaborbactam",
+          "target_gene": "VCL",
+          "dose_um": 1.0,
+          "predicted_residual_z": 0.0,
+          "predicted_log2fc": -0.0503,
+          "disposition": "below_threshold",
+          "is_vehicle_control": false
+        },
+        {
+          "candidate_name": "Ondansetron",
+          "target_gene": "VCL",
+          "dose_um": 1.0,
+          "predicted_residual_z": 0.0,
+          "predicted_log2fc": -0.0503,
+          "disposition": "below_threshold",
+          "is_vehicle_control": false
+        },
+        {
+          "candidate_name": "Cephalothin",
+          "target_gene": "VCL",
+          "dose_um": 1.0,
+          "predicted_residual_z": 0.0,
+          "predicted_log2fc": -0.0503,
+          "disposition": "below_threshold",
+          "is_vehicle_control": false
+        },
+        {
+          "candidate_name": "Eliglustat",
+          "target_gene": "VCL",
+          "dose_um": 1.0,
+          "predicted_residual_z": 0.0,
+          "predicted_log2fc": -0.0503,
+          "disposition": "below_threshold",
+          "is_vehicle_control": false
+        },
+        {
+          "candidate_name": "Praziquantel",
+          "target_gene": "VCL",
+          "dose_um": 0.2,
+          "predicted_residual_z": 0.0,
+          "predicted_log2fc": -0.0503,
+          "disposition": "below_threshold",
+          "is_vehicle_control": false
+        },
+        {
+          "candidate_name": "Ribavirin",
+          "target_gene": "VCL",
+          "dose_um": 1.0,
+          "predicted_residual_z": 0.0,
+          "predicted_log2fc": -0.0503,
+          "disposition": "below_threshold",
+          "is_vehicle_control": false
+        },
+        {
+          "candidate_name": "Bupivacaine",
+          "target_gene": "VCL",
+          "dose_um": 1.0,
+          "predicted_residual_z": 0.0,
+          "predicted_log2fc": -0.0503,
+          "disposition": "below_threshold",
+          "is_vehicle_control": false
+        },
+        {
+          "candidate_name": "Pinacidil Anhydrous",
+          "target_gene": "VCL",
+          "dose_um": 1.0,
+          "predicted_residual_z": -0.308,
+          "predicted_log2fc": -0.0965,
+          "disposition": "below_threshold",
+          "is_vehicle_control": false
+        },
+        {
+          "candidate_name": "Pentazocine",
+          "target_gene": "VCL",
+          "dose_um": 0.2,
+          "predicted_residual_z": -0.42,
+          "predicted_log2fc": -0.1133,
+          "disposition": "below_threshold",
+          "is_vehicle_control": false
+        },
+        {
+          "candidate_name": "Fluphenazine Decanoate",
+          "target_gene": "VCL",
+          "dose_um": 1.0,
+          "predicted_residual_z": 0.0,
+          "predicted_log2fc": -0.0503,
+          "disposition": "below_threshold",
+          "is_vehicle_control": false
+        },
+        {
+          "candidate_name": "Feprazone",
+          "target_gene": "VCL",
+          "dose_um": 0.5,
+          "predicted_residual_z": 0.0,
+          "predicted_log2fc": -0.0503,
+          "disposition": "below_threshold",
+          "is_vehicle_control": false
+        },
+        {
+          "candidate_name": "Sorivudine",
+          "target_gene": "VCL",
+          "dose_um": 0.5,
+          "predicted_residual_z": 0.0,
+          "predicted_log2fc": -0.0503,
+          "disposition": "below_threshold",
+          "is_vehicle_control": false
+        },
+        {
+          "candidate_name": "DMSO",
+          "target_gene": "VCL",
+          "dose_um": 0.0,
+          "predicted_residual_z": 0.0,
+          "predicted_log2fc": 0.0,
+          "disposition": "below_threshold",
+          "is_vehicle_control": true
+        }
+      ]
+    }
+  ],
+  "scope_note": "Curated from a saved computational run. Dispositions describe the recorded software screen."
+}

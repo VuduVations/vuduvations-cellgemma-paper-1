@@ -1,0 +1,4800 @@
+{
+  "schema": "vuduvations.mcos.orthogonal_biology_public.v4.1_r2",
+  "provenance": "PUBLISHED_EXPERIMENTAL_REFERENCE",
+  "orthogonal_biology": {
+    "schema": "vuduvations.mcos.orthogonal_biology_archive.v1",
+    "archive_date": "2026-12-06",
+    "generated_at_utc": "2026-12-06T03:48:24.509808+00:00",
+    "sources": [
+      "EMBL-EBI ChEMBL REST API (curated mechanisms + Homo sapiens protein bioactivity pChEMBL >= 5 / <= 10 uM)",
+      "Open Targets Platform GraphQL v4 / Broad DepMap CRISPR Chronos essentiality",
+      "Human Protein Atlas (normal tissue RNA specificity, distribution & subcellular location)",
+      "tahoebio/Tahoe-100M Hugging Face drug_metadata (379 perturbation compounds)"
+    ],
+    "tahoe_100m_drug_count": 379,
+    "tahoe_100m_drugs": [
+      {
+        "drug": "Talc",
+        "targets": null,
+        "moa_broad": "unclear",
+        "moa_fine": "unclear",
+        "pubchem_cid": 165411828.0
+      },
+      {
+        "drug": "Bortezomib",
+        "targets": "PSMB5",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "Proteasome inhibitor",
+        "pubchem_cid": 387447.0
+      },
+      {
+        "drug": "Ixazomib",
+        "targets": "PSMB5",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "Proteasome inhibitor",
+        "pubchem_cid": 25183872.0
+      },
+      {
+        "drug": "Ixazomib citrate",
+        "targets": "PSMB1, PSMB2, PSMB5",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "Proteasome inhibitor",
+        "pubchem_cid": 56844015.0
+      },
+      {
+        "drug": "Lactate (calcium)",
+        "targets": null,
+        "moa_broad": "unclear",
+        "moa_fine": "unclear",
+        "pubchem_cid": 168311648.0
+      },
+      {
+        "drug": "Bisoprolol (hemifumarate)",
+        "targets": "ADRB1",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "Adrenoceptor agonist",
+        "pubchem_cid": 168312271.0
+      },
+      {
+        "drug": "Fumaric acid",
+        "targets": null,
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "unclear",
+        "pubchem_cid": 444972.0
+      },
+      {
+        "drug": "Hydroxyurea",
+        "targets": "RRM2, RRM1",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "DNA synthesis/repair inhibitor",
+        "pubchem_cid": 3657.0
+      },
+      {
+        "drug": "L-Eflornithine (monohydrochloride)",
+        "targets": "ODC1",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "unclear",
+        "pubchem_cid": 16048568.0
+      },
+      {
+        "drug": "Cysteamine (hydrochloride)",
+        "targets": null,
+        "moa_broad": "unclear",
+        "moa_fine": "unclear",
+        "pubchem_cid": 9082.0
+      },
+      {
+        "drug": "Darinaparsin",
+        "targets": null,
+        "moa_broad": "unclear",
+        "moa_fine": "unclear",
+        "pubchem_cid": 11683005.0
+      },
+      {
+        "drug": "Entecavir (monohydrate)",
+        "targets": null,
+        "moa_broad": "unclear",
+        "moa_fine": "unclear",
+        "pubchem_cid": 135526609.0
+      },
+      {
+        "drug": "Allantoin",
+        "targets": null,
+        "moa_broad": "unclear",
+        "moa_fine": "unclear",
+        "pubchem_cid": 204.0
+      },
+      {
+        "drug": "5-Fluorouracil",
+        "targets": "TYMS",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "DNA synthesis/repair inhibitor",
+        "pubchem_cid": 3385.0
+      },
+      {
+        "drug": "L-Thyroxine (sodium salt pentahydrate)",
+        "targets": null,
+        "moa_broad": "unclear",
+        "moa_fine": "unclear",
+        "pubchem_cid": 23665037.0
+      },
+      {
+        "drug": "Gallic acid",
+        "targets": null,
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "Cyclooxygenase inhibitor",
+        "pubchem_cid": 370.0
+      },
+      {
+        "drug": "Gallic acid (hydrate)",
+        "targets": null,
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "Cyclooxygenase inhibitor",
+        "pubchem_cid": 24721416.0
+      },
+      {
+        "drug": "ERK5-IN-2",
+        "targets": "MAPK7",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "Other MAPK inhibitor",
+        "pubchem_cid": 118959080.0
+      },
+      {
+        "drug": "Vilanterol",
+        "targets": "ADRB2",
+        "moa_broad": "activator/agonist",
+        "moa_fine": "Adrenoceptor agonist",
+        "pubchem_cid": 10184665.0
+      },
+      {
+        "drug": "Niclosamide (olamine)",
+        "targets": "STAT3",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "unclear",
+        "pubchem_cid": 14992.0
+      },
+      {
+        "drug": "Norepinephrine (hydrochloride)",
+        "targets": "ADRA1A, ADRA1B, ADRA1D, ADRA2A, ADRA2B, ADRA2C, ADRB1",
+        "moa_broad": "activator/agonist",
+        "moa_fine": "Adrenoceptor agonist",
+        "pubchem_cid": 11672905.0
+      },
+      {
+        "drug": "Triclosan",
+        "targets": null,
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "unclear",
+        "pubchem_cid": 5564.0
+      },
+      {
+        "drug": "Mitoxantrone (dihydrochloride)",
+        "targets": "TOP2A, TOP2B, PRKCA",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "DNA synthesis/repair inhibitor",
+        "pubchem_cid": 51082.0
+      },
+      {
+        "drug": "Pentamidine (isethionate)",
+        "targets": "PRLR",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "unclear",
+        "pubchem_cid": 8813.0
+      },
+      {
+        "drug": "Folic acid",
+        "targets": null,
+        "moa_broad": "unclear",
+        "moa_fine": "unclear",
+        "pubchem_cid": 135398658.0
+      },
+      {
+        "drug": "Balsalazide (sodium hydrate)",
+        "targets": "IL6, STAT3",
+        "moa_broad": "unclear",
+        "moa_fine": "JAK/STAT inhibitor",
+        "pubchem_cid": 92044433.0
+      },
+      {
+        "drug": "Resveratrol",
+        "targets": "SIRT1",
+        "moa_broad": "unclear",
+        "moa_fine": "unclear",
+        "pubchem_cid": 445154.0
+      },
+      {
+        "drug": "PF-06260933",
+        "targets": "MAP4K4",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "Other MAPK inhibitor",
+        "pubchem_cid": 118701008.0
+      },
+      {
+        "drug": "Daidzin",
+        "targets": "ALDH2",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "unclear",
+        "pubchem_cid": 107971.0
+      },
+      {
+        "drug": "Pemetrexed",
+        "targets": "TYMS, DHFR, GART",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "DNA synthesis/repair inhibitor",
+        "pubchem_cid": 135410875.0
+      },
+      {
+        "drug": "Econazole",
+        "targets": null,
+        "moa_broad": "unclear",
+        "moa_fine": "unclear",
+        "pubchem_cid": 3198.0
+      },
+      {
+        "drug": "XRK3F2",
+        "targets": null,
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "unclear",
+        "pubchem_cid": 135397144.0
+      },
+      {
+        "drug": "Arbutin",
+        "targets": "MYC, KLF4",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "unclear",
+        "pubchem_cid": 440936.0
+      },
+      {
+        "drug": "Tucidinostat",
+        "targets": "HDAC1, HDAC2, HDAC3, HDAC10, HDAC8, HDAC11",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "HDAC inhibitor",
+        "pubchem_cid": 12136798.0
+      },
+      {
+        "drug": "Pexidartinib (hydrochloride)",
+        "targets": "CSF1R, KIT, FLT3",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "Multi-TK inhibitor",
+        "pubchem_cid": 73053710.0
+      },
+      {
+        "drug": "Sodium Salicylate",
+        "targets": "PTGS2",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "Cyclooxygenase inhibitor",
+        "pubchem_cid": 16760658.0
+      },
+      {
+        "drug": "Salicylic acid",
+        "targets": null,
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "Cyclooxygenase inhibitor",
+        "pubchem_cid": 338.0
+      },
+      {
+        "drug": "Ataluren",
+        "targets": "CFTR",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "unclear",
+        "pubchem_cid": 11219835.0
+      },
+      {
+        "drug": "4EGI-1",
+        "targets": "EIF4E",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "Protein synthesis inhibitor",
+        "pubchem_cid": 5717952.0
+      },
+      {
+        "drug": "Clotrimazole",
+        "targets": "CYP2A6, CYP51A1",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "unclear",
+        "pubchem_cid": 2812.0
+      },
+      {
+        "drug": "Phenytoin (sodium)",
+        "targets": null,
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "unclear",
+        "pubchem_cid": 23679632.0
+      },
+      {
+        "drug": "SBI-0640756",
+        "targets": null,
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "Protein synthesis inhibitor",
+        "pubchem_cid": 121241171.0
+      },
+      {
+        "drug": "Oxaprozin",
+        "targets": "PTGS1, PTGS2, NFKB1",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "Cyclooxygenase inhibitor",
+        "pubchem_cid": 4614.0
+      },
+      {
+        "drug": "Baicalin",
+        "targets": null,
+        "moa_broad": "activator/agonist",
+        "moa_fine": "unclear",
+        "pubchem_cid": 64982.0
+      },
+      {
+        "drug": "Belinostat",
+        "targets": "HDAC6",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "HDAC inhibitor",
+        "pubchem_cid": 6918638.0
+      },
+      {
+        "drug": "Carbamazepine",
+        "targets": null,
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "HDAC inhibitor",
+        "pubchem_cid": 2554.0
+      },
+      {
+        "drug": "HI-TOPK-032",
+        "targets": "PBK",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "unclear",
+        "pubchem_cid": 1936439.0
+      },
+      {
+        "drug": "8-Hydroxyquinoline",
+        "targets": null,
+        "moa_broad": "unclear",
+        "moa_fine": "unclear",
+        "pubchem_cid": 1923.0
+      },
+      {
+        "drug": "Riluzole hydrochloride",
+        "targets": null,
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "unclear",
+        "pubchem_cid": 6419992.0
+      },
+      {
+        "drug": "Minodronic acid",
+        "targets": "P2RX2, P2RX3",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "unclear",
+        "pubchem_cid": 130956.0
+      },
+      {
+        "drug": "GSK1059615",
+        "targets": "PIK3CA, PIK3CB, PIK3CD, PIK3CG, MTOR",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "PI3K/AKT inhibitor",
+        "pubchem_cid": 23582824.0
+      },
+      {
+        "drug": "Gemcitabine",
+        "targets": null,
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "DNA synthesis/repair inhibitor",
+        "pubchem_cid": 60750.0
+      },
+      {
+        "drug": "Cytarabine",
+        "targets": null,
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "DNA synthesis/repair inhibitor",
+        "pubchem_cid": 6253.0
+      },
+      {
+        "drug": "Cytarabine (hydrochloride)",
+        "targets": null,
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "DNA synthesis/repair inhibitor",
+        "pubchem_cid": 6252.0
+      },
+      {
+        "drug": "Uridine",
+        "targets": null,
+        "moa_broad": "unclear",
+        "moa_fine": "unclear",
+        "pubchem_cid": 6029.0
+      },
+      {
+        "drug": "Selinexor",
+        "targets": "XPO1",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "unclear",
+        "pubchem_cid": 71481097.0
+      },
+      {
+        "drug": "Furosemide",
+        "targets": "SLC12A1, SLC12A2",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "unclear",
+        "pubchem_cid": 3440.0
+      },
+      {
+        "drug": "Adenosine",
+        "targets": "ADORA1, ADORA2A, ADORA2B, ADORA3",
+        "moa_broad": "unclear",
+        "moa_fine": "unclear",
+        "pubchem_cid": 60961.0
+      },
+      {
+        "drug": "5-Azacytidine",
+        "targets": "DNMT1",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "DNA methyltransferase inhibitor",
+        "pubchem_cid": 9444.0
+      },
+      {
+        "drug": "Clofarabine",
+        "targets": null,
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "DNA synthesis/repair inhibitor",
+        "pubchem_cid": 119182.0
+      },
+      {
+        "drug": "Adenine",
+        "targets": null,
+        "moa_broad": "unclear",
+        "moa_fine": "unclear",
+        "pubchem_cid": 190.0
+      },
+      {
+        "drug": "Allopurinol",
+        "targets": "XDH",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "unclear",
+        "pubchem_cid": 135401907.0
+      },
+      {
+        "drug": "Trifluridine",
+        "targets": null,
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "DNA synthesis/repair inhibitor",
+        "pubchem_cid": 6256.0
+      },
+      {
+        "drug": "Brivudine",
+        "targets": null,
+        "moa_broad": "unclear",
+        "moa_fine": "unclear",
+        "pubchem_cid": 446727.0
+      },
+      {
+        "drug": "Idoxuridine",
+        "targets": null,
+        "moa_broad": "unclear",
+        "moa_fine": "DNA synthesis/repair inhibitor",
+        "pubchem_cid": 5905.0
+      },
+      {
+        "drug": "Decitabine",
+        "targets": "DNMT1, DNMT3A, DNMT3B",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "DNA methyltransferase inhibitor",
+        "pubchem_cid": 451668.0
+      },
+      {
+        "drug": "Lenalidomide (hemihydrate)",
+        "targets": "CRBN, IKZF1, IKZF3",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "unclear",
+        "pubchem_cid": 46220375.0
+      },
+      {
+        "drug": "DT-061",
+        "targets": null,
+        "moa_broad": "activator/agonist",
+        "moa_fine": "unclear",
+        "pubchem_cid": 91885558.0
+      },
+      {
+        "drug": "BAY1125976",
+        "targets": "AKT1, AKT2, AKT3",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "PI3K/AKT inhibitor",
+        "pubchem_cid": 70817911.0
+      },
+      {
+        "drug": "Larotrectinib",
+        "targets": "NTRK1, NTRK2, NTRK3",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "Other TK inhibitor",
+        "pubchem_cid": 46188928.0
+      },
+      {
+        "drug": "Larotrectinib sulfate",
+        "targets": "NTRK1, NTRK2, NTRK3",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "Other TK inhibitor",
+        "pubchem_cid": 67330085.0
+      },
+      {
+        "drug": "olaparib",
+        "targets": "PARP1, PARP2",
+        "moa_broad": "unclear",
+        "moa_fine": "DNA synthesis/repair inhibitor",
+        "pubchem_cid": 23725625.0
+      },
+      {
+        "drug": "Filgotinib",
+        "targets": "JAK1, JAK2, TYK2, JAK3",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "JAK/STAT inhibitor",
+        "pubchem_cid": 49831257.0
+      },
+      {
+        "drug": "ULK-101",
+        "targets": "ULK1, ULK2",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "unclear",
+        "pubchem_cid": 137628686.0
+      },
+      {
+        "drug": "Oxaliplatin",
+        "targets": null,
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "DNA synthesis/repair inhibitor",
+        "pubchem_cid": 9887053.0
+      },
+      {
+        "drug": "Cilostazol",
+        "targets": "PDE3A",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "unclear",
+        "pubchem_cid": 2754.0
+      },
+      {
+        "drug": "LY2090314",
+        "targets": "GSK3B, GSK3A",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "GSK3 inhibitor",
+        "pubchem_cid": 10029385.0
+      },
+      {
+        "drug": "Cobimetinib",
+        "targets": "MAP2K1",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "MEK inhibitor",
+        "pubchem_cid": 16222096.0
+      },
+      {
+        "drug": "Asciminib",
+        "targets": "ABL1",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "Other TK inhibitor",
+        "pubchem_cid": 72165228.0
+      },
+      {
+        "drug": "Capivasertib",
+        "targets": "AKT1, AKT2, AKT3, RPS6KB1, PRKACA, ROCK2, ROCK1",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "PI3K/AKT inhibitor",
+        "pubchem_cid": 25227436.0
+      },
+      {
+        "drug": "Penfluridol",
+        "targets": "DRD2",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "unclear",
+        "pubchem_cid": 33630.0
+      },
+      {
+        "drug": "Lonafarnib",
+        "targets": "HRAS, KRAS, NRAS",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "RAS inhibitor",
+        "pubchem_cid": 148195.0
+      },
+      {
+        "drug": "Pimozide",
+        "targets": "DRD2, DRD3",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "unclear",
+        "pubchem_cid": 16362.0
+      },
+      {
+        "drug": "Clonidine (hydrochloride)",
+        "targets": "ADRA2A, ADRA2B, ADRA2C",
+        "moa_broad": "activator/agonist",
+        "moa_fine": "Adrenoceptor agonist",
+        "pubchem_cid": 20179.0
+      },
+      {
+        "drug": "Brimonidine",
+        "targets": "ADRA2A, ADRA2B, ADRA2C",
+        "moa_broad": "activator/agonist",
+        "moa_fine": "Adrenoceptor agonist",
+        "pubchem_cid": 2435.0
+      },
+      {
+        "drug": "AT7519",
+        "targets": "CDK2, CDK4, CDK5, CDK6, CDK9, CDK1, CDK7, GSK3B",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "CDK inhibitor",
+        "pubchem_cid": 11338033.0
+      },
+      {
+        "drug": "Hydroxyfasudil",
+        "targets": "ROCK1, ROCK2, PRKACA",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "unclear",
+        "pubchem_cid": 3064778.0
+      },
+      {
+        "drug": "BI-78D3",
+        "targets": null,
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "Other MAPK inhibitor",
+        "pubchem_cid": 2747117.0
+      },
+      {
+        "drug": "ETC-206",
+        "targets": null,
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "Protein synthesis inhibitor",
+        "pubchem_cid": 71766360.0
+      },
+      {
+        "drug": "LJI308",
+        "targets": "RPS6KA1, RPS6KA3, RPS6KA2",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "Other MAPK inhibitor",
+        "pubchem_cid": 118704762.0
+      },
+      {
+        "drug": "Bimiralisib",
+        "targets": "PIK3CA, PIK3CB, MTOR",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "PI3K/AKT inhibitor",
+        "pubchem_cid": 58507717.0
+      },
+      {
+        "drug": "Bentamapimod",
+        "targets": "MAPK8, MAPK9, MAPK10",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "Other MAPK inhibitor",
+        "pubchem_cid": 10195250.0
+      },
+      {
+        "drug": "Lipoic acid",
+        "targets": null,
+        "moa_broad": "unclear",
+        "moa_fine": "unclear",
+        "pubchem_cid": 6112.0
+      },
+      {
+        "drug": "Peretinoin",
+        "targets": "RXRA, RXRB, RXRG",
+        "moa_broad": "unclear",
+        "moa_fine": "Retinoic receptor agonist",
+        "pubchem_cid": 6437836.0
+      },
+      {
+        "drug": "IQ 1",
+        "targets": null,
+        "moa_broad": "unclear",
+        "moa_fine": "unclear",
+        "pubchem_cid": 5823908.0
+      },
+      {
+        "drug": "Acetohexamide",
+        "targets": null,
+        "moa_broad": "activator/agonist",
+        "moa_fine": "unclear",
+        "pubchem_cid": 1989.0
+      },
+      {
+        "drug": "Pentoxifylline",
+        "targets": null,
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "unclear",
+        "pubchem_cid": 4740.0
+      },
+      {
+        "drug": "DTP3",
+        "targets": null,
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "unclear",
+        "pubchem_cid": 86295191.0
+      },
+      {
+        "drug": "Acetazolamide",
+        "targets": null,
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "unclear",
+        "pubchem_cid": 1986.0
+      },
+      {
+        "drug": "Pasireotide (acetate)",
+        "targets": "SSTR1, SSTR2, SSTR3, SSTR5",
+        "moa_broad": "activator/agonist",
+        "moa_fine": "unclear",
+        "pubchem_cid": 72205932.0
+      },
+      {
+        "drug": "Chlorhexidine (diacetate)",
+        "targets": null,
+        "moa_broad": "unclear",
+        "moa_fine": "unclear",
+        "pubchem_cid": 9562059.0
+      },
+      {
+        "drug": "Aspirin",
+        "targets": "PTGS1, PTGS2",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "Cyclooxygenase inhibitor",
+        "pubchem_cid": 2244.0
+      },
+      {
+        "drug": "Abiraterone acetate",
+        "targets": "CYP17A1",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "unclear",
+        "pubchem_cid": 9821849.0
+      },
+      {
+        "drug": "Sivelestat (sodium tetrahydrate)",
+        "targets": "ELANE",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "unclear",
+        "pubchem_cid": 23663985.0
+      },
+      {
+        "drug": "Atazanavir (sulfate)",
+        "targets": "CYP3A4",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "unclear",
+        "pubchem_cid": 158550.0
+      },
+      {
+        "drug": "Terfenadine",
+        "targets": "HRH1",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "unclear",
+        "pubchem_cid": 5405.0
+      },
+      {
+        "drug": "Bosentan (hydrate)",
+        "targets": "EDNRA, EDNRB",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "unclear",
+        "pubchem_cid": 185462.0
+      },
+      {
+        "drug": "Dabrafenib",
+        "targets": "BRAF, RAF1",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "RAF inhibitor",
+        "pubchem_cid": 44462760.0
+      },
+      {
+        "drug": "Ralimetinib dimesylate",
+        "targets": "MAPKAPK2, MAPK14, MAPK11",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "Other MAPK inhibitor",
+        "pubchem_cid": 11570805.0
+      },
+      {
+        "drug": "Saquinavir",
+        "targets": null,
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "unclear",
+        "pubchem_cid": 441243.0
+      },
+      {
+        "drug": "Pentagastrin",
+        "targets": "CCKBR",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "unclear",
+        "pubchem_cid": 9853654.0
+      },
+      {
+        "drug": "Anastrozole",
+        "targets": "CYP19A1",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "unclear",
+        "pubchem_cid": 2187.0
+      },
+      {
+        "drug": "Harringtonine",
+        "targets": null,
+        "moa_broad": "unclear",
+        "moa_fine": "Protein synthesis inhibitor",
+        "pubchem_cid": 276389.0
+      },
+      {
+        "drug": "Homoharringtonine",
+        "targets": null,
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "Protein synthesis inhibitor",
+        "pubchem_cid": 285033.0
+      },
+      {
+        "drug": "Flutamide",
+        "targets": "AR",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "Androgen receptor antagonist",
+        "pubchem_cid": 3397.0
+      },
+      {
+        "drug": "Thymopentin",
+        "targets": null,
+        "moa_broad": "unclear",
+        "moa_fine": "unclear",
+        "pubchem_cid": 451417.0
+      },
+      {
+        "drug": "Aliskiren",
+        "targets": "REN",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "unclear",
+        "pubchem_cid": 5493444.0
+      },
+      {
+        "drug": "Verapamil",
+        "targets": "CYP3A4, ABCB1",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "unclear",
+        "pubchem_cid": 2520.0
+      },
+      {
+        "drug": "(R)-Verapamil (hydrochloride)",
+        "targets": "ABCB1",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "unclear",
+        "pubchem_cid": 170014.0
+      },
+      {
+        "drug": "Ritonavir",
+        "targets": null,
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "unclear",
+        "pubchem_cid": 392622.0
+      },
+      {
+        "drug": "Goserelin (acetate)",
+        "targets": "GNRHR",
+        "moa_broad": "activator/agonist",
+        "moa_fine": "unclear",
+        "pubchem_cid": 16052011.0
+      },
+      {
+        "drug": "Bestatin",
+        "targets": "ANPEP",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "unclear",
+        "pubchem_cid": 72172.0
+      },
+      {
+        "drug": "Bestatin (hydrochloride)",
+        "targets": null,
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "unclear",
+        "pubchem_cid": 11957481.0
+      },
+      {
+        "drug": "Imiquimod (maleate)",
+        "targets": "TLR7",
+        "moa_broad": "activator/agonist",
+        "moa_fine": "unclear",
+        "pubchem_cid": 11595577.0
+      },
+      {
+        "drug": "Imiquimod (hydrochloride)",
+        "targets": "TLR7",
+        "moa_broad": "activator/agonist",
+        "moa_fine": "unclear",
+        "pubchem_cid": 13982876.0
+      },
+      {
+        "drug": "Encorafenib",
+        "targets": "BRAF",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "RAF inhibitor",
+        "pubchem_cid": 50922675.0
+      },
+      {
+        "drug": "AZD1390",
+        "targets": "ATM",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "unclear",
+        "pubchem_cid": 126689157.0
+      },
+      {
+        "drug": "Sapanisertib",
+        "targets": "MTOR",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "MTOR inhibitor",
+        "pubchem_cid": 45375953.0
+      },
+      {
+        "drug": "Torkinib",
+        "targets": "MTOR, PDGFRA, PRKDC, PIK3CD, PIK3CG, PIK3CA, PIK3CB, HCK, SRC, KDR, ABL1, EPHB4, EGFR",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "MTOR inhibitor",
+        "pubchem_cid": 135565635.0
+      },
+      {
+        "drug": "Belumosudil",
+        "targets": "ROCK2, ROCK1",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "unclear",
+        "pubchem_cid": 11950170.0
+      },
+      {
+        "drug": "Belumosudil (mesylate)",
+        "targets": "ROCK2, ROCK1",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "unclear",
+        "pubchem_cid": 146681181.0
+      },
+      {
+        "drug": "Esmolol (hydrochloride)",
+        "targets": "ADRB1",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "unclear",
+        "pubchem_cid": 104769.0
+      },
+      {
+        "drug": "Erdafitinib",
+        "targets": "FGFR1, FGFR2, FGFR3, FGFR4",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "Other TK inhibitor",
+        "pubchem_cid": 67462786.0
+      },
+      {
+        "drug": "Malotilate",
+        "targets": "ALOX5",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "unclear",
+        "pubchem_cid": 4006.0
+      },
+      {
+        "drug": "Fenofibrate",
+        "targets": "CYP2C19, CYP2B6, CYP2C9, CYP2C8, CYP3A4, PPARA",
+        "moa_broad": "unclear",
+        "moa_fine": "unclear",
+        "pubchem_cid": 3339.0
+      },
+      {
+        "drug": "MK-8353",
+        "targets": "MAPK3, MAPK1",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "Other MAPK inhibitor",
+        "pubchem_cid": 58282870.0
+      },
+      {
+        "drug": "crizotinib",
+        "targets": "ALK, MET, ROS1",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "Multi-TK inhibitor",
+        "pubchem_cid": 11626560.0
+      },
+      {
+        "drug": "(S)-Crizotinib",
+        "targets": "NUDT1",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "unclear",
+        "pubchem_cid": 56671814.0
+      },
+      {
+        "drug": "Crizotinib (hydrochloride)",
+        "targets": "ALK, MET, ROS1",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "Multi-TK inhibitor",
+        "pubchem_cid": 71576688.0
+      },
+      {
+        "drug": "Aprepitant",
+        "targets": "TACR1",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "unclear",
+        "pubchem_cid": 135413536.0
+      },
+      {
+        "drug": "Cinacalcet",
+        "targets": "CASR",
+        "moa_broad": "activator/agonist",
+        "moa_fine": "unclear",
+        "pubchem_cid": 156419.0
+      },
+      {
+        "drug": "Naproxen",
+        "targets": "PTGS1, PTGS2",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "Cyclooxygenase inhibitor",
+        "pubchem_cid": 156391.0
+      },
+      {
+        "drug": "Zileuton",
+        "targets": "ALOX5",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "unclear",
+        "pubchem_cid": 60490.0
+      },
+      {
+        "drug": "Voriconazole",
+        "targets": null,
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "unclear",
+        "pubchem_cid": 71616.0
+      },
+      {
+        "drug": "Carbidopa (monohydrate)",
+        "targets": "AHR",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "unclear",
+        "pubchem_cid": 2563.0
+      },
+      {
+        "drug": "Silodosin",
+        "targets": "ADRA1A, ADRA1B, ADRA1D",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "unclear",
+        "pubchem_cid": 5312125.0
+      },
+      {
+        "drug": "Darolutamide",
+        "targets": "AR",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "Androgen receptor antagonist",
+        "pubchem_cid": 67171867.0
+      },
+      {
+        "drug": "Benproperine (phosphate)",
+        "targets": "ARPC2",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "unclear",
+        "pubchem_cid": 167811.0
+      },
+      {
+        "drug": "Bicalutamide",
+        "targets": "AR",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "Androgen receptor antagonist",
+        "pubchem_cid": 2375.0
+      },
+      {
+        "drug": "Captopril",
+        "targets": "ACE",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "unclear",
+        "pubchem_cid": 44093.0
+      },
+      {
+        "drug": "Tirabrutinib",
+        "targets": "BTK",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "Other TK inhibitor",
+        "pubchem_cid": 54755438.0
+      },
+      {
+        "drug": "Tirabrutinib (hydrochloride)",
+        "targets": "BTK",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "Other TK inhibitor",
+        "pubchem_cid": 71571562.0
+      },
+      {
+        "drug": "Mifepristone",
+        "targets": "NR3C1, PGR",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "unclear",
+        "pubchem_cid": 55245.0
+      },
+      {
+        "drug": "Fostamatinib (disodium hexahydrate)",
+        "targets": "SYK, FLT3, LYN, LCK",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "Other TK inhibitor",
+        "pubchem_cid": 146673142.0
+      },
+      {
+        "drug": "Temuterkib",
+        "targets": null,
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "Other MAPK inhibitor",
+        "pubchem_cid": 121408882.0
+      },
+      {
+        "drug": "Tetracycline (hydrochloride)",
+        "targets": null,
+        "moa_broad": "unclear",
+        "moa_fine": "unclear",
+        "pubchem_cid": 54704426.0
+      },
+      {
+        "drug": "Glycyrrhizic acid",
+        "targets": null,
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "unclear",
+        "pubchem_cid": 14982.0
+      },
+      {
+        "drug": "Diammonium Glycyrrhizinate",
+        "targets": null,
+        "moa_broad": "unclear",
+        "moa_fine": "unclear",
+        "pubchem_cid": 656656.0
+      },
+      {
+        "drug": "venetoclax",
+        "targets": "BCL2",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "unclear",
+        "pubchem_cid": 49846579.0
+      },
+      {
+        "drug": "Delamanid",
+        "targets": null,
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "unclear",
+        "pubchem_cid": 6480466.0
+      },
+      {
+        "drug": "Dexmedetomidine",
+        "targets": "ADRA2A, ADRA2B, ADRA2C",
+        "moa_broad": "activator/agonist",
+        "moa_fine": "Adrenoceptor agonist",
+        "pubchem_cid": 5311068.0
+      },
+      {
+        "drug": "Ranolazine",
+        "targets": null,
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "unclear",
+        "pubchem_cid": 56959.0
+      },
+      {
+        "drug": "Lopinavir",
+        "targets": null,
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "unclear",
+        "pubchem_cid": 92727.0
+      },
+      {
+        "drug": "Valdecoxib",
+        "targets": "PTGS2",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "Cyclooxygenase inhibitor",
+        "pubchem_cid": 119607.0
+      },
+      {
+        "drug": "Cloxacillin (sodium)",
+        "targets": null,
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "unclear",
+        "pubchem_cid": 23675320.0
+      },
+      {
+        "drug": "Elagolix sodium",
+        "targets": "GNRHR",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "unclear",
+        "pubchem_cid": 24785956.0
+      },
+      {
+        "drug": "palbociclib",
+        "targets": "CDK4, CDK6",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "CDK inhibitor",
+        "pubchem_cid": 5330286.0
+      },
+      {
+        "drug": "Retinoic acid",
+        "targets": "RARB, RARG, RARA, PPARD",
+        "moa_broad": "activator/agonist",
+        "moa_fine": "Retinoic receptor agonist",
+        "pubchem_cid": 444795.0
+      },
+      {
+        "drug": "PH-797804",
+        "targets": "MAPK14",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "Other MAPK inhibitor",
+        "pubchem_cid": 22049997.0
+      },
+      {
+        "drug": "Ponatinib",
+        "targets": "ABL1, PDGFRA, KDR, FGFR1, SRC, KIT",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "Multi-TK inhibitor",
+        "pubchem_cid": 24826799.0
+      },
+      {
+        "drug": "Radotinib",
+        "targets": "ABL1",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "Other TK inhibitor",
+        "pubchem_cid": 16063245.0
+      },
+      {
+        "drug": "NVP-BHG712",
+        "targets": "EPHB4",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "unclear",
+        "pubchem_cid": 16747388.0
+      },
+      {
+        "drug": "Canagliflozin",
+        "targets": "SLC5A2",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "Glucose transporter inhibitor",
+        "pubchem_cid": 24812758.0
+      },
+      {
+        "drug": "MK-3903",
+        "targets": "PRKAA1",
+        "moa_broad": "activator/agonist",
+        "moa_fine": "unclear",
+        "pubchem_cid": 45256689.0
+      },
+      {
+        "drug": "EX229",
+        "targets": "PRKAA1",
+        "moa_broad": "activator/agonist",
+        "moa_fine": "unclear",
+        "pubchem_cid": 45256693.0
+      },
+      {
+        "drug": "Flumatinib (mesylate)",
+        "targets": "ABL1",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "Other TK inhibitor",
+        "pubchem_cid": 46910592.0
+      },
+      {
+        "drug": "Tucatinib",
+        "targets": "ERBB2",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "EGFR/ERBB inhibitor",
+        "pubchem_cid": 51039094.0
+      },
+      {
+        "drug": "Trimetrexate",
+        "targets": "DHFR",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "DNA synthesis/repair inhibitor",
+        "pubchem_cid": 5583.0
+      },
+      {
+        "drug": "APTO-253",
+        "targets": "MYC, KLF4",
+        "moa_broad": "unclear",
+        "moa_fine": "unclear",
+        "pubchem_cid": 11960271.0
+      },
+      {
+        "drug": "Vitamin K4",
+        "targets": null,
+        "moa_broad": "unclear",
+        "moa_fine": "unclear",
+        "pubchem_cid": 11310.0
+      },
+      {
+        "drug": "Panobinostat",
+        "targets": "HDAC1, HDAC2, HDAC3, HDAC6, HDAC8, HDAC10, HDAC11",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "HDAC inhibitor",
+        "pubchem_cid": 6918837.0
+      },
+      {
+        "drug": "Rimonabant",
+        "targets": "CNR1",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "unclear",
+        "pubchem_cid": 104850.0
+      },
+      {
+        "drug": "Rimonabant (Hydrochloride)",
+        "targets": "CNR1",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "unclear",
+        "pubchem_cid": 104849.0
+      },
+      {
+        "drug": "Ligustrazine",
+        "targets": null,
+        "moa_broad": "unclear",
+        "moa_fine": "unclear",
+        "pubchem_cid": 14296.0
+      },
+      {
+        "drug": "Sulfisoxazole",
+        "targets": "EDNRA, EDNRB",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "unclear",
+        "pubchem_cid": 5344.0
+      },
+      {
+        "drug": "Alpelisib",
+        "targets": "PIK3CA",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "PI3K/AKT inhibitor",
+        "pubchem_cid": 56649450.0
+      },
+      {
+        "drug": "Trametinib",
+        "targets": "MAP2K1, MAP2K2",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "MEK inhibitor",
+        "pubchem_cid": 11707110.0
+      },
+      {
+        "drug": "Nevirapine",
+        "targets": null,
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "unclear",
+        "pubchem_cid": 4463.0
+      },
+      {
+        "drug": "Tomivosertib",
+        "targets": null,
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "Protein synthesis inhibitor",
+        "pubchem_cid": 118598754.0
+      },
+      {
+        "drug": "Paclitaxel",
+        "targets": null,
+        "moa_broad": "unclear",
+        "moa_fine": "Microtubule inhibitor",
+        "pubchem_cid": 36314.0
+      },
+      {
+        "drug": "Docetaxel",
+        "targets": null,
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "Microtubule inhibitor",
+        "pubchem_cid": 148124.0
+      },
+      {
+        "drug": "Docetaxel (Trihydrate)",
+        "targets": "TUBB1, TUBB3, TUBB4B, TUBB4A, TUBB2A, TUBB2B",
+        "moa_broad": "unclear",
+        "moa_fine": "Microtubule inhibitor",
+        "pubchem_cid": 148123.0
+      },
+      {
+        "drug": "Roxadustat",
+        "targets": null,
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "unclear",
+        "pubchem_cid": 11256664.0
+      },
+      {
+        "drug": "Thymol",
+        "targets": "TRPA1",
+        "moa_broad": "activator/agonist",
+        "moa_fine": "unclear",
+        "pubchem_cid": 6989.0
+      },
+      {
+        "drug": "Gemfibrozil",
+        "targets": "PPARA, CYP2C9, CYP2C19, CYP2C8, CYP1A2",
+        "moa_broad": "unclear",
+        "moa_fine": "unclear",
+        "pubchem_cid": 3463.0
+      },
+      {
+        "drug": "Vortioxetine",
+        "targets": "SLC6A4, HTR3A, HTR7",
+        "moa_broad": "unclear",
+        "moa_fine": "unclear",
+        "pubchem_cid": 9966051.0
+      },
+      {
+        "drug": "OTS514",
+        "targets": "MAP3K8",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "Other MAPK inhibitor",
+        "pubchem_cid": 67448836.0
+      },
+      {
+        "drug": "Pralsetinib",
+        "targets": "RET",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "Other TK inhibitor",
+        "pubchem_cid": 129073603.0
+      },
+      {
+        "drug": "Menadione",
+        "targets": null,
+        "moa_broad": "unclear",
+        "moa_fine": "unclear",
+        "pubchem_cid": 4055.0
+      },
+      {
+        "drug": "Ciclopirox",
+        "targets": null,
+        "moa_broad": "unclear",
+        "moa_fine": "unclear",
+        "pubchem_cid": 2749.0
+      },
+      {
+        "drug": "Methylthiouracil",
+        "targets": null,
+        "moa_broad": "unclear",
+        "moa_fine": "unclear",
+        "pubchem_cid": 667493.0
+      },
+      {
+        "drug": "Tolcapone",
+        "targets": "COMT",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "unclear",
+        "pubchem_cid": 4659569.0
+      },
+      {
+        "drug": "Tolmetin",
+        "targets": "PTGS1, PTGS2",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "Cyclooxygenase inhibitor",
+        "pubchem_cid": 5509.0
+      },
+      {
+        "drug": "Celecoxib",
+        "targets": "PTGS2",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "Cyclooxygenase inhibitor",
+        "pubchem_cid": 2662.0
+      },
+      {
+        "drug": "S-Adenosyl-L-methionine (disulfate tosylate)",
+        "targets": null,
+        "moa_broad": "unclear",
+        "moa_fine": "unclear",
+        "pubchem_cid": 9875462.0
+      },
+      {
+        "drug": "Lapatinib ditosylate",
+        "targets": "EGFR, ERBB2",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "EGFR/ERBB inhibitor",
+        "pubchem_cid": 11557040.0
+      },
+      {
+        "drug": "LY-2584702 (tosylate salt)",
+        "targets": "RPS6KB1",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "MTOR inhibitor",
+        "pubchem_cid": 46205871.0
+      },
+      {
+        "drug": "Edoxaban (tosylate monohydrate)",
+        "targets": "F10",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "unclear",
+        "pubchem_cid": 25022378.0
+      },
+      {
+        "drug": "Lumateperone (tosylate)",
+        "targets": "HTR2A, DRD2",
+        "moa_broad": "unclear",
+        "moa_fine": "unclear",
+        "pubchem_cid": 44241743.0
+      },
+      {
+        "drug": "Mozavaptan",
+        "targets": "AVPR2",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "unclear",
+        "pubchem_cid": 119369.0
+      },
+      {
+        "drug": "Bexarotene",
+        "targets": "RXRA, RXRB, RXRG",
+        "moa_broad": "activator/agonist",
+        "moa_fine": "Retinoic receptor agonist",
+        "pubchem_cid": 82146.0
+      },
+      {
+        "drug": "Sulfatinib",
+        "targets": "FLT1, KDR, FLT4, FGFR1, CSF1R",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "Multi-TK inhibitor",
+        "pubchem_cid": 52920501.0
+      },
+      {
+        "drug": "Olanzapine",
+        "targets": "HTR2A, HTR2C, DRD2, DRD4, ADRA1A, ADRA1B, ADRA1D, HTR6, CHRM1, CHRM2, CHRM3, CHRM4, CHRM5",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "unclear",
+        "pubchem_cid": 135398745.0
+      },
+      {
+        "drug": "AZD-7648",
+        "targets": "PRKDC",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "DNA synthesis/repair inhibitor",
+        "pubchem_cid": 135151360.0
+      },
+      {
+        "drug": "Megestrol",
+        "targets": null,
+        "moa_broad": "unclear",
+        "moa_fine": "unclear",
+        "pubchem_cid": 19090.0
+      },
+      {
+        "drug": "Omeprazole (sodium)",
+        "targets": null,
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "unclear",
+        "pubchem_cid": 12108541.0
+      },
+      {
+        "drug": "Omeprazole",
+        "targets": null,
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "unclear",
+        "pubchem_cid": 4594.0
+      },
+      {
+        "drug": "Fedratinib (hydrochloride hydrate)",
+        "targets": "JAK2, FLT3, RET",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "JAK/STAT inhibitor",
+        "pubchem_cid": 67517580.0
+      },
+      {
+        "drug": "Meloxicam",
+        "targets": "PTGS1, PTGS2",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "Cyclooxygenase inhibitor",
+        "pubchem_cid": 54677470.0
+      },
+      {
+        "drug": "Pyridoxine",
+        "targets": null,
+        "moa_broad": "unclear",
+        "moa_fine": "unclear",
+        "pubchem_cid": 1054.0
+      },
+      {
+        "drug": "Pyridoxine (hydrochloride)",
+        "targets": null,
+        "moa_broad": "unclear",
+        "moa_fine": "unclear",
+        "pubchem_cid": 6019.0
+      },
+      {
+        "drug": "Ornidazole",
+        "targets": null,
+        "moa_broad": "unclear",
+        "moa_fine": "unclear",
+        "pubchem_cid": 28061.0
+      },
+      {
+        "drug": "Raltitrexed",
+        "targets": "TYMS",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "DNA synthesis/repair inhibitor",
+        "pubchem_cid": 135400182.0
+      },
+      {
+        "drug": "BI-3406",
+        "targets": "KRAS, SOS1",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "RAS inhibitor",
+        "pubchem_cid": 138911318.0
+      },
+      {
+        "drug": "Triamcinolone",
+        "targets": "NR3C1",
+        "moa_broad": "unclear",
+        "moa_fine": "Glucocorticoid receptor agonist",
+        "pubchem_cid": 31307.0
+      },
+      {
+        "drug": "Drospirenone",
+        "targets": null,
+        "moa_broad": "unclear",
+        "moa_fine": "unclear",
+        "pubchem_cid": 68873.0
+      },
+      {
+        "drug": "Eplerenone",
+        "targets": "NR3C2",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "unclear",
+        "pubchem_cid": 443872.0
+      },
+      {
+        "drug": "Quinestrol",
+        "targets": null,
+        "moa_broad": "unclear",
+        "moa_fine": "unclear",
+        "pubchem_cid": 9046.0
+      },
+      {
+        "drug": "Estrone sulfate (potassium)",
+        "targets": null,
+        "moa_broad": "unclear",
+        "moa_fine": "unclear",
+        "pubchem_cid": 23674502.0
+      },
+      {
+        "drug": "Finasteride",
+        "targets": "SRD5A2",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "unclear",
+        "pubchem_cid": 57363.0
+      },
+      {
+        "drug": "Fulvestrant",
+        "targets": "ESR1",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "unclear",
+        "pubchem_cid": 104741.0
+      },
+      {
+        "drug": "Monocrotaline",
+        "targets": "SLC22A1, SLC22A2",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "unclear",
+        "pubchem_cid": 9415.0
+      },
+      {
+        "drug": "Ouabain (Octahydrate)",
+        "targets": null,
+        "moa_broad": "unclear",
+        "moa_fine": "unclear",
+        "pubchem_cid": 6364534.0
+      },
+      {
+        "drug": "Rutin (trihydrate)",
+        "targets": null,
+        "moa_broad": "unclear",
+        "moa_fine": "unclear",
+        "pubchem_cid": 16218542.0
+      },
+      {
+        "drug": "Hesperidin",
+        "targets": null,
+        "moa_broad": "unclear",
+        "moa_fine": "unclear",
+        "pubchem_cid": 10621.0
+      },
+      {
+        "drug": "Digitoxin",
+        "targets": null,
+        "moa_broad": "unclear",
+        "moa_fine": "unclear",
+        "pubchem_cid": 441207.0
+      },
+      {
+        "drug": "Doxorubicin (hydrochloride)",
+        "targets": "TOP2A, TOP2B, TOP1",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "DNA synthesis/repair inhibitor",
+        "pubchem_cid": 443939.0
+      },
+      {
+        "drug": "Epirubicin (hydrochloride)",
+        "targets": "TOP2A",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "DNA synthesis/repair inhibitor",
+        "pubchem_cid": 65348.0
+      },
+      {
+        "drug": "Idarubicin (hydrochloride)",
+        "targets": "TOP2A",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "DNA synthesis/repair inhibitor",
+        "pubchem_cid": 636362.0
+      },
+      {
+        "drug": "Plicamycin",
+        "targets": "SP1, GSTM2",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "unclear",
+        "pubchem_cid": 163659.0
+      },
+      {
+        "drug": "Rifaximin",
+        "targets": null,
+        "moa_broad": "unclear",
+        "moa_fine": "unclear",
+        "pubchem_cid": 6436173.0
+      },
+      {
+        "drug": "Doxycycline (monohydrate)",
+        "targets": "MMP7, MMP8, MMP9, MMP13, MMP14",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "unclear",
+        "pubchem_cid": 54684461.0
+      },
+      {
+        "drug": "Fusidic acid",
+        "targets": null,
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "unclear",
+        "pubchem_cid": 3000226.0
+      },
+      {
+        "drug": "Ipatasertib",
+        "targets": "AKT1, AKT2, AKT3",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "PI3K/AKT inhibitor",
+        "pubchem_cid": 24788740.0
+      },
+      {
+        "drug": "Medroxyprogesterone acetate",
+        "targets": "PGR",
+        "moa_broad": "unclear",
+        "moa_fine": "unclear",
+        "pubchem_cid": 6279.0
+      },
+      {
+        "drug": "Methylprednisolone succinate",
+        "targets": "NR3C1",
+        "moa_broad": "unclear",
+        "moa_fine": "Glucocorticoid receptor agonist",
+        "pubchem_cid": 16923.0
+      },
+      {
+        "drug": "Dexamethasone",
+        "targets": "NR3C1",
+        "moa_broad": "activator/agonist",
+        "moa_fine": "Glucocorticoid receptor agonist",
+        "pubchem_cid": 5743.0
+      },
+      {
+        "drug": "Dihydroartemisinin",
+        "targets": null,
+        "moa_broad": "unclear",
+        "moa_fine": "unclear",
+        "pubchem_cid": 3000518.0
+      },
+      {
+        "drug": "Artesunate",
+        "targets": null,
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "JAK/STAT inhibitor",
+        "pubchem_cid": 6917864.0
+      },
+      {
+        "drug": "Artemether",
+        "targets": null,
+        "moa_broad": "unclear",
+        "moa_fine": "unclear",
+        "pubchem_cid": 68911.0
+      },
+      {
+        "drug": "Rapamycin",
+        "targets": "MTOR, FKBP1A",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "MTOR inhibitor",
+        "pubchem_cid": 5284616.0
+      },
+      {
+        "drug": "Temsirolimus",
+        "targets": "MTOR",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "MTOR inhibitor",
+        "pubchem_cid": 6918289.0
+      },
+      {
+        "drug": "Everolimus",
+        "targets": "MTOR, FKBP1A",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "MTOR inhibitor",
+        "pubchem_cid": 6442177.0
+      },
+      {
+        "drug": "Tofacitinib",
+        "targets": "JAK1, JAK2, JAK3",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "JAK/STAT inhibitor",
+        "pubchem_cid": 9926791.0
+      },
+      {
+        "drug": "Tofacitinib (citrate)",
+        "targets": "JAK1, JAK2, JAK3",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "JAK/STAT inhibitor",
+        "pubchem_cid": 10174505.0
+      },
+      {
+        "drug": "Sonidegib",
+        "targets": "SMO",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "Sonic inhibitor",
+        "pubchem_cid": 24775005.0
+      },
+      {
+        "drug": "AZD-8055",
+        "targets": "MTOR",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "MTOR inhibitor",
+        "pubchem_cid": 25262965.0
+      },
+      {
+        "drug": "Elimusertib hydrochloride",
+        "targets": "ATR",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "unclear",
+        "pubchem_cid": 118869362.0
+      },
+      {
+        "drug": "Clobetasol propionate",
+        "targets": "CYP3A5,CYP3A4",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "unclear",
+        "pubchem_cid": 32798.0
+      },
+      {
+        "drug": "Betamethasone dipropionate",
+        "targets": "NR3C1",
+        "moa_broad": "activator/agonist",
+        "moa_fine": "Glucocorticoid receptor agonist",
+        "pubchem_cid": 21800.0
+      },
+      {
+        "drug": "Posaconazole",
+        "targets": null,
+        "moa_broad": "unclear",
+        "moa_fine": "unclear",
+        "pubchem_cid": 468595.0
+      },
+      {
+        "drug": "Pravastatin (sodium)",
+        "targets": "HMGCR",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "unclear",
+        "pubchem_cid": 16759173.0
+      },
+      {
+        "drug": "Ivermectin",
+        "targets": null,
+        "moa_broad": "unclear",
+        "moa_fine": "unclear",
+        "pubchem_cid": 6321424.0
+      },
+      {
+        "drug": "Topotecan (hydrochloride)",
+        "targets": "TOP1",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "DNA synthesis/repair inhibitor",
+        "pubchem_cid": 60699.0
+      },
+      {
+        "drug": "Vinblastine (sulfate)",
+        "targets": null,
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "Microtubule inhibitor",
+        "pubchem_cid": 5388983.0
+      },
+      {
+        "drug": "vincristine",
+        "targets": null,
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "Microtubule inhibitor",
+        "pubchem_cid": 249332.0
+      },
+      {
+        "drug": "Indacaterol (maleate)",
+        "targets": "ADRB2",
+        "moa_broad": "activator/agonist",
+        "moa_fine": "Adrenoceptor agonist",
+        "pubchem_cid": 9827599.0
+      },
+      {
+        "drug": "Pimitespib",
+        "targets": "HSP90AA1, HSP90AB1",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "unclear",
+        "pubchem_cid": 67501411.0
+      },
+      {
+        "drug": "Irinotecan",
+        "targets": "TOP1",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "DNA synthesis/repair inhibitor",
+        "pubchem_cid": 60838.0
+      },
+      {
+        "drug": "Irinotecan (hydrochloride)",
+        "targets": "TOP1",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "DNA synthesis/repair inhibitor",
+        "pubchem_cid": 74990.0
+      },
+      {
+        "drug": "Dinaciclib",
+        "targets": "CDK1, CDK2, CDK5, CDK9",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "CDK inhibitor",
+        "pubchem_cid": 46926350.0
+      },
+      {
+        "drug": "Pioglitazone",
+        "targets": "PPARG",
+        "moa_broad": "activator/agonist",
+        "moa_fine": "unclear",
+        "pubchem_cid": 4829.0
+      },
+      {
+        "drug": "Volasertib",
+        "targets": "PLK1, PLK2, PLK3",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "unclear",
+        "pubchem_cid": 10461508.0
+      },
+      {
+        "drug": "Cyclosporin A",
+        "targets": "PPP3CA, PPP3CB, PPP3CC",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "unclear",
+        "pubchem_cid": 5284373.0
+      },
+      {
+        "drug": "Erythromycin",
+        "targets": null,
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "unclear",
+        "pubchem_cid": 12560.0
+      },
+      {
+        "drug": "Azithromycin (hydrate)",
+        "targets": null,
+        "moa_broad": "unclear",
+        "moa_fine": "unclear",
+        "pubchem_cid": 3033819.0
+      },
+      {
+        "drug": "Perindopril (erbumine)",
+        "targets": "STAT3, ACE",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "unclear",
+        "pubchem_cid": 441313.0
+      },
+      {
+        "drug": "Sildenafil",
+        "targets": "PDE5A",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "unclear",
+        "pubchem_cid": 135398744.0
+      },
+      {
+        "drug": "Budesonide",
+        "targets": "NR3C1",
+        "moa_broad": "activator/agonist",
+        "moa_fine": "Glucocorticoid receptor agonist",
+        "pubchem_cid": 5281004.0
+      },
+      {
+        "drug": "Hexylresorcinol",
+        "targets": null,
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "unclear",
+        "pubchem_cid": 3610.0
+      },
+      {
+        "drug": "Oleic acid",
+        "targets": null,
+        "moa_broad": "activator/agonist",
+        "moa_fine": "unclear",
+        "pubchem_cid": 445639.0
+      },
+      {
+        "drug": "Fingolimod (hydrochloride)",
+        "targets": "PAK1",
+        "moa_broad": "unclear",
+        "moa_fine": "unclear",
+        "pubchem_cid": 107969.0
+      },
+      {
+        "drug": "Daptomycin",
+        "targets": null,
+        "moa_broad": "unclear",
+        "moa_fine": "unclear",
+        "pubchem_cid": 21585658.0
+      },
+      {
+        "drug": "Orlistat",
+        "targets": null,
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "unclear",
+        "pubchem_cid": 3034010.0
+      },
+      {
+        "drug": "Levobupivacaine (hydrochloride)",
+        "targets": "SCN5A",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "unclear",
+        "pubchem_cid": 117965.0
+      },
+      {
+        "drug": "Proglumide",
+        "targets": "CCKBR, CCKAR",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "unclear",
+        "pubchem_cid": 4922.0
+      },
+      {
+        "drug": "Ropivacaine (hydrochloride monohydrate)",
+        "targets": null,
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "unclear",
+        "pubchem_cid": 6918111.0
+      },
+      {
+        "drug": "Macitentan",
+        "targets": "EDNRA, EDNRB",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "unclear",
+        "pubchem_cid": 16004692.0
+      },
+      {
+        "drug": "Vemurafenib",
+        "targets": "BRAF",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "RAF inhibitor",
+        "pubchem_cid": 42611257.0
+      },
+      {
+        "drug": "Lidocaine (hydrochloride)",
+        "targets": "MAP2K1, MAPK1, NFKB1",
+        "moa_broad": "unclear",
+        "moa_fine": "unclear",
+        "pubchem_cid": 6314.0
+      },
+      {
+        "drug": "Sunitinib",
+        "targets": "KDR, PDGFRB",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "Multi-TK inhibitor",
+        "pubchem_cid": 5329102.0
+      },
+      {
+        "drug": "Procainamide (hydrochloride)",
+        "targets": "DNMT1",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "DNA methyltransferase inhibitor",
+        "pubchem_cid": 66068.0
+      },
+      {
+        "drug": "Lucanthone",
+        "targets": null,
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "unclear",
+        "pubchem_cid": 10180.0
+      },
+      {
+        "drug": "RMC-6236",
+        "targets": "KRAS",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "RAS inhibitor",
+        "pubchem_cid": 164726578.0
+      },
+      {
+        "drug": "Pemigatinib",
+        "targets": "FGFR1, FGFR2, FGFR3, FGFR4",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "Other TK inhibitor",
+        "pubchem_cid": 86705695.0
+      },
+      {
+        "drug": "Infigratinib",
+        "targets": "FGFR1, FGFR2, FGFR3, FGFR4",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "Other TK inhibitor",
+        "pubchem_cid": 53235510.0
+      },
+      {
+        "drug": "NG25",
+        "targets": "MAP4K2, MAP3K7, LYN, ABL1, ABL2, FER, SRC, EPHA2, EPHB2, EPHB4, ZAK, ZKSCAN1, RAF1",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "Other MAPK inhibitor",
+        "pubchem_cid": 53340664.0
+      },
+      {
+        "drug": "Abemaciclib",
+        "targets": "CDK4, CDK6",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "CDK inhibitor",
+        "pubchem_cid": 46220502.0
+      },
+      {
+        "drug": "Bimatoprost",
+        "targets": null,
+        "moa_broad": "unclear",
+        "moa_fine": "unclear",
+        "pubchem_cid": 5311027.0
+      },
+      {
+        "drug": "Dorzolamide (hydrochloride)",
+        "targets": "CA2",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "unclear",
+        "pubchem_cid": 6918132.0
+      },
+      {
+        "drug": "Tazarotene",
+        "targets": "RARA, RARB, RARG",
+        "moa_broad": "activator/agonist",
+        "moa_fine": "Retinoic receptor agonist",
+        "pubchem_cid": 5381.0
+      },
+      {
+        "drug": "Neratinib",
+        "targets": "EGFR, ERBB2",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "EGFR/ERBB inhibitor",
+        "pubchem_cid": 9915743.0
+      },
+      {
+        "drug": "Neratinib (maleate)",
+        "targets": "EGFR, ERBB2",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "EGFR/ERBB inhibitor",
+        "pubchem_cid": 67307512.0
+      },
+      {
+        "drug": "Dapagliflozin",
+        "targets": "SLC5A2",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "Glucose transporter inhibitor",
+        "pubchem_cid": 9887712.0
+      },
+      {
+        "drug": "Dapagliflozin ((2S)-1,2-propanediol, hydrate)",
+        "targets": "SLC5A2",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "Glucose transporter inhibitor",
+        "pubchem_cid": 24906252.0
+      },
+      {
+        "drug": "Auranofin",
+        "targets": "TXNRD1, TXNRD2",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "unclear",
+        "pubchem_cid": 24199313.0
+      },
+      {
+        "drug": "TAK-901",
+        "targets": "AURKB",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "unclear",
+        "pubchem_cid": 16124208.0
+      },
+      {
+        "drug": "Loperamide (hydrochloride)",
+        "targets": null,
+        "moa_broad": "unclear",
+        "moa_fine": "unclear",
+        "pubchem_cid": 71420.0
+      },
+      {
+        "drug": "Ribociclib",
+        "targets": "CDK4, CDK6",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "CDK inhibitor",
+        "pubchem_cid": 44631912.0
+      },
+      {
+        "drug": "Altretamine",
+        "targets": null,
+        "moa_broad": "unclear",
+        "moa_fine": "DNA synthesis/repair inhibitor",
+        "pubchem_cid": 2123.0
+      },
+      {
+        "drug": "Demeclocycline",
+        "targets": null,
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "unclear",
+        "pubchem_cid": 54680690.0
+      },
+      {
+        "drug": "Afatinib",
+        "targets": "EGFR, ERBB2",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "EGFR/ERBB inhibitor",
+        "pubchem_cid": 10184653.0
+      },
+      {
+        "drug": "Relugolix",
+        "targets": "GNRHR",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "unclear",
+        "pubchem_cid": 10348973.0
+      },
+      {
+        "drug": "Citalopram (hydrobromide)",
+        "targets": "SLC6A4",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "unclear",
+        "pubchem_cid": 77995.0
+      },
+      {
+        "drug": "Almonertinib (hydrochloride)",
+        "targets": "EGFR",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "EGFR/ERBB inhibitor",
+        "pubchem_cid": 137319707.0
+      },
+      {
+        "drug": "Almonertinib (mesylate)",
+        "targets": "EGFR",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "EGFR/ERBB inhibitor",
+        "pubchem_cid": 162368359.0
+      },
+      {
+        "drug": "Diphenhydramine",
+        "targets": "HRH1",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "unclear",
+        "pubchem_cid": 3100.0
+      },
+      {
+        "drug": "ML264",
+        "targets": "KLF5",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "unclear",
+        "pubchem_cid": 51003603.0
+      },
+      {
+        "drug": "Methotrexate",
+        "targets": "DHFR",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "DNA synthesis/repair inhibitor",
+        "pubchem_cid": 126941.0
+      },
+      {
+        "drug": "Ivabradine (hydrochloride)",
+        "targets": "HCN4",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "unclear",
+        "pubchem_cid": 3045381.0
+      },
+      {
+        "drug": "Rosiglitazone",
+        "targets": "PPARG, TRPC5, TRPM3",
+        "moa_broad": "unclear",
+        "moa_fine": "unclear",
+        "pubchem_cid": 77999.0
+      },
+      {
+        "drug": "Piroxicam",
+        "targets": "PTGS1, PTGS2",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "Cyclooxygenase inhibitor",
+        "pubchem_cid": 54676228.0
+      },
+      {
+        "drug": "c-Kit-IN-1",
+        "targets": "KIT, MET, KDR, PDGFRA, PDGFRB",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "Multi-TK inhibitor",
+        "pubchem_cid": 46208890.0
+      },
+      {
+        "drug": "CP21R7",
+        "targets": "GSK3B, PRKCA",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "GSK3 inhibitor",
+        "pubchem_cid": 5327711.0
+      },
+      {
+        "drug": "9-ING-41",
+        "targets": "GSK3B",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "GSK3 inhibitor",
+        "pubchem_cid": 44582816.0
+      },
+      {
+        "drug": "Binimetinib",
+        "targets": "MAP2K1, MAP2K2",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "MEK inhibitor",
+        "pubchem_cid": 10288191.0
+      },
+      {
+        "drug": "TAK-733",
+        "targets": "MAP2K1",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "MEK inhibitor",
+        "pubchem_cid": 24963252.0
+      },
+      {
+        "drug": "Bendamustine",
+        "targets": null,
+        "moa_broad": "unclear",
+        "moa_fine": "DNA synthesis/repair inhibitor",
+        "pubchem_cid": 65628.0
+      },
+      {
+        "drug": "Benztropine (mesylate)",
+        "targets": null,
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "unclear",
+        "pubchem_cid": 238053.0
+      },
+      {
+        "drug": "Tadalafil",
+        "targets": "PDE5A",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "unclear",
+        "pubchem_cid": 110635.0
+      },
+      {
+        "drug": "Vandetanib",
+        "targets": "EGFR, KDR",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "Multi-TK inhibitor",
+        "pubchem_cid": 3081361.0
+      },
+      {
+        "drug": "Glasdegib",
+        "targets": "SMO",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "Sonic inhibitor",
+        "pubchem_cid": 25166913.0
+      },
+      {
+        "drug": "Isocorydine",
+        "targets": null,
+        "moa_broad": "unclear",
+        "moa_fine": "unclear",
+        "pubchem_cid": 10143.0
+      },
+      {
+        "drug": "Berbamine",
+        "targets": "CACNA1C",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "unclear",
+        "pubchem_cid": 275182.0
+      },
+      {
+        "drug": "Berbamine (dihydrochloride)",
+        "targets": null,
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "unclear",
+        "pubchem_cid": 16217067.0
+      },
+      {
+        "drug": "Cepharanthine",
+        "targets": "CYP3A4, CYP2E1, CYP2C9",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "unclear",
+        "pubchem_cid": 10206.0
+      },
+      {
+        "drug": "Sinomenine",
+        "targets": "OPRM1",
+        "moa_broad": "unclear",
+        "moa_fine": "unclear",
+        "pubchem_cid": 5459308.0
+      },
+      {
+        "drug": "Adagrasib",
+        "targets": "KRAS",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "RAS inhibitor",
+        "pubchem_cid": 138611145.0
+      },
+      {
+        "drug": "LB-100",
+        "targets": "PPP2CA, PPP2CB",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "unclear",
+        "pubchem_cid": 3578572.0
+      },
+      {
+        "drug": "Entrectinib",
+        "targets": "NTRK1, NTRK2, NTRK3, ROS1, ALK",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "Other TK inhibitor",
+        "pubchem_cid": 25141092.0
+      },
+      {
+        "drug": "AZD2858",
+        "targets": "GSK3B, GSK3A",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "GSK3 inhibitor",
+        "pubchem_cid": 10138980.0
+      },
+      {
+        "drug": "Capmatinib",
+        "targets": "MET",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "EGFR/ERBB inhibitor",
+        "pubchem_cid": 25145656.0
+      },
+      {
+        "drug": "Apalutamide",
+        "targets": "AR",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "Androgen receptor antagonist",
+        "pubchem_cid": 24872560.0
+      },
+      {
+        "drug": "Regorafenib",
+        "targets": "BRAF, FLT1, FLT4, KDR, KIT, PDGFRB, RAF1, RET, TEK",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "Multi-TK inhibitor",
+        "pubchem_cid": 11167602.0
+      },
+      {
+        "drug": "Phenylephrine (hydrochloride)",
+        "targets": "ADRA1A, ADRA1B, ADRA1D",
+        "moa_broad": "activator/agonist",
+        "moa_fine": "Adrenoceptor agonist",
+        "pubchem_cid": 5284443.0
+      },
+      {
+        "drug": "Rucaparib (phosphate)",
+        "targets": "PARP1, PARP2, PARP3",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "DNA synthesis/repair inhibitor",
+        "pubchem_cid": 9931953.0
+      },
+      {
+        "drug": "Clopidogrel",
+        "targets": "P2RY12",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "unclear",
+        "pubchem_cid": 60606.0
+      },
+      {
+        "drug": "Dimethyl fumarate",
+        "targets": "NFE2L2",
+        "moa_broad": "activator/agonist",
+        "moa_fine": "unclear",
+        "pubchem_cid": 637568.0
+      },
+      {
+        "drug": "Methyl aminolevulinate (hydrochloride)",
+        "targets": null,
+        "moa_broad": "unclear",
+        "moa_fine": "unclear",
+        "pubchem_cid": 157921.0
+      },
+      {
+        "drug": "Mebendazole",
+        "targets": "TUBA1A, TUBA1B, TUBA1C, TUBB, TUBB1, TUBB2A, TUBB3, TUBB4A, TUBB4B, TUBB6",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "Microtubule inhibitor",
+        "pubchem_cid": 4030.0
+      },
+      {
+        "drug": "Tranilast",
+        "targets": "PLA2G2A, EGR1",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "unclear",
+        "pubchem_cid": 5282230.0
+      },
+      {
+        "drug": "Gefitinib",
+        "targets": "EGFR",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "EGFR/ERBB inhibitor",
+        "pubchem_cid": 123631.0
+      },
+      {
+        "drug": "Simotinib",
+        "targets": "EGFR",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "EGFR/ERBB inhibitor",
+        "pubchem_cid": 16735117.0
+      },
+      {
+        "drug": "Bergenin",
+        "targets": null,
+        "moa_broad": "unclear",
+        "moa_fine": "unclear",
+        "pubchem_cid": 66065.0
+      },
+      {
+        "drug": "Ferulic acid",
+        "targets": "FGFR1, FGFR2",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "Other TK inhibitor",
+        "pubchem_cid": 445858.0
+      },
+      {
+        "drug": "Amsacrine",
+        "targets": "TOP2A",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "DNA synthesis/repair inhibitor",
+        "pubchem_cid": 2179.0
+      },
+      {
+        "drug": "Palmatine (chloride)",
+        "targets": "IDO1, WNV NS2B-NS3",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "unclear",
+        "pubchem_cid": 73442.0
+      },
+      {
+        "drug": "Berberine (chloride hydrate)",
+        "targets": null,
+        "moa_broad": "unclear",
+        "moa_fine": "unclear",
+        "pubchem_cid": 155074.0
+      },
+      {
+        "drug": "Futibatinib",
+        "targets": "FGFR1, FGFR2, FGFR3, FGFR4",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "Other TK inhibitor",
+        "pubchem_cid": 71621331.0
+      },
+      {
+        "drug": "Tubulin inhibitor 6",
+        "targets": null,
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "Microtubule inhibitor",
+        "pubchem_cid": 2359994.0
+      },
+      {
+        "drug": "Anethole trithione",
+        "targets": null,
+        "moa_broad": "unclear",
+        "moa_fine": "unclear",
+        "pubchem_cid": 2194.0
+      },
+      {
+        "drug": "Cabozantinib (S-malate)",
+        "targets": "MET, KDR, AXL",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "Multi-TK inhibitor",
+        "pubchem_cid": 25102846.0
+      },
+      {
+        "drug": "Fluvoxamine",
+        "targets": "SLC6A4",
+        "moa_broad": "unclear",
+        "moa_fine": "unclear",
+        "pubchem_cid": 5324346.0
+      },
+      {
+        "drug": "Fluvoxamine (maleate)",
+        "targets": null,
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "unclear",
+        "pubchem_cid": 9560989.0
+      },
+      {
+        "drug": "Erlotinib",
+        "targets": "EGFR",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "EGFR/ERBB inhibitor",
+        "pubchem_cid": 176870.0
+      },
+      {
+        "drug": "Belzutifan",
+        "targets": "EPAS1",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "unclear",
+        "pubchem_cid": 117947097.0
+      },
+      {
+        "drug": "Vismodegib",
+        "targets": "SMO, ABCB1, ABCG2",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "Sonic inhibitor",
+        "pubchem_cid": 24776445.0
+      },
+      {
+        "drug": "Nimesulide",
+        "targets": "PTGS2",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "Cyclooxygenase inhibitor",
+        "pubchem_cid": 4495.0
+      },
+      {
+        "drug": "Nafamostat (mesylate)",
+        "targets": null,
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "unclear",
+        "pubchem_cid": 5311180.0
+      },
+      {
+        "drug": "Busulfan",
+        "targets": null,
+        "moa_broad": "unclear",
+        "moa_fine": "DNA synthesis/repair inhibitor",
+        "pubchem_cid": 2478.0
+      },
+      {
+        "drug": "18β-Glycyrrhetinic acid",
+        "targets": null,
+        "moa_broad": "unclear",
+        "moa_fine": "unclear",
+        "pubchem_cid": 10114.0
+      },
+      {
+        "drug": "Trametinib (DMSO_TF solvate)",
+        "targets": "MAP2K1, MAP2K2",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "MEK inhibitor",
+        "pubchem_cid": 11707110.0
+      },
+      {
+        "drug": "Sacubitril/Valsartan",
+        "targets": "AGTR1",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "unclear",
+        "pubchem_cid": null
+      },
+      {
+        "drug": "Pitavastatin (Calcium)",
+        "targets": "HMGCR",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "unclear",
+        "pubchem_cid": 5282451.0
+      },
+      {
+        "drug": "Verteporfin",
+        "targets": "YAP1",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "unclear",
+        "pubchem_cid": null
+      },
+      {
+        "drug": "Quinidine (15% dihydroquinidine)",
+        "targets": "KCNH2",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "unclear",
+        "pubchem_cid": 441074.0
+      },
+      {
+        "drug": "Canagliflozin (hemihydrate)",
+        "targets": "SLC5A2",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "Glucose transporter inhibitor",
+        "pubchem_cid": 24997615.0
+      },
+      {
+        "drug": "Osimertinib (mesylate)",
+        "targets": "EGFR",
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "EGFR/ERBB inhibitor",
+        "pubchem_cid": 78357807.0
+      },
+      {
+        "drug": "γ-Oryzanol",
+        "targets": null,
+        "moa_broad": "inhibitor/antagonist",
+        "moa_fine": "DNA methyltransferase inhibitor",
+        "pubchem_cid": 5282164.0
+      }
+    ],
+    "chembl_drugs": {
+      "vaborbactam": {
+        "candidate_name": "Vaborbactam",
+        "chembl_id": "CHEMBL3317857",
+        "curated_mechanisms": [
+          {
+            "action_type": "INHIBITOR",
+            "mechanism": "Carbepenem-hydrolyzing beta-lactamase KPC inhibitor",
+            "target_chembl_id": "CHEMBL6132"
+          }
+        ],
+        "human_protein_targets_le10uM": []
+      },
+      "ondansetron": {
+        "candidate_name": "Ondansetron",
+        "chembl_id": "CHEMBL46",
+        "curated_mechanisms": [
+          {
+            "action_type": "ANTAGONIST",
+            "mechanism": "Serotonin 3a (5-HT3a) receptor antagonist",
+            "target_chembl_id": "CHEMBL1899"
+          }
+        ],
+        "human_protein_targets_le10uM": [
+          {
+            "target": "Serotonin 3 (5-HT3) receptor",
+            "target_chembl_id": "CHEMBL2094132",
+            "best_pchembl": 10.1,
+            "std_type": "Kd",
+            "std_value": "0.07943",
+            "std_units": "nM"
+          },
+          {
+            "target": "5-hydroxytryptamine receptor 3A",
+            "target_chembl_id": "CHEMBL1899",
+            "best_pchembl": 10.05,
+            "std_type": "IC50",
+            "std_value": "0.09",
+            "std_units": "nM"
+          },
+          {
+            "target": "5-hydroxytryptamine receptor 2B",
+            "target_chembl_id": "CHEMBL1833",
+            "best_pchembl": 8.6,
+            "std_type": "Ki",
+            "std_value": "2.5",
+            "std_units": "nM"
+          },
+          {
+            "target": "Multidrug and toxin extrusion protein 1",
+            "target_chembl_id": "CHEMBL1743126",
+            "best_pchembl": 7.52,
+            "std_type": "IC50",
+            "std_value": "30.0",
+            "std_units": "nM"
+          },
+          {
+            "target": "Multidrug and toxin extrusion protein 2",
+            "target_chembl_id": "CHEMBL1743127",
+            "best_pchembl": 6.8,
+            "std_type": "IC50",
+            "std_value": "160.0",
+            "std_units": "nM"
+          }
+        ]
+      },
+      "cephalothin": {
+        "candidate_name": "Cephalothin",
+        "chembl_id": "CHEMBL617",
+        "curated_mechanisms": [],
+        "human_protein_targets_le10uM": [
+          {
+            "target": "Organic anion transporter 3",
+            "target_chembl_id": "CHEMBL1641348",
+            "best_pchembl": 7.4,
+            "std_type": "Ki",
+            "std_value": "40.0",
+            "std_units": "nM"
+          },
+          {
+            "target": "Solute carrier family 22 member 11",
+            "target_chembl_id": "CHEMBL2073677",
+            "best_pchembl": 6.7,
+            "std_type": "Ki",
+            "std_value": "200.0",
+            "std_units": "nM"
+          },
+          {
+            "target": "Solute carrier family 22 member 6",
+            "target_chembl_id": "CHEMBL1641347",
+            "best_pchembl": 6.66,
+            "std_type": "Ki",
+            "std_value": "220.0",
+            "std_units": "nM"
+          },
+          {
+            "target": "Carboxy-terminal domain RNA polymerase II polypeptide A small phosphatase 1",
+            "target_chembl_id": "CHEMBL1795098",
+            "best_pchembl": 5.55,
+            "std_type": "IC50",
+            "std_value": "2786.0",
+            "std_units": "nM"
+          },
+          {
+            "target": "DNA (cytosine-5)-methyltransferase 1",
+            "target_chembl_id": "CHEMBL1993",
+            "best_pchembl": 5.14,
+            "std_type": "IC50",
+            "std_value": "7280.0",
+            "std_units": "nM"
+          }
+        ]
+      },
+      "eliglustat": {
+        "candidate_name": "Eliglustat",
+        "chembl_id": "CHEMBL2110588",
+        "curated_mechanisms": [],
+        "human_protein_targets_le10uM": [
+          {
+            "target": "Ceramide glucosyltransferase",
+            "target_chembl_id": "CHEMBL2063",
+            "best_pchembl": 7.8,
+            "std_type": "IC50",
+            "std_value": "16.0",
+            "std_units": "nM"
+          },
+          {
+            "target": "Prostaglandin G/H synthase 1",
+            "target_chembl_id": "CHEMBL221",
+            "best_pchembl": 5.0,
+            "std_type": "AC50",
+            "std_value": "10050.1",
+            "std_units": "nM"
+          }
+        ]
+      },
+      "ribavirin": {
+        "candidate_name": "Ribavirin",
+        "chembl_id": "CHEMBL1643",
+        "curated_mechanisms": [
+          {
+            "action_type": "INHIBITOR",
+            "mechanism": "Inosine-5'-monophosphate dehydrogenase 1 inhibitor",
+            "target_chembl_id": "CHEMBL1822"
+          },
+          {
+            "action_type": "INHIBITOR",
+            "mechanism": "RNA-directed RNA polymerase inhibitor",
+            "target_chembl_id": "CHEMBL4296320"
+          },
+          {
+            "action_type": "INHIBITOR",
+            "mechanism": "RNA inhibitor",
+            "target_chembl_id": "CHEMBL2363073"
+          }
+        ],
+        "human_protein_targets_le10uM": [
+          {
+            "target": "Prelamin-A/C",
+            "target_chembl_id": "CHEMBL1293235",
+            "best_pchembl": 8.4,
+            "std_type": "Potency",
+            "std_value": "4.0",
+            "std_units": "nM"
+          },
+          {
+            "target": "E6SM",
+            "target_chembl_id": "CHEMBL614149",
+            "best_pchembl": 8.3,
+            "std_type": "EC50",
+            "std_value": "5.0",
+            "std_units": "nM"
+          },
+          {
+            "target": "Cytochrome P450 3A4",
+            "target_chembl_id": "CHEMBL340",
+            "best_pchembl": 6.1,
+            "std_type": "Potency",
+            "std_value": "794.3",
+            "std_units": "nM"
+          },
+          {
+            "target": "HeLa",
+            "target_chembl_id": "CHEMBL399",
+            "best_pchembl": 5.82,
+            "std_type": "EC50",
+            "std_value": "1500.0",
+            "std_units": "nM"
+          },
+          {
+            "target": "A-431",
+            "target_chembl_id": "CHEMBL614069",
+            "best_pchembl": 5.5,
+            "std_type": "IC50",
+            "std_value": "3180.0",
+            "std_units": "nM"
+          }
+        ]
+      },
+      "bupivacaine": {
+        "candidate_name": "Bupivacaine",
+        "chembl_id": "CHEMBL1098",
+        "curated_mechanisms": [
+          {
+            "action_type": "BLOCKER",
+            "mechanism": "Sodium channel protein type IV alpha subunit blocker",
+            "target_chembl_id": "CHEMBL2072"
+          }
+        ],
+        "human_protein_targets_le10uM": [
+          {
+            "target": "Sodium channel alpha subunits; brain (Types I, II, III)",
+            "target_chembl_id": "CHEMBL2096682",
+            "best_pchembl": 5.27,
+            "std_type": "IC50",
+            "std_value": "5400.0",
+            "std_units": "nM"
+          }
+        ]
+      },
+      "praziquantel": {
+        "candidate_name": "Praziquantel",
+        "chembl_id": "CHEMBL976",
+        "curated_mechanisms": [
+          {
+            "action_type": "BLOCKER",
+            "mechanism": "Voltage-activated calcium channel beta 1 subunit blocker",
+            "target_chembl_id": "CHEMBL2363079"
+          },
+          {
+            "action_type": "BLOCKER",
+            "mechanism": "Voltage-activated calcium channel beta 2 subunit blocker",
+            "target_chembl_id": "CHEMBL2363080"
+          }
+        ],
+        "human_protein_targets_le10uM": [
+          {
+            "target": "RecQ-like DNA helicase BLM",
+            "target_chembl_id": "CHEMBL1293237",
+            "best_pchembl": 8.49,
+            "std_type": "Potency",
+            "std_value": "3.2",
+            "std_units": "nM"
+          },
+          {
+            "target": "Cellular tumor antigen p53",
+            "target_chembl_id": "CHEMBL4096",
+            "best_pchembl": 6.9,
+            "std_type": "Potency",
+            "std_value": "125.9",
+            "std_units": "nM"
+          },
+          {
+            "target": "Survival motor neuron protein",
+            "target_chembl_id": "CHEMBL1293232",
+            "best_pchembl": 5.85,
+            "std_type": "Potency",
+            "std_value": "1412.5",
+            "std_units": "nM"
+          },
+          {
+            "target": "Neuropeptide S receptor",
+            "target_chembl_id": "CHEMBL5162",
+            "best_pchembl": 5.2,
+            "std_type": "Potency",
+            "std_value": "6309.6",
+            "std_units": "nM"
+          }
+        ]
+      },
+      "pinacidil anhydrous": {
+        "candidate_name": "Pinacidil Anhydrous",
+        "chembl_id": "CHEMBL1159",
+        "curated_mechanisms": [],
+        "human_protein_targets_le10uM": [
+          {
+            "target": "Sulfonylurea receptor 2, Kir6.2",
+            "target_chembl_id": "CHEMBL2095198",
+            "best_pchembl": 6.5,
+            "std_type": "Ki",
+            "std_value": "320.0",
+            "std_units": "nM"
+          },
+          {
+            "target": "Prelamin-A/C",
+            "target_chembl_id": "CHEMBL1293235",
+            "best_pchembl": 5.9,
+            "std_type": "Potency",
+            "std_value": "1258.9",
+            "std_units": "nM"
+          },
+          {
+            "target": "Alpha-galactosidase A",
+            "target_chembl_id": "CHEMBL2524",
+            "best_pchembl": 5.5,
+            "std_type": "Potency",
+            "std_value": "3162.3",
+            "std_units": "nM"
+          },
+          {
+            "target": "Cytochrome P450 3A4",
+            "target_chembl_id": "CHEMBL340",
+            "best_pchembl": 5.5,
+            "std_type": "Potency",
+            "std_value": "3162.3",
+            "std_units": "nM"
+          },
+          {
+            "target": "ATP-binding cassette sub-family C member 9",
+            "target_chembl_id": "CHEMBL1971",
+            "best_pchembl": 5.45,
+            "std_type": "EC50",
+            "std_value": "3540.0",
+            "std_units": "nM"
+          }
+        ]
+      },
+      "pentazocine": {
+        "candidate_name": "Pentazocine",
+        "chembl_id": "CHEMBL100116",
+        "curated_mechanisms": [],
+        "human_protein_targets_le10uM": [
+          {
+            "target": "Kappa-type opioid receptor",
+            "target_chembl_id": "CHEMBL237",
+            "best_pchembl": 8.66,
+            "std_type": "Ki",
+            "std_value": "2.2",
+            "std_units": "nM"
+          },
+          {
+            "target": "Mu-type opioid receptor",
+            "target_chembl_id": "CHEMBL233",
+            "best_pchembl": 8.57,
+            "std_type": "Ki",
+            "std_value": "2.7",
+            "std_units": "nM"
+          },
+          {
+            "target": "Sigma non-opioid intracellular receptor 1",
+            "target_chembl_id": "CHEMBL287",
+            "best_pchembl": 8.33,
+            "std_type": "Ki",
+            "std_value": "4.7",
+            "std_units": "nM"
+          },
+          {
+            "target": "Delta-type opioid receptor",
+            "target_chembl_id": "CHEMBL236",
+            "best_pchembl": 7.21,
+            "std_type": "Ki",
+            "std_value": "62.0",
+            "std_units": "nM"
+          },
+          {
+            "target": "Sigma intracellular receptor 2",
+            "target_chembl_id": "CHEMBL4105907",
+            "best_pchembl": 5.83,
+            "std_type": "Ki",
+            "std_value": "1465.0",
+            "std_units": "nM"
+          }
+        ]
+      },
+      "fluphenazine decanoate": {
+        "candidate_name": "Fluphenazine Decanoate",
+        "chembl_id": "CHEMBL1200854",
+        "curated_mechanisms": [
+          {
+            "action_type": "ANTAGONIST",
+            "mechanism": "Dopamine D2 receptor antagonist",
+            "target_chembl_id": "CHEMBL217"
+          }
+        ],
+        "human_protein_targets_le10uM": []
+      },
+      "feprazone": {
+        "candidate_name": "Feprazone",
+        "chembl_id": "CHEMBL1452696",
+        "curated_mechanisms": [
+          {
+            "action_type": null,
+            "mechanism": "Unknown",
+            "target_chembl_id": null
+          }
+        ],
+        "human_protein_targets_le10uM": [
+          {
+            "target": "Prostaglandin G/H synthase 1",
+            "target_chembl_id": "CHEMBL221",
+            "best_pchembl": 6.58,
+            "std_type": "AC50",
+            "std_value": "260.0",
+            "std_units": "nM"
+          }
+        ]
+      },
+      "sorivudine": {
+        "candidate_name": "Sorivudine",
+        "chembl_id": "CHEMBL70046",
+        "curated_mechanisms": [
+          {
+            "action_type": "INHIBITOR",
+            "mechanism": "DNA polymerase catalytic subunit inhibitor",
+            "target_chembl_id": "CHEMBL5944"
+          },
+          {
+            "action_type": "INHIBITOR",
+            "mechanism": "DNA polymerase inhibitor",
+            "target_chembl_id": "CHEMBL4859"
+          }
+        ],
+        "human_protein_targets_le10uM": []
+      },
+      "panobinostat": {
+        "candidate_name": "Panobinostat",
+        "chembl_id": "CHEMBL483254",
+        "curated_mechanisms": [],
+        "human_protein_targets_le10uM": [
+          {
+            "target": "Histone deacetylase 4",
+            "target_chembl_id": "CHEMBL3524",
+            "best_pchembl": 9.22,
+            "std_type": "Ki",
+            "std_value": "0.6",
+            "std_units": "nM"
+          },
+          {
+            "target": "Histone deacetylase 2",
+            "target_chembl_id": "CHEMBL1937",
+            "best_pchembl": 9.19,
+            "std_type": "Ki",
+            "std_value": "0.65",
+            "std_units": "nM"
+          },
+          {
+            "target": "Histone deacetylase 5",
+            "target_chembl_id": "CHEMBL2563",
+            "best_pchembl": 9.15,
+            "std_type": "Ki",
+            "std_value": "0.7",
+            "std_units": "nM"
+          },
+          {
+            "target": "Protein deacetylase HDAC6",
+            "target_chembl_id": "CHEMBL1865",
+            "best_pchembl": 9.15,
+            "std_type": "Ki",
+            "std_value": "0.7",
+            "std_units": "nM"
+          },
+          {
+            "target": "Histone deacetylase",
+            "target_chembl_id": "CHEMBL2093865",
+            "best_pchembl": 9.08,
+            "std_type": "IC50",
+            "std_value": "0.83",
+            "std_units": "nM"
+          }
+        ]
+      },
+      "mebendazole": {
+        "candidate_name": "Mebendazole",
+        "chembl_id": "CHEMBL685",
+        "curated_mechanisms": [
+          {
+            "action_type": "INHIBITOR",
+            "mechanism": "Tubulin inhibitor",
+            "target_chembl_id": "CHEMBL2364704"
+          },
+          {
+            "action_type": "INHIBITOR",
+            "mechanism": "Tubulin inhibitor",
+            "target_chembl_id": "CHEMBL2364705"
+          }
+        ],
+        "human_protein_targets_le10uM": [
+          {
+            "target": "SK-OV-3",
+            "target_chembl_id": "CHEMBL614925",
+            "best_pchembl": 6.3,
+            "std_type": "EC50",
+            "std_value": "500.0",
+            "std_units": "nM"
+          },
+          {
+            "target": "Hypoxia-inducible factor 1-alpha",
+            "target_chembl_id": "CHEMBL4261",
+            "best_pchembl": 6.1,
+            "std_type": "Potency",
+            "std_value": "794.3",
+            "std_units": "nM"
+          },
+          {
+            "target": "Prelamin-A/C",
+            "target_chembl_id": "CHEMBL1293235",
+            "best_pchembl": 6.05,
+            "std_type": "Potency",
+            "std_value": "891.3",
+            "std_units": "nM"
+          },
+          {
+            "target": "A549",
+            "target_chembl_id": "CHEMBL392",
+            "best_pchembl": 6.05,
+            "std_type": "EC50",
+            "std_value": "900.0",
+            "std_units": "nM"
+          },
+          {
+            "target": "Calu-1",
+            "target_chembl_id": "CHEMBL613505",
+            "best_pchembl": 5.96,
+            "std_type": "EC50",
+            "std_value": "1100.0",
+            "std_units": "nM"
+          }
+        ]
+      },
+      "celecoxib": {
+        "candidate_name": "Celecoxib",
+        "chembl_id": "CHEMBL118",
+        "curated_mechanisms": [
+          {
+            "action_type": "INHIBITOR",
+            "mechanism": "Cyclooxygenase-2 inhibitor",
+            "target_chembl_id": "CHEMBL230"
+          }
+        ],
+        "human_protein_targets_le10uM": [
+          {
+            "target": "Prostaglandin G/H synthase 2",
+            "target_chembl_id": "CHEMBL230",
+            "best_pchembl": 8.7,
+            "std_type": "IC50",
+            "std_value": "2.0",
+            "std_units": "nM"
+          },
+          {
+            "target": "Carbonic anhydrase 9",
+            "target_chembl_id": "CHEMBL3594",
+            "best_pchembl": 7.8,
+            "std_type": "IC50",
+            "std_value": "16.0",
+            "std_units": "nM"
+          },
+          {
+            "target": "Carbonic anhydrase 12",
+            "target_chembl_id": "CHEMBL3242",
+            "best_pchembl": 7.75,
+            "std_type": "Ki",
+            "std_value": "18.0",
+            "std_units": "nM"
+          },
+          {
+            "target": "Carbonic anhydrase 2",
+            "target_chembl_id": "CHEMBL205",
+            "best_pchembl": 7.68,
+            "std_type": "IC50",
+            "std_value": "21.0",
+            "std_units": "nM"
+          },
+          {
+            "target": "Prostaglandin G/H synthase 1",
+            "target_chembl_id": "CHEMBL221",
+            "best_pchembl": 7.3,
+            "std_type": "IC50",
+            "std_value": "50.0",
+            "std_units": "nM"
+          }
+        ]
+      },
+      "topotecan": {
+        "candidate_name": "Topotecan",
+        "chembl_id": "CHEMBL84",
+        "curated_mechanisms": [],
+        "human_protein_targets_le10uM": [
+          {
+            "target": "Bel-7402",
+            "target_chembl_id": "CHEMBL614279",
+            "best_pchembl": 8.92,
+            "std_type": "IC50",
+            "std_value": "1.2",
+            "std_units": "nM"
+          },
+          {
+            "target": "HCT-8",
+            "target_chembl_id": "CHEMBL613510",
+            "best_pchembl": 8.82,
+            "std_type": "IC50",
+            "std_value": "1.5",
+            "std_units": "nM"
+          },
+          {
+            "target": "MCF7",
+            "target_chembl_id": "CHEMBL387",
+            "best_pchembl": 8.74,
+            "std_type": "IC50",
+            "std_value": "1.8",
+            "std_units": "nM"
+          },
+          {
+            "target": "A549",
+            "target_chembl_id": "CHEMBL392",
+            "best_pchembl": 8.49,
+            "std_type": "IC50",
+            "std_value": "3.2",
+            "std_units": "nM"
+          },
+          {
+            "target": "SW-620",
+            "target_chembl_id": "CHEMBL612262",
+            "best_pchembl": 8.49,
+            "std_type": "IC50",
+            "std_value": "3.2",
+            "std_units": "nM"
+          }
+        ]
+      },
+      "bortezomib": {
+        "candidate_name": "Bortezomib",
+        "chembl_id": "CHEMBL325041",
+        "curated_mechanisms": [
+          {
+            "action_type": "INHIBITOR",
+            "mechanism": "26S proteasome inhibitor",
+            "target_chembl_id": "CHEMBL2364701"
+          }
+        ],
+        "human_protein_targets_le10uM": [
+          {
+            "target": "ACN",
+            "target_chembl_id": "CHEMBL2366195",
+            "best_pchembl": 9.38,
+            "std_type": "IC50",
+            "std_value": "0.4171",
+            "std_units": "nM"
+          },
+          {
+            "target": "ES1",
+            "target_chembl_id": "CHEMBL2366146",
+            "best_pchembl": 9.37,
+            "std_type": "IC50",
+            "std_value": "0.4297",
+            "std_units": "nM"
+          },
+          {
+            "target": "DSH1",
+            "target_chembl_id": "CHEMBL2366079",
+            "best_pchembl": 9.32,
+            "std_type": "IC50",
+            "std_value": "0.4805",
+            "std_units": "nM"
+          },
+          {
+            "target": "CP66-MEL",
+            "target_chembl_id": "CHEMBL2366363",
+            "best_pchembl": 9.32,
+            "std_type": "IC50",
+            "std_value": "0.4732",
+            "std_units": "nM"
+          },
+          {
+            "target": "COLO-829",
+            "target_chembl_id": "CHEMBL2366275",
+            "best_pchembl": 9.21,
+            "std_type": "IC50",
+            "std_value": "0.6136",
+            "std_units": "nM"
+          }
+        ]
+      },
+      "vorinostat": {
+        "candidate_name": "Vorinostat",
+        "chembl_id": "CHEMBL98",
+        "curated_mechanisms": [
+          {
+            "action_type": "INHIBITOR",
+            "mechanism": "Histone deacetylase 1 inhibitor",
+            "target_chembl_id": "CHEMBL325"
+          },
+          {
+            "action_type": "INHIBITOR",
+            "mechanism": "Histone deacetylase 3 inhibitor",
+            "target_chembl_id": "CHEMBL1829"
+          },
+          {
+            "action_type": "INHIBITOR",
+            "mechanism": "Histone deacetylase 6 inhibitor",
+            "target_chembl_id": "CHEMBL1865"
+          },
+          {
+            "action_type": "INHIBITOR",
+            "mechanism": "Histone deacetylase 2 inhibitor",
+            "target_chembl_id": "CHEMBL1937"
+          }
+        ],
+        "human_protein_targets_le10uM": [
+          {
+            "target": "Histone deacetylase",
+            "target_chembl_id": "CHEMBL2093865",
+            "best_pchembl": 8.0,
+            "std_type": "IC50",
+            "std_value": "10.0",
+            "std_units": "nM"
+          },
+          {
+            "target": "Histone deacetylase (HDAC1 and HDAC2)",
+            "target_chembl_id": "CHEMBL2111429",
+            "best_pchembl": 8.0,
+            "std_type": "IC50",
+            "std_value": "10.0",
+            "std_units": "nM"
+          },
+          {
+            "target": "Histone deacetylase 1",
+            "target_chembl_id": "CHEMBL325",
+            "best_pchembl": 7.7,
+            "std_type": "IC50",
+            "std_value": "20.0",
+            "std_units": "nM"
+          },
+          {
+            "target": "Histone deacetylase 2",
+            "target_chembl_id": "CHEMBL1937",
+            "best_pchembl": 7.14,
+            "std_type": "IC50",
+            "std_value": "73.0",
+            "std_units": "nM"
+          },
+          {
+            "target": "Protein deacetylase HDAC6",
+            "target_chembl_id": "CHEMBL1865",
+            "best_pchembl": 7.0,
+            "std_type": "IC50",
+            "std_value": "100.0",
+            "std_units": "nM"
+          }
+        ]
+      },
+      "trametinib": {
+        "candidate_name": "Trametinib",
+        "chembl_id": "CHEMBL2103875",
+        "curated_mechanisms": [
+          {
+            "action_type": "INHIBITOR",
+            "mechanism": "Dual specificity mitogen-activated protein kinase kinase; MEK1/2 inhibitor",
+            "target_chembl_id": "CHEMBL2111289"
+          }
+        ],
+        "human_protein_targets_le10uM": [
+          {
+            "target": "Dual specificity mitogen-activated protein kinase kinase 2",
+            "target_chembl_id": "CHEMBL2964",
+            "best_pchembl": 9.32,
+            "std_type": "IC50",
+            "std_value": "0.48",
+            "std_units": "nM"
+          },
+          {
+            "target": "Dual specificity mitogen-activated protein kinase kinase 1",
+            "target_chembl_id": "CHEMBL3587",
+            "best_pchembl": 9.32,
+            "std_type": "IC50",
+            "std_value": "0.48",
+            "std_units": "nM"
+          },
+          {
+            "target": "HT-29",
+            "target_chembl_id": "CHEMBL384",
+            "best_pchembl": 9.24,
+            "std_type": "IC50",
+            "std_value": "0.57",
+            "std_units": "nM"
+          },
+          {
+            "target": "A-375",
+            "target_chembl_id": "CHEMBL613859",
+            "best_pchembl": 9.13,
+            "std_type": "IC50",
+            "std_value": "0.74",
+            "std_units": "nM"
+          },
+          {
+            "target": "Dual specificity mitogen-activated protein kinase kinase; MEK1/2",
+            "target_chembl_id": "CHEMBL2111289",
+            "best_pchembl": 8.7,
+            "std_type": "IC50",
+            "std_value": "2.0",
+            "std_units": "nM"
+          }
+        ]
+      },
+      "nvp-bhg712": {
+        "candidate_name": "NVP-BHG712",
+        "chembl_id": "CHEMBL3752910",
+        "curated_mechanisms": [],
+        "human_protein_targets_le10uM": [
+          {
+            "target": "Ephrin type-A receptor 3",
+            "target_chembl_id": "CHEMBL4954",
+            "best_pchembl": 9.52,
+            "std_type": "IC50",
+            "std_value": "0.3",
+            "std_units": "nM"
+          },
+          {
+            "target": "ADP-ribosylation factor-like protein 1",
+            "target_chembl_id": "CHEMBL5725022",
+            "best_pchembl": 9.14,
+            "std_type": "Kd",
+            "std_value": "0.716",
+            "std_units": "nM"
+          },
+          {
+            "target": "Ephrin type-A receptor 8",
+            "target_chembl_id": "CHEMBL4134",
+            "best_pchembl": 8.92,
+            "std_type": "IC50",
+            "std_value": "1.2",
+            "std_units": "nM"
+          },
+          {
+            "target": "Activin receptor type-1",
+            "target_chembl_id": "CHEMBL5903",
+            "best_pchembl": 8.82,
+            "std_type": "Kd",
+            "std_value": "1.506",
+            "std_units": "nM"
+          },
+          {
+            "target": "Alkyldihydroxyacetonephosphate synthase, peroxisomal",
+            "target_chembl_id": "CHEMBL4295643",
+            "best_pchembl": 8.8,
+            "std_type": "Kd",
+            "std_value": "1.596",
+            "std_units": "nM"
+          }
+        ]
+      }
+    },
+    "target_genes": {
+      "FNDC3B": {
+        "symbol": "FNDC3B",
+        "ensembl_id": "ENSG00000075420",
+        "depmap": {
+          "ensembl_id": "ENSG00000075420",
+          "approved_name": "fibronectin type III domain containing 3B",
+          "is_common_essential": false,
+          "depmap_total_lines": 1258,
+          "depmap_lines_le_neg05": 27,
+          "depmap_lines_le_neg10": 1,
+          "depmap_median_gene_effect": -0.0196,
+          "depmap_lung_total": 136,
+          "depmap_lung_le_neg05": 0,
+          "depmap_a549_gene_effect": -0.125,
+          "depmap_a549_id": "ACH-000681",
+          "depmap_strongest_3": [
+            {
+              "cell_line": "DK-MG",
+              "disease": "Adult-Type Diffuse Glioma",
+              "gene_effect": -1.217
+            },
+            {
+              "cell_line": "C337",
+              "disease": "Osteosarcoma",
+              "gene_effect": -0.992
+            },
+            {
+              "cell_line": "UPCI-SCC-029A",
+              "disease": "Head and Neck Squamous Cell Carcinoma",
+              "gene_effect": -0.945
+            }
+          ]
+        },
+        "hpa": {
+          "rna_tissue_specificity": "Low tissue specificity",
+          "rna_tissue_distribution": "Detected in all",
+          "rna_single_cell_specificity": "Cell type enhanced",
+          "subcellular_location": [
+            "Endoplasmic reticulum"
+          ]
+        }
+      },
+      "SERPINE1": {
+        "symbol": "SERPINE1",
+        "ensembl_id": "ENSG00000106366",
+        "depmap": {
+          "ensembl_id": "ENSG00000106366",
+          "approved_name": "serpin family E member 1",
+          "is_common_essential": false,
+          "depmap_total_lines": 1256,
+          "depmap_lines_le_neg05": 0,
+          "depmap_lines_le_neg10": 0,
+          "depmap_median_gene_effect": 0.0322,
+          "depmap_lung_total": 136,
+          "depmap_lung_le_neg05": 0,
+          "depmap_a549_gene_effect": 0.0587,
+          "depmap_a549_id": "ACH-000681",
+          "depmap_strongest_3": [
+            {
+              "cell_line": "HT-1376",
+              "disease": "Bladder Urothelial Carcinoma",
+              "gene_effect": -0.478
+            },
+            {
+              "cell_line": "EBC-1",
+              "disease": "Non-Small Cell Lung Cancer",
+              "gene_effect": -0.408
+            },
+            {
+              "cell_line": "BT-16",
+              "disease": "Embryonal Tumor",
+              "gene_effect": -0.335
+            }
+          ]
+        },
+        "hpa": {
+          "rna_tissue_specificity": "Low tissue specificity",
+          "rna_tissue_distribution": "Detected in all",
+          "rna_single_cell_specificity": "Low cell type specificity",
+          "subcellular_location": []
+        }
+      },
+      "PDE4D": {
+        "symbol": "PDE4D",
+        "ensembl_id": "ENSG00000113448",
+        "depmap": {
+          "ensembl_id": "ENSG00000113448",
+          "approved_name": "phosphodiesterase 4D",
+          "is_common_essential": false,
+          "depmap_total_lines": 1258,
+          "depmap_lines_le_neg05": 9,
+          "depmap_lines_le_neg10": 0,
+          "depmap_median_gene_effect": 0.0285,
+          "depmap_lung_total": 136,
+          "depmap_lung_le_neg05": 2,
+          "depmap_a549_gene_effect": 0.1246,
+          "depmap_a549_id": "ACH-000681",
+          "depmap_strongest_3": [
+            {
+              "cell_line": "PSN1",
+              "disease": "Pancreatic Adenocarcinoma",
+              "gene_effect": -0.891
+            },
+            {
+              "cell_line": "OVMANA",
+              "disease": "Ovarian Epithelial Tumor",
+              "gene_effect": -0.759
+            },
+            {
+              "cell_line": "UACC-893",
+              "disease": "Invasive Breast Carcinoma",
+              "gene_effect": -0.674
+            }
+          ]
+        },
+        "hpa": {
+          "rna_tissue_specificity": "Tissue enhanced",
+          "rna_tissue_distribution": "Detected in all",
+          "rna_single_cell_specificity": "Low cell type specificity",
+          "subcellular_location": [
+            "Nucleoplasm",
+            "Nuclear membrane",
+            "Plasma membrane",
+            "Primary cilium",
+            "Cytosol"
+          ]
+        }
+      },
+      "KYNU": {
+        "symbol": "KYNU",
+        "ensembl_id": "ENSG00000115919",
+        "depmap": {
+          "ensembl_id": "ENSG00000115919",
+          "approved_name": "kynureninase",
+          "is_common_essential": false,
+          "depmap_total_lines": 1256,
+          "depmap_lines_le_neg05": 5,
+          "depmap_lines_le_neg10": 0,
+          "depmap_median_gene_effect": -0.0546,
+          "depmap_lung_total": 136,
+          "depmap_lung_le_neg05": 1,
+          "depmap_a549_gene_effect": -0.1212,
+          "depmap_a549_id": "ACH-000681",
+          "depmap_strongest_3": [
+            {
+              "cell_line": "OC 314",
+              "disease": "Ovarian Epithelial Tumor",
+              "gene_effect": -0.712
+            },
+            {
+              "cell_line": "SNU-81",
+              "disease": "Colorectal Adenocarcinoma",
+              "gene_effect": -0.707
+            },
+            {
+              "cell_line": "CHLA-136",
+              "disease": "Neuroblastoma",
+              "gene_effect": -0.678
+            }
+          ]
+        },
+        "hpa": {
+          "rna_tissue_specificity": "Tissue enhanced",
+          "rna_tissue_distribution": "Detected in many",
+          "rna_single_cell_specificity": "Cell type enhanced",
+          "subcellular_location": [
+            "Nucleoplasm",
+            "Cytosol"
+          ]
+        }
+      },
+      "IGFBP4": {
+        "symbol": "IGFBP4",
+        "ensembl_id": "ENSG00000141753",
+        "depmap": {
+          "ensembl_id": "ENSG00000141753",
+          "approved_name": "insulin like growth factor binding protein 4",
+          "is_common_essential": false,
+          "depmap_total_lines": 1258,
+          "depmap_lines_le_neg05": 7,
+          "depmap_lines_le_neg10": 0,
+          "depmap_median_gene_effect": -0.0671,
+          "depmap_lung_total": 136,
+          "depmap_lung_le_neg05": 1,
+          "depmap_a549_gene_effect": -0.0713,
+          "depmap_a549_id": "ACH-000681",
+          "depmap_strongest_3": [
+            {
+              "cell_line": "GI-ME-N",
+              "disease": "Neuroblastoma",
+              "gene_effect": -0.729
+            },
+            {
+              "cell_line": "RT4",
+              "disease": "Bladder Urothelial Carcinoma",
+              "gene_effect": -0.664
+            },
+            {
+              "cell_line": "OCUB-M",
+              "disease": "Invasive Breast Carcinoma",
+              "gene_effect": -0.578
+            }
+          ]
+        },
+        "hpa": {
+          "rna_tissue_specificity": "Low tissue specificity",
+          "rna_tissue_distribution": "Detected in all",
+          "rna_single_cell_specificity": "Low cell type specificity",
+          "subcellular_location": []
+        }
+      },
+      "VCL": {
+        "symbol": "VCL",
+        "ensembl_id": "ENSG00000035403",
+        "depmap": {
+          "ensembl_id": "ENSG00000035403",
+          "approved_name": "vinculin",
+          "is_common_essential": false,
+          "depmap_total_lines": 1258,
+          "depmap_lines_le_neg05": 275,
+          "depmap_lines_le_neg10": 14,
+          "depmap_median_gene_effect": -0.3029,
+          "depmap_lung_total": 136,
+          "depmap_lung_le_neg05": 26,
+          "depmap_a549_gene_effect": -0.3223,
+          "depmap_a549_id": "ACH-000681",
+          "depmap_strongest_3": [
+            {
+              "cell_line": "YH-13",
+              "disease": "Adult-Type Diffuse Glioma",
+              "gene_effect": -1.514
+            },
+            {
+              "cell_line": "SUM-159PT",
+              "disease": "Invasive Breast Carcinoma",
+              "gene_effect": -1.394
+            },
+            {
+              "cell_line": "MM383",
+              "disease": "Melanoma",
+              "gene_effect": -1.357
+            }
+          ]
+        },
+        "hpa": {
+          "rna_tissue_specificity": "Low tissue specificity",
+          "rna_tissue_distribution": "Detected in all",
+          "rna_single_cell_specificity": "Cell type enhanced",
+          "subcellular_location": [
+            "Focal adhesion sites"
+          ]
+        }
+      },
+      "ICAM1": {
+        "symbol": "ICAM1",
+        "ensembl_id": "ENSG00000090339",
+        "depmap": {
+          "ensembl_id": "ENSG00000090339",
+          "approved_name": "intercellular adhesion molecule 1",
+          "is_common_essential": false,
+          "depmap_total_lines": 1257,
+          "depmap_lines_le_neg05": 1,
+          "depmap_lines_le_neg10": 1,
+          "depmap_median_gene_effect": 0.0498,
+          "depmap_lung_total": 136,
+          "depmap_lung_le_neg05": 0,
+          "depmap_a549_gene_effect": -0.1272,
+          "depmap_a549_id": "ACH-000681",
+          "depmap_strongest_3": [
+            {
+              "cell_line": "NB-4",
+              "disease": "Acute Myeloid Leukemia",
+              "gene_effect": -1.03
+            },
+            {
+              "cell_line": "MG-63",
+              "disease": "Osteosarcoma",
+              "gene_effect": -0.378
+            },
+            {
+              "cell_line": "HCC-33",
+              "disease": "Lung Neuroendocrine Tumor",
+              "gene_effect": -0.336
+            }
+          ]
+        },
+        "hpa": {
+          "rna_tissue_specificity": "Tissue enhanced",
+          "rna_tissue_distribution": "Detected in all",
+          "rna_single_cell_specificity": "Low cell type specificity",
+          "subcellular_location": [
+            "Vesicles",
+            "Plasma membrane",
+            "Cytosol"
+          ]
+        }
+      },
+      "HSP90AB1": {
+        "symbol": "HSP90AB1",
+        "ensembl_id": "ENSG00000096384",
+        "depmap": {
+          "ensembl_id": "ENSG00000096384",
+          "approved_name": "heat shock protein 90 alpha family class B member 1",
+          "is_common_essential": false,
+          "depmap_total_lines": 1258,
+          "depmap_lines_le_neg05": 137,
+          "depmap_lines_le_neg10": 8,
+          "depmap_median_gene_effect": -0.2104,
+          "depmap_lung_total": 136,
+          "depmap_lung_le_neg05": 15,
+          "depmap_a549_gene_effect": -0.07,
+          "depmap_a549_id": "ACH-000681",
+          "depmap_strongest_3": [
+            {
+              "cell_line": "EW-7",
+              "disease": "Ewing Sarcoma",
+              "gene_effect": -2.138
+            },
+            {
+              "cell_line": "L-363",
+              "disease": "Mature B-Cell Neoplasms",
+              "gene_effect": -1.641
+            },
+            {
+              "cell_line": "LOU-NH91",
+              "disease": "Non-Small Cell Lung Cancer",
+              "gene_effect": -1.561
+            }
+          ]
+        },
+        "hpa": {
+          "rna_tissue_distribution": "Detected in all",
+          "rna_tissue_specificity": "Low tissue specificity",
+          "subcellular_location": [
+            "Plasma membrane",
+            "Cytosol"
+          ]
+        }
+      },
+      "RICTOR": {
+        "symbol": "RICTOR",
+        "ensembl_id": "ENSG00000164327",
+        "depmap": {
+          "ensembl_id": "ENSG00000164327",
+          "approved_name": "RPTOR independent companion of MTOR complex 2",
+          "is_common_essential": false,
+          "depmap_total_lines": 1258,
+          "depmap_lines_le_neg05": 498,
+          "depmap_lines_le_neg10": 67,
+          "depmap_median_gene_effect": -0.429,
+          "depmap_lung_total": 136,
+          "depmap_lung_le_neg05": 39,
+          "depmap_a549_gene_effect": -0.522,
+          "depmap_a549_id": "ACH-000681",
+          "depmap_k562_gene_effect": -0.1814,
+          "depmap_strongest_3": [
+            {
+              "cell_line": "HGC-27",
+              "disease": "Esophagogastric Adenocarcinoma",
+              "gene_effect": -1.9116
+            },
+            {
+              "cell_line": "RCC-FG2",
+              "disease": "Renal Cell Carcinoma",
+              "gene_effect": -1.6428
+            },
+            {
+              "cell_line": "CW9019",
+              "disease": "Rhabdomyosarcoma",
+              "gene_effect": -1.5275
+            }
+          ]
+        },
+        "hpa": {
+          "rna_tissue_specificity": "Low tissue specificity",
+          "rna_tissue_distribution": "Detected in all",
+          "rna_single_cell_specificity": "Low cell type specificity",
+          "subcellular_location": [
+            "Mitochondria"
+          ]
+        }
+      },
+      "FTH1": {
+        "symbol": "FTH1",
+        "ensembl_id": "ENSG00000167996",
+        "depmap": {
+          "ensembl_id": "ENSG00000167996",
+          "approved_name": "ferritin heavy chain 1",
+          "is_common_essential": true,
+          "depmap_total_lines": 1096,
+          "depmap_lines_le_neg05": 586,
+          "depmap_lines_le_neg10": 15,
+          "depmap_median_gene_effect": -0.5125,
+          "depmap_lung_total": 125,
+          "depmap_lung_le_neg05": 72,
+          "depmap_a549_gene_effect": -0.5848,
+          "depmap_a549_id": "ACH-000681",
+          "depmap_k562_gene_effect": -0.8183,
+          "depmap_strongest_3": [
+            {
+              "cell_line": "SUM-159PT",
+              "disease": "Invasive Breast Carcinoma",
+              "gene_effect": -1.3784
+            },
+            {
+              "cell_line": "NCI-H1092",
+              "disease": "Lung Neuroendocrine Tumor",
+              "gene_effect": -1.2991
+            },
+            {
+              "cell_line": "DB",
+              "disease": "Mature B-Cell Neoplasms",
+              "gene_effect": -1.24
+            }
+          ]
+        },
+        "hpa": {
+          "rna_tissue_specificity": "Low tissue specificity",
+          "rna_tissue_distribution": "Detected in all",
+          "rna_single_cell_specificity": "Low cell type specificity",
+          "subcellular_location": [
+            "Vesicles",
+            "Cytosol"
+          ]
+        }
+      },
+      "SCD": {
+        "symbol": "SCD",
+        "ensembl_id": "ENSG00000099194",
+        "depmap": {
+          "ensembl_id": "ENSG00000099194",
+          "approved_name": "stearoyl-CoA desaturase",
+          "is_common_essential": true,
+          "depmap_total_lines": 1258,
+          "depmap_lines_le_neg05": 851,
+          "depmap_lines_le_neg10": 363,
+          "depmap_median_gene_effect": -0.6716,
+          "depmap_lung_total": 136,
+          "depmap_lung_le_neg05": 93,
+          "depmap_a549_gene_effect": -1.0305,
+          "depmap_a549_id": "ACH-000681",
+          "depmap_k562_gene_effect": -1.5905,
+          "depmap_strongest_3": [
+            {
+              "cell_line": "VMRC-LCD",
+              "disease": "Non-Small Cell Lung Cancer",
+              "gene_effect": -3.6099
+            },
+            {
+              "cell_line": "HT-29",
+              "disease": "Colorectal Adenocarcinoma",
+              "gene_effect": -3.5118
+            },
+            {
+              "cell_line": "SNU-16",
+              "disease": "Esophagogastric Adenocarcinoma",
+              "gene_effect": -3.081
+            }
+          ]
+        },
+        "hpa": {
+          "rna_tissue_specificity": "Tissue enhanced",
+          "rna_tissue_distribution": "Detected in all",
+          "rna_single_cell_specificity": "Low cell type specificity",
+          "subcellular_location": [
+            "Nucleoli",
+            "Endoplasmic reticulum"
+          ]
+        }
+      },
+      "SOD2": {
+        "symbol": "SOD2",
+        "ensembl_id": "ENSG00000291237",
+        "depmap": {
+          "ensembl_id": "ENSG00000291237",
+          "approved_name": "superoxide dismutase 2",
+          "is_common_essential": true,
+          "depmap_total_lines": 1208,
+          "depmap_lines_le_neg05": 924,
+          "depmap_lines_le_neg10": 538,
+          "depmap_median_gene_effect": -0.9034,
+          "depmap_lung_total": 126,
+          "depmap_lung_le_neg05": 92,
+          "depmap_a549_gene_effect": -0.2088,
+          "depmap_a549_id": "ACH-000681",
+          "depmap_k562_gene_effect": -0.8929,
+          "depmap_strongest_3": [
+            {
+              "cell_line": "SNU-739",
+              "disease": "Hepatocellular Carcinoma",
+              "gene_effect": -3.5208
+            },
+            {
+              "cell_line": "JHOS-4",
+              "disease": "Ovarian Epithelial Tumor",
+              "gene_effect": -3.3253
+            },
+            {
+              "cell_line": "KMM-1",
+              "disease": "Mature B-Cell Neoplasms",
+              "gene_effect": -3.288
+            }
+          ]
+        },
+        "hpa": {
+          "rna_tissue_specificity": "Tissue enhanced",
+          "rna_tissue_distribution": "Detected in all",
+          "rna_single_cell_specificity": "Cell type enhanced",
+          "subcellular_location": [
+            "Mitochondria"
+          ]
+        }
+      },
+      "HSPD1": {
+        "symbol": "HSPD1",
+        "ensembl_id": "ENSG00000144381",
+        "depmap": {
+          "ensembl_id": "ENSG00000144381",
+          "approved_name": "heat shock protein family D (Hsp60) member 1",
+          "is_common_essential": true,
+          "depmap_total_lines": 1258,
+          "depmap_lines_le_neg05": 1256,
+          "depmap_lines_le_neg10": 1225,
+          "depmap_median_gene_effect": -1.8583,
+          "depmap_lung_total": 136,
+          "depmap_lung_le_neg05": 135,
+          "depmap_a549_gene_effect": -1.724,
+          "depmap_a549_id": "ACH-000681",
+          "depmap_k562_gene_effect": -1.9217,
+          "depmap_strongest_3": [
+            {
+              "cell_line": "NCI-H1568",
+              "disease": "Non-Small Cell Lung Cancer",
+              "gene_effect": -3.2219
+            },
+            {
+              "cell_line": "SU-DHL-8",
+              "disease": "Mature B-Cell Neoplasms",
+              "gene_effect": -3.1818
+            },
+            {
+              "cell_line": "NB69",
+              "disease": "Neuroblastoma",
+              "gene_effect": -3.1446
+            }
+          ]
+        },
+        "hpa": {
+          "rna_tissue_specificity": "Low tissue specificity",
+          "rna_tissue_distribution": "Detected in all",
+          "rna_single_cell_specificity": "Low cell type specificity",
+          "subcellular_location": [
+            "Mitochondria"
+          ]
+        }
+      }
+    }
+  },
+  "literature_prior_art": {
+    "schema": "vuduvations.mcos.literature_prior_art_archive.v1",
+    "archive_date": "2026-12-06",
+    "primary_sources": [
+      "Europe PMC REST API (1900-2026-12-03 / 2026-12-04) — indexes PubMed + PMC",
+      "docs/VuduVations_Novel_Discoveries_Dossier_V2.3.md",
+      "docs/VuduVations_8Candidate_Literature_Audit_2026-12-04.json",
+      "docs/validation_studies/pubmed_prior_art_sweep_2026-12-06.json (2026-12-06 NCBI PubMed + Europe PMC REST sweep)",
+      "docs/validation_studies/tnbc_hs578t_depmap_and_prior_art.json (2026-12-06 TNBC Breast PubMed + Europe PMC + DepMap sweep)"
+    ],
+    "epistemic_note": "Dated PubMed / Europe PMC archive records reflect indexed database queries as of the recorded audit date. Zero indexed hits does not constitute exhaustive freedom-to-operate or proof of non-existence; scientists should click the live PubMed link before wet-lab commitment.",
+    "entries": [
+      {
+        "candidate_name": "Vaborbactam",
+        "target_gene": "FNDC3B",
+        "archive_date": "2026-12-03",
+        "archive_source": "Europe PMC / PubMed REST (Dec 3, 2026 audit · Dossier V2.3)",
+        "novelty_status": "NO_DIRECT_REPORT_IN_ARCHIVE",
+        "novelty_label": "No Direct Target Report Found (Dated Archive)",
+        "query": "(\"vaborbactam\") AND (\"FNDC3B\" OR \"FAD104\")",
+        "direct_hit_count": 0,
+        "oncology_context_hit_count": null,
+        "citations": [],
+        "summary_note": "0 indexed Europe PMC / PubMed reports linking Vaborbactam to FNDC3B as of Dec 3, 2026 (FDA 2017 cyclic boronic-acid beta-lactamase inhibitor; approved as Vabomere combo with meropenem)."
+      },
+      {
+        "candidate_name": "Ondansetron",
+        "target_gene": "FNDC3B",
+        "archive_date": "2026-12-03",
+        "archive_source": "Europe PMC / PubMed REST (Dec 3, 2026 audit · Dossier V2.3)",
+        "novelty_status": "NO_DIRECT_REPORT_IN_ARCHIVE",
+        "novelty_label": "No Direct Target Report Found (Dated Archive)",
+        "query": "(\"ondansetron\") AND (\"FNDC3B\" OR \"FAD104\")",
+        "direct_hit_count": 1,
+        "oncology_context_hit_count": null,
+        "citations": [
+          {
+            "pmid": "",
+            "pmcid": "PMC6509567",
+            "doi": "",
+            "year": "2019",
+            "title": "European LeukemiaNet guidance document (mentions Ondansetron and FNDC3B in separate sections; no direct experimental test)"
+          }
+        ],
+        "summary_note": "No direct experimental FNDC3B study found as of Dec 3, 2026; 1 indexed ELN guidance paper (PMC6509567) mentions Ondansetron and FNDC3B in unrelated sections."
+      },
+      {
+        "candidate_name": "Cephalothin",
+        "target_gene": "FNDC3B",
+        "archive_date": "2026-12-03",
+        "archive_source": "Europe PMC / PubMed REST (Dec 3, 2026 audit · Dossier V2.3)",
+        "novelty_status": "NO_DIRECT_REPORT_IN_ARCHIVE",
+        "novelty_label": "No Direct Target Report Found (Dated Archive)",
+        "query": "(\"cephalothin\") AND (\"FNDC3B\" OR \"FAD104\")",
+        "direct_hit_count": 0,
+        "oncology_context_hit_count": null,
+        "citations": [],
+        "summary_note": "0 indexed Europe PMC / PubMed reports linking Cephalothin to FNDC3B as of Dec 3, 2026 (discontinued US first-gen beta-lactam; shares 2-thienylacetamide motif with Vaborbactam)."
+      },
+      {
+        "candidate_name": "Eliglustat",
+        "target_gene": "FNDC3B",
+        "archive_date": "2026-12-03",
+        "archive_source": "Europe PMC / PubMed REST (Dec 3, 2026 audit · Dossier V2.3)",
+        "novelty_status": "NO_DIRECT_REPORT_IN_ARCHIVE",
+        "novelty_label": "No Direct Target Report Found (Dated Archive)",
+        "query": "(\"eliglustat\") AND (\"FNDC3B\" OR \"FAD104\")",
+        "direct_hit_count": 0,
+        "oncology_context_hit_count": null,
+        "citations": [
+          {
+            "pmid": "",
+            "pmcid": "",
+            "doi": "10.1038/s41467-024-51495-3",
+            "year": "2024",
+            "title": "Nature Communications (2024) — Eliglustat oncology study via separate anti-PD-1 / glycosphingolipid immune mechanism (not FNDC3B)"
+          }
+        ],
+        "summary_note": "0 indexed reports linking Eliglustat to FNDC3B as of Dec 3, 2026; a separate 2024 Nature Communications paper studied Eliglustat in oncology via an anti-PD-1 glycosphingolipid mechanism."
+      },
+      {
+        "candidate_name": "Celecoxib",
+        "target_gene": "FNDC3B",
+        "archive_date": "2026-12-03",
+        "archive_source": "Europe PMC / PubMed REST (Dec 3, 2026 audit · Dossier V2.3)",
+        "novelty_status": "PRIOR_PRECEDENT_FOUND",
+        "novelty_label": "Prior Experimental Precedent Exists",
+        "query": "(\"celecoxib\") AND (\"FNDC3B\" OR \"FAD104\")",
+        "direct_hit_count": 1,
+        "oncology_context_hit_count": null,
+        "citations": [
+          {
+            "pmid": "",
+            "pmcid": "",
+            "doi": "10.1371/journal.pone.0065569",
+            "year": "2013",
+            "title": "PLOS ONE (2013, Table 3) — Measured FNDC3B downregulation in Huh7 cells treated with Celecoxib"
+          }
+        ],
+        "summary_note": "Known experimental precedent: 2013 PLOS ONE Huh7 study directly measured lower FNDC3B expression after Celecoxib treatment (serves as precedent benchmark, not novel)."
+      },
+      {
+        "candidate_name": "Mebendazole",
+        "target_gene": "FNDC3B",
+        "archive_date": "2026-12-03",
+        "archive_source": "Europe PMC / PubMed REST (Dec 3, 2026 audit · Dossier V2.3)",
+        "novelty_status": "PRIOR_PRECEDENT_FOUND",
+        "novelty_label": "Prior Experimental Precedent Exists",
+        "query": "(\"mebendazole\") AND (\"FNDC3B\" OR \"FAD104\" OR \"vinculin\")",
+        "direct_hit_count": 2,
+        "oncology_context_hit_count": null,
+        "citations": [
+          {
+            "pmid": "",
+            "pmcid": "PMC7397152",
+            "doi": "",
+            "year": "2020",
+            "title": "2020 mouse tumor study testing Mebendazole + Celecoxib combination (Fig. 6)"
+          },
+          {
+            "pmid": "",
+            "pmcid": "PMC4096024",
+            "doi": "",
+            "year": "2014",
+            "title": "2014 repurposing proposal for Mebendazole + Celecoxib in oncology"
+          }
+        ],
+        "summary_note": "Prior oncology repurposing precedent exists (including 2020 mouse combination study PMC7397152); serves as a benchmark alongside Celecoxib."
+      },
+      {
+        "candidate_name": "Vaborbactam",
+        "target_gene": "SERPINE1",
+        "archive_date": "2026-12-06",
+        "archive_source": "NCBI PubMed + Europe PMC REST (Dec 6, 2026 Tier-1 Sweep)",
+        "novelty_status": "NO_DIRECT_REPORT_IN_ARCHIVE",
+        "novelty_label": "No Direct Target Report Found (Dated Archive)",
+        "query": "\"Vaborbactam\"[Title/Abstract] AND (\"SERPINE1\"[Title/Abstract] OR \"PAI-1\"[Title/Abstract])",
+        "direct_hit_count": 0,
+        "oncology_context_hit_count": 7,
+        "citations": [
+          {
+            "pmid": "35744757",
+            "pmcid": "PMC9228545",
+            "doi": "10.3390/microorganisms10061239",
+            "year": "2022",
+            "title": "Targeting the Holy Triangle of Quorum Sensing, Biofilm Formation, and Antibiotic Resistance in Pathogenic Bacteria."
+          },
+          {
+            "pmid": "39361093",
+            "pmcid": "PMC11450122",
+            "doi": "10.1186/s40635-024-00658-z",
+            "year": "2024",
+            "title": "ESICM LIVES 2024. Barcelona, Spain. 5–9 October 2024."
+          }
+        ],
+        "summary_note": "0 PubMed [Title/Abstract] and 0 Europe PMC TITLE_ABS direct studies for Vaborbactam + SERPINE1 as of 2026-12-06 (7 broad Europe PMC full-text co-mention(s) in unrelated reviews/abstracts; inspect cited PMIDs/PMCIDs)."
+      },
+      {
+        "candidate_name": "Vaborbactam",
+        "target_gene": "RICTOR",
+        "archive_date": "2026-12-06",
+        "archive_source": "NCBI PubMed + Europe PMC REST (Dec 6, 2026 Tier-1 Sweep)",
+        "novelty_status": "NO_DIRECT_REPORT_IN_ARCHIVE",
+        "novelty_label": "No Direct Target Report Found (Dated Archive)",
+        "query": "\"Vaborbactam\"[Title/Abstract] AND (\"RICTOR\"[Title/Abstract])",
+        "direct_hit_count": 0,
+        "oncology_context_hit_count": 0,
+        "citations": [],
+        "summary_note": "0 PubMed [Title/Abstract], 0 Europe PMC TITLE_ABS, and 0 Europe PMC full-text hits for Vaborbactam + RICTOR as of 2026-12-06."
+      },
+      {
+        "candidate_name": "Vaborbactam",
+        "target_gene": "SOD2",
+        "archive_date": "2026-12-06",
+        "archive_source": "NCBI PubMed + Europe PMC REST (Dec 6, 2026 Tier-1 Sweep)",
+        "novelty_status": "NO_DIRECT_REPORT_IN_ARCHIVE",
+        "novelty_label": "No Direct Target Report Found (Dated Archive)",
+        "query": "\"Vaborbactam\"[Title/Abstract] AND (\"SOD2\"[Title/Abstract] OR \"MnSOD\"[Title/Abstract])",
+        "direct_hit_count": 0,
+        "oncology_context_hit_count": 4,
+        "citations": [
+          {
+            "pmid": "34043457",
+            "pmcid": "PMC8262804",
+            "doi": "10.1128/cmr.00030-19",
+            "year": "2021",
+            "title": "Advances in the Microbiology of Stenotrophomonas maltophilia."
+          },
+          {
+            "pmid": "41301633",
+            "pmcid": "PMC12649196",
+            "doi": "10.3390/antibiotics14111138",
+            "year": "2025",
+            "title": "Anti-Infective-Associated AKI: A Narrative Review of the Epidemiology, Mechanisms, Risk Factors, Biomarkers, Clinical Course, Monitoring, Prevention, and Therapeutic Strategies."
+          }
+        ],
+        "summary_note": "0 PubMed [Title/Abstract] and 0 Europe PMC TITLE_ABS direct studies for Vaborbactam + SOD2 as of 2026-12-06 (4 broad Europe PMC full-text co-mention(s) in unrelated reviews/abstracts; inspect cited PMIDs/PMCIDs)."
+      },
+      {
+        "candidate_name": "Ondansetron",
+        "target_gene": "PDE4D",
+        "archive_date": "2026-12-06",
+        "archive_source": "NCBI PubMed + Europe PMC REST (Dec 6, 2026 Tier-1 Sweep)",
+        "novelty_status": "NO_DIRECT_REPORT_IN_ARCHIVE",
+        "novelty_label": "No Direct Target Report Found (Dated Archive)",
+        "query": "\"Ondansetron\"[Title/Abstract] AND (\"PDE4D\"[Title/Abstract])",
+        "direct_hit_count": 0,
+        "oncology_context_hit_count": 18,
+        "citations": [
+          {
+            "pmid": "18660825",
+            "pmcid": "PMC2567892",
+            "doi": "10.1038/bjp.2008.307",
+            "year": "2008",
+            "title": "PDE4 inhibitors: current status."
+          },
+          {
+            "pmid": "34948113",
+            "pmcid": "PMC8704264",
+            "doi": "10.3390/ijms222413302",
+            "year": "2021",
+            "title": "Genophenotypic Factors and Pharmacogenomics in Adverse Drug Reactions."
+          }
+        ],
+        "summary_note": "0 PubMed [Title/Abstract] and 0 Europe PMC TITLE_ABS direct studies for Ondansetron + PDE4D as of 2026-12-06 (18 broad Europe PMC full-text co-mention(s) in unrelated reviews/abstracts; inspect cited PMIDs/PMCIDs)."
+      },
+      {
+        "candidate_name": "Ondansetron",
+        "target_gene": "KYNU",
+        "archive_date": "2026-12-06",
+        "archive_source": "NCBI PubMed + Europe PMC REST (Dec 6, 2026 Tier-1 Sweep)",
+        "novelty_status": "NO_DIRECT_REPORT_IN_ARCHIVE",
+        "novelty_label": "No Direct Target Report Found (Dated Archive)",
+        "query": "\"Ondansetron\"[Title/Abstract] AND (\"KYNU\"[Title/Abstract] OR \"kynureninase\"[Title/Abstract])",
+        "direct_hit_count": 0,
+        "oncology_context_hit_count": 2,
+        "citations": [
+          {
+            "pmid": "34473368",
+            "pmcid": "PMC9292703",
+            "doi": "10.1096/fj.202100702r",
+            "year": "2021",
+            "title": "Tryptophan-derived serotonin-kynurenine balance in immune activation and intestinal inflammation."
+          },
+          {
+            "pmid": "",
+            "pmcid": "PMC7172550",
+            "doi": "",
+            "year": "1998",
+            "title": "Subject Index"
+          }
+        ],
+        "summary_note": "0 PubMed [Title/Abstract] and 0 Europe PMC TITLE_ABS direct studies for Ondansetron + KYNU as of 2026-12-06 (2 broad Europe PMC full-text co-mention(s) in unrelated reviews/abstracts; inspect cited PMIDs/PMCIDs)."
+      },
+      {
+        "candidate_name": "Ondansetron",
+        "target_gene": "IGFBP4",
+        "archive_date": "2026-12-06",
+        "archive_source": "NCBI PubMed + Europe PMC REST (Dec 6, 2026 Tier-1 Sweep)",
+        "novelty_status": "NO_DIRECT_REPORT_IN_ARCHIVE",
+        "novelty_label": "No Direct Target Report Found (Dated Archive)",
+        "query": "\"Ondansetron\"[Title/Abstract] AND (\"IGFBP4\"[Title/Abstract])",
+        "direct_hit_count": 0,
+        "oncology_context_hit_count": 6,
+        "citations": [
+          {
+            "pmid": "38005253",
+            "pmcid": "PMC10673607",
+            "doi": "10.3390/molecules28227532",
+            "year": "2023",
+            "title": "Study Models of Drug-Drug Interactions Involving P-Glycoprotein: The Potential Benefit of P-Glycoprotein Modulation at the Kidney and Intestinal Levels."
+          },
+          {
+            "pmid": "30240102",
+            "pmcid": "PMC7167781",
+            "doi": "10.1002/pbc.27455",
+            "year": "2018",
+            "title": "Abstracts from the 50th Congress of the International Society of Paediatric Oncology (SIOP) Kyoto, Japan November 16-19, 2018."
+          }
+        ],
+        "summary_note": "0 PubMed [Title/Abstract] and 0 Europe PMC TITLE_ABS direct studies for Ondansetron + IGFBP4 as of 2026-12-06 (6 broad Europe PMC full-text co-mention(s) in unrelated reviews/abstracts; inspect cited PMIDs/PMCIDs)."
+      },
+      {
+        "candidate_name": "Ondansetron",
+        "target_gene": "FTH1",
+        "archive_date": "2026-12-06",
+        "archive_source": "NCBI PubMed + Europe PMC REST (Dec 6, 2026 Tier-1 Sweep)",
+        "novelty_status": "NO_DIRECT_REPORT_IN_ARCHIVE",
+        "novelty_label": "No Direct Target Report Found (Dated Archive)",
+        "query": "\"Ondansetron\"[Title/Abstract] AND (\"FTH1\"[Title/Abstract] OR \"ferritin heavy chain\"[Title/Abstract])",
+        "direct_hit_count": 0,
+        "oncology_context_hit_count": 11,
+        "citations": [
+          {
+            "pmid": "35889325",
+            "pmcid": "PMC9324774",
+            "doi": "10.3390/molecules27144452",
+            "year": "2022",
+            "title": "The Therapeutic Potential of Carnosine as an Antidote against Drug-Induced Cardiotoxicity and Neurotoxicity: Focus on Nrf2 Pathway."
+          },
+          {
+            "pmid": "32213001",
+            "pmcid": "PMC8454868",
+            "doi": "10.1177/2050640619854671",
+            "year": "2019",
+            "title": "UEG Week 2019 Poster Presentations."
+          }
+        ],
+        "summary_note": "0 PubMed [Title/Abstract] and 0 Europe PMC TITLE_ABS direct studies for Ondansetron + FTH1 as of 2026-12-06 (11 broad Europe PMC full-text co-mention(s) in unrelated reviews/abstracts; inspect cited PMIDs/PMCIDs)."
+      },
+      {
+        "candidate_name": "Pentazocine",
+        "target_gene": "KYNU",
+        "archive_date": "2026-12-06",
+        "archive_source": "NCBI PubMed + Europe PMC REST (Dec 6, 2026 Tier-1 Sweep)",
+        "novelty_status": "NO_DIRECT_REPORT_IN_ARCHIVE",
+        "novelty_label": "No Direct Target Report Found (Dated Archive)",
+        "query": "\"Pentazocine\"[Title/Abstract] AND (\"KYNU\"[Title/Abstract] OR \"kynureninase\"[Title/Abstract])",
+        "direct_hit_count": 0,
+        "oncology_context_hit_count": 1,
+        "citations": [
+          {
+            "pmid": "",
+            "pmcid": "PMC7672678",
+            "doi": "",
+            "year": "2017",
+            "title": "UEG Week 2017 Poster Presentations"
+          }
+        ],
+        "summary_note": "0 PubMed [Title/Abstract] and 0 Europe PMC TITLE_ABS direct studies for Pentazocine + KYNU as of 2026-12-06 (1 broad Europe PMC full-text co-mention(s) in unrelated reviews/abstracts; inspect cited PMIDs/PMCIDs)."
+      },
+      {
+        "candidate_name": "Pentazocine",
+        "target_gene": "IGFBP4",
+        "archive_date": "2026-12-06",
+        "archive_source": "NCBI PubMed + Europe PMC REST (Dec 6, 2026 Tier-1 Sweep)",
+        "novelty_status": "NO_DIRECT_REPORT_IN_ARCHIVE",
+        "novelty_label": "No Direct Target Report Found (Dated Archive)",
+        "query": "\"Pentazocine\"[Title/Abstract] AND (\"IGFBP4\"[Title/Abstract])",
+        "direct_hit_count": 0,
+        "oncology_context_hit_count": 2,
+        "citations": [
+          {
+            "pmid": "38005253",
+            "pmcid": "PMC10673607",
+            "doi": "10.3390/molecules28227532",
+            "year": "2023",
+            "title": "Study Models of Drug-Drug Interactions Involving P-Glycoprotein: The Potential Benefit of P-Glycoprotein Modulation at the Kidney and Intestinal Levels."
+          },
+          {
+            "pmid": "",
+            "pmcid": "PMC7672678",
+            "doi": "",
+            "year": "2017",
+            "title": "UEG Week 2017 Poster Presentations"
+          }
+        ],
+        "summary_note": "0 PubMed [Title/Abstract] and 0 Europe PMC TITLE_ABS direct studies for Pentazocine + IGFBP4 as of 2026-12-06 (2 broad Europe PMC full-text co-mention(s) in unrelated reviews/abstracts; inspect cited PMIDs/PMCIDs)."
+      },
+      {
+        "candidate_name": "Pentazocine",
+        "target_gene": "SCD",
+        "archive_date": "2026-12-06",
+        "archive_source": "NCBI PubMed + Europe PMC REST (Dec 6, 2026 Tier-1 Sweep)",
+        "novelty_status": "NO_DIRECT_REPORT_IN_ARCHIVE",
+        "novelty_label": "No Direct Target Report Found (Dated Archive)",
+        "query": "\"Pentazocine\"[Title/Abstract] AND (\"SCD1\"[Title/Abstract] OR \"stearoyl-CoA desaturase\"[Title/Abstract])",
+        "direct_hit_count": 0,
+        "oncology_context_hit_count": 7,
+        "citations": [
+          {
+            "pmid": "37709773",
+            "pmcid": "PMC10502142",
+            "doi": "10.1038/s41392-023-01570-w",
+            "year": "2023",
+            "title": "Endoplasmic reticulum stress: molecular mechanism and therapeutic targets."
+          },
+          {
+            "pmid": "3979758",
+            "pmcid": "PMC7111309",
+            "doi": "",
+            "year": "1985",
+            "title": "Abstracts of papers submitted to the American Gastroenterological Association. 86th annual meeting, May 11-17, 1985, New York."
+          }
+        ],
+        "summary_note": "0 PubMed [Title/Abstract] and 0 Europe PMC TITLE_ABS direct studies for Pentazocine + SCD as of 2026-12-06 (7 broad Europe PMC full-text co-mention(s) in unrelated reviews/abstracts; inspect cited PMIDs/PMCIDs). Note: raw 3-letter 'SCD' query returned 5 PubMed TiAb hits due to acronym collision with Sickle Cell Disease pain management (e.g., PMID 31934231, 38562381), not Stearoyl-CoA desaturase."
+      },
+      {
+        "candidate_name": "Pentazocine",
+        "target_gene": "FTH1",
+        "archive_date": "2026-12-06",
+        "archive_source": "NCBI PubMed + Europe PMC REST (Dec 6, 2026 Tier-1 Sweep)",
+        "novelty_status": "NO_DIRECT_REPORT_IN_ARCHIVE",
+        "novelty_label": "No Direct Target Report Found (Dated Archive)",
+        "query": "\"Pentazocine\"[Title/Abstract] AND (\"FTH1\"[Title/Abstract] OR \"ferritin heavy chain\"[Title/Abstract])",
+        "direct_hit_count": 0,
+        "oncology_context_hit_count": 2,
+        "citations": [
+          {
+            "pmid": "28820649",
+            "pmcid": "PMC5963639",
+            "doi": "10.1089/jop.2017.0041",
+            "year": "2018",
+            "title": "Targets of Neuroprotection in Glaucoma."
+          },
+          {
+            "pmid": "31754958",
+            "pmcid": "PMC7223946",
+            "doi": "10.1007/s12072-019-10000-5",
+            "year": "2020",
+            "title": "Change in antibiotic regimen for emerging multidrug resistance in nosocomial ascitic fluid infection."
+          }
+        ],
+        "summary_note": "0 PubMed [Title/Abstract] and 0 Europe PMC TITLE_ABS direct studies for Pentazocine + FTH1 as of 2026-12-06 (2 broad Europe PMC full-text co-mention(s) in unrelated reviews/abstracts; inspect cited PMIDs/PMCIDs)."
+      },
+      {
+        "candidate_name": "Cephalothin",
+        "target_gene": "RICTOR",
+        "archive_date": "2026-12-06",
+        "archive_source": "NCBI PubMed + Europe PMC REST (Dec 6, 2026 Tier-1 Sweep)",
+        "novelty_status": "NO_DIRECT_REPORT_IN_ARCHIVE",
+        "novelty_label": "No Direct Target Report Found (Dated Archive)",
+        "query": "\"Cephalothin\"[Title/Abstract] AND (\"RICTOR\"[Title/Abstract])",
+        "direct_hit_count": 0,
+        "oncology_context_hit_count": 1,
+        "citations": [
+          {
+            "pmid": "",
+            "pmcid": "PMC7163973",
+            "doi": "",
+            "year": "2012",
+            "title": "Poster Presentations"
+          }
+        ],
+        "summary_note": "0 PubMed [Title/Abstract] and 0 Europe PMC TITLE_ABS direct studies for Cephalothin + RICTOR as of 2026-12-06 (1 broad Europe PMC full-text co-mention(s) in unrelated reviews/abstracts; inspect cited PMIDs/PMCIDs)."
+      },
+      {
+        "candidate_name": "Cephalothin",
+        "target_gene": "FTH1",
+        "archive_date": "2026-12-06",
+        "archive_source": "NCBI PubMed + Europe PMC REST (Dec 6, 2026 Tier-1 Sweep)",
+        "novelty_status": "NO_DIRECT_REPORT_IN_ARCHIVE",
+        "novelty_label": "No Direct Target Report Found (Dated Archive)",
+        "query": "\"Cephalothin\"[Title/Abstract] AND (\"FTH1\"[Title/Abstract] OR \"ferritin heavy chain\"[Title/Abstract])",
+        "direct_hit_count": 0,
+        "oncology_context_hit_count": 1,
+        "citations": [
+          {
+            "pmid": "",
+            "pmcid": "PMC7163973",
+            "doi": "",
+            "year": "2012",
+            "title": "Poster Presentations"
+          }
+        ],
+        "summary_note": "0 PubMed [Title/Abstract] and 0 Europe PMC TITLE_ABS direct studies for Cephalothin + FTH1 as of 2026-12-06 (1 broad Europe PMC full-text co-mention(s) in unrelated reviews/abstracts; inspect cited PMIDs/PMCIDs)."
+      },
+      {
+        "candidate_name": "Cephalothin",
+        "target_gene": "IGFBP4",
+        "archive_date": "2026-12-06",
+        "archive_source": "NCBI PubMed + Europe PMC REST (Dec 6, 2026 Tier-1 Sweep)",
+        "novelty_status": "NO_DIRECT_REPORT_IN_ARCHIVE",
+        "novelty_label": "No Direct Target Report Found (Dated Archive)",
+        "query": "\"Cephalothin\"[Title/Abstract] AND (\"IGFBP4\"[Title/Abstract])",
+        "direct_hit_count": 0,
+        "oncology_context_hit_count": 0,
+        "citations": [],
+        "summary_note": "0 PubMed [Title/Abstract], 0 Europe PMC TITLE_ABS, and 0 Europe PMC full-text hits for Cephalothin + IGFBP4 as of 2026-12-06."
+      },
+      {
+        "candidate_name": "Sorivudine",
+        "target_gene": "FTH1",
+        "archive_date": "2026-12-06",
+        "archive_source": "NCBI PubMed + Europe PMC REST (Dec 6, 2026 Tier-1 Sweep)",
+        "novelty_status": "NO_DIRECT_REPORT_IN_ARCHIVE",
+        "novelty_label": "No Direct Target Report Found (Dated Archive)",
+        "query": "\"Sorivudine\"[Title/Abstract] AND (\"FTH1\"[Title/Abstract] OR \"ferritin heavy chain\"[Title/Abstract])",
+        "direct_hit_count": 0,
+        "oncology_context_hit_count": 0,
+        "citations": [],
+        "summary_note": "0 PubMed [Title/Abstract], 0 Europe PMC TITLE_ABS, and 0 Europe PMC full-text hits for Sorivudine + FTH1 as of 2026-12-06."
+      },
+      {
+        "candidate_name": "Sorivudine",
+        "target_gene": "SOD2",
+        "archive_date": "2026-12-06",
+        "archive_source": "NCBI PubMed + Europe PMC REST (Dec 6, 2026 Tier-1 Sweep)",
+        "novelty_status": "NO_DIRECT_REPORT_IN_ARCHIVE",
+        "novelty_label": "No Direct Target Report Found (Dated Archive)",
+        "query": "\"Sorivudine\"[Title/Abstract] AND (\"SOD2\"[Title/Abstract] OR \"MnSOD\"[Title/Abstract])",
+        "direct_hit_count": 0,
+        "oncology_context_hit_count": 1,
+        "citations": [
+          {
+            "pmid": "34065757",
+            "pmcid": "PMC8156779",
+            "doi": "10.3390/ph14050470",
+            "year": "2021",
+            "title": "Statin as a Potential Chemotherapeutic Agent: Current Updates as a Monotherapy, Combination Therapy, and Treatment for Anti-Cancer Drug Resistance."
+          }
+        ],
+        "summary_note": "0 PubMed [Title/Abstract] and 0 Europe PMC TITLE_ABS direct studies for Sorivudine + SOD2 as of 2026-12-06 (1 broad Europe PMC full-text co-mention(s) in unrelated reviews/abstracts; inspect cited PMIDs/PMCIDs)."
+      },
+      {
+        "candidate_name": "Sorivudine",
+        "target_gene": "SCD",
+        "archive_date": "2026-12-06",
+        "archive_source": "NCBI PubMed + Europe PMC REST (Dec 6, 2026 Tier-1 Sweep)",
+        "novelty_status": "NO_DIRECT_REPORT_IN_ARCHIVE",
+        "novelty_label": "No Direct Target Report Found (Dated Archive)",
+        "query": "\"Sorivudine\"[Title/Abstract] AND (\"SCD\"[Title/Abstract] OR \"SCD1\"[Title/Abstract] OR \"stearoyl-CoA desaturase\"[Title/Abstract])",
+        "direct_hit_count": 0,
+        "oncology_context_hit_count": 1,
+        "citations": [
+          {
+            "pmid": "34065757",
+            "pmcid": "PMC8156779",
+            "doi": "10.3390/ph14050470",
+            "year": "2021",
+            "title": "Statin as a Potential Chemotherapeutic Agent: Current Updates as a Monotherapy, Combination Therapy, and Treatment for Anti-Cancer Drug Resistance."
+          }
+        ],
+        "summary_note": "0 PubMed [Title/Abstract] and 0 Europe PMC TITLE_ABS direct studies for Sorivudine + SCD as of 2026-12-06 (1 broad Europe PMC full-text co-mention(s) in unrelated reviews/abstracts; inspect cited PMIDs/PMCIDs)."
+      },
+      {
+        "candidate_name": "Praziquantel",
+        "target_gene": "FTH1",
+        "archive_date": "2026-12-06",
+        "archive_source": "NCBI PubMed + Europe PMC REST (Dec 6, 2026 Tier-1 Sweep)",
+        "novelty_status": "NO_DIRECT_REPORT_IN_ARCHIVE",
+        "novelty_label": "No Direct Target Report Found (Dated Archive)",
+        "query": "\"Praziquantel\"[Title/Abstract] AND (\"FTH1\"[Title/Abstract] OR \"ferritin heavy chain\"[Title/Abstract])",
+        "direct_hit_count": 0,
+        "oncology_context_hit_count": 7,
+        "citations": [
+          {
+            "pmid": "28783896",
+            "pmcid": "PMC5945254",
+            "doi": "10.5009/gnl17102",
+            "year": "2018",
+            "title": "Liver Fluke-Associated Biliary Tract Cancer."
+          },
+          {
+            "pmid": "24401274",
+            "pmcid": "PMC3904611",
+            "doi": "10.1172/jci70090",
+            "year": "2014",
+            "title": "Neuronal ferritin heavy chain and drug abuse affect HIV-associated cognitive dysfunction."
+          }
+        ],
+        "summary_note": "0 PubMed [Title/Abstract] and 0 Europe PMC TITLE_ABS direct studies for Praziquantel + FTH1 as of 2026-12-06 (7 broad Europe PMC full-text co-mention(s) in unrelated reviews/abstracts; inspect cited PMIDs/PMCIDs)."
+      },
+      {
+        "candidate_name": "Praziquantel",
+        "target_gene": "IGFBP4",
+        "archive_date": "2026-12-06",
+        "archive_source": "NCBI PubMed + Europe PMC REST (Dec 6, 2026 Tier-1 Sweep)",
+        "novelty_status": "NO_DIRECT_REPORT_IN_ARCHIVE",
+        "novelty_label": "No Direct Target Report Found (Dated Archive)",
+        "query": "\"Praziquantel\"[Title/Abstract] AND (\"IGFBP4\"[Title/Abstract])",
+        "direct_hit_count": 0,
+        "oncology_context_hit_count": 1,
+        "citations": [
+          {
+            "pmid": "30561866",
+            "pmcid": "PMC6298205",
+            "doi": "10.1111/cas.13904",
+            "year": "2018",
+            "title": "\"Abstracts of the 77th Annual Meeting of the Japanese Cancer Association; 2018 Sept 27-29; Osaka, Japan\" as Cancer Science, Supplement 2, Vol 109 (2018)."
+          }
+        ],
+        "summary_note": "0 PubMed [Title/Abstract] and 0 Europe PMC TITLE_ABS direct studies for Praziquantel + IGFBP4 as of 2026-12-06 (1 broad Europe PMC full-text co-mention(s) in unrelated reviews/abstracts; inspect cited PMIDs/PMCIDs)."
+      },
+      {
+        "candidate_name": "Eliglustat",
+        "target_gene": "HSPD1",
+        "archive_date": "2026-12-06",
+        "archive_source": "NCBI PubMed + Europe PMC REST (Dec 6, 2026 Tier-1 Sweep)",
+        "novelty_status": "NO_DIRECT_REPORT_IN_ARCHIVE",
+        "novelty_label": "No Direct Target Report Found (Dated Archive)",
+        "query": "\"Eliglustat\"[Title/Abstract] AND (\"HSPD1\"[Title/Abstract] OR \"HSP60\"[Title/Abstract])",
+        "direct_hit_count": 0,
+        "oncology_context_hit_count": 8,
+        "citations": [
+          {
+            "pmid": "33341443",
+            "pmcid": "PMC7753127",
+            "doi": "10.1016/j.ebiom.2020.103166",
+            "year": "2021",
+            "title": "Impaired autophagy: The collateral damage of lysosomal storage disorders."
+          },
+          {
+            "pmid": "20821054",
+            "pmcid": "PMC3026677",
+            "doi": "10.1007/s10545-010-9178-3",
+            "year": "2011",
+            "title": "Determination of cystathionine beta-synthase activity in human plasma by LC-MS/MS: potential use in diagnosis of CBS deficiency."
+          }
+        ],
+        "summary_note": "0 PubMed [Title/Abstract] and 0 Europe PMC TITLE_ABS direct studies for Eliglustat + HSPD1 as of 2026-12-06 (8 broad Europe PMC full-text co-mention(s) in unrelated reviews/abstracts; inspect cited PMIDs/PMCIDs)."
+      },
+      {
+        "candidate_name": "Cephalothin",
+        "target_gene": "HSP90AB1",
+        "archive_date": "2026-12-06",
+        "archive_source": "NCBI PubMed + Europe PMC REST (Dec 6, 2026 Tier-1 Sweep)",
+        "novelty_status": "NO_DIRECT_REPORT_IN_ARCHIVE",
+        "novelty_label": "No Direct Target Report Found (Dated Archive)",
+        "query": "\"Cephalothin\"[Title/Abstract] AND (\"HSP90AB1\"[Title/Abstract] OR \"HSP90\"[Title/Abstract])",
+        "direct_hit_count": 0,
+        "oncology_context_hit_count": 12,
+        "citations": [
+          {
+            "pmid": "24092857",
+            "pmcid": "PMC3811233",
+            "doi": "10.1128/cmr.00022-13",
+            "year": "2013",
+            "title": "Recent advances in understanding enteric pathogenic Escherichia coli."
+          },
+          {
+            "pmid": "18654632",
+            "pmcid": "PMC2453333",
+            "doi": "10.1371/journal.pgen.1000141",
+            "year": "2008",
+            "title": "Complete genome sequence of the N2-fixing broad host range endophyte Klebsiella pneumoniae 342 and virulence predictions verified in mice."
+          }
+        ],
+        "summary_note": "0 PubMed [Title/Abstract] and 0 Europe PMC TITLE_ABS direct studies for Cephalothin + HSP90AB1 as of 2026-12-06 (12 broad Europe PMC full-text co-mention(s) in unrelated reviews/abstracts; inspect cited PMIDs/PMCIDs)."
+      },
+      {
+        "candidate_name": "Eliglustat",
+        "target_gene": "VDAC1",
+        "archive_date": "2026-12-06",
+        "archive_source": "NCBI PubMed + Europe PMC REST (Dec 6, 2026 TNBC Breast sweep)",
+        "novelty_status": "NO_DIRECT_REPORT_IN_ARCHIVE",
+        "novelty_label": "0 Direct Target Reports · Independent Dec 2025 TNBC Mito Convergence (PMID 41406946)",
+        "query": "(\"Eliglustat\"[Title/Abstract]) AND (\"VDAC1\"[Title/Abstract])",
+        "direct_hit_count": 0,
+        "oncology_context_hit_count": 1,
+        "citations": [
+          {
+            "pmid": "41406946",
+            "pmcid": "",
+            "doi": "",
+            "year": "2025",
+            "title": "Vesicle-mediated mitochondrial clearance presents an actionable metabolic vulnerability in triple-negative breast cancer (Dec 16, 2025 — independent wet-lab convergence on Eliglustat + TNBC mitochondria; does not report VDAC1 directly in TiAb)"
+          }
+        ],
+        "summary_note": "0 PubMed / 0 Europe PMC TiAb reports linking Eliglustat to VDAC1 (1 full-text mention). Independently echoed by PMID 41406946 (Dec 16, 2025) showing Eliglustat targets a mitochondrial vulnerability in TNBC. Broad DepMap confirms VDAC1 is directly lethal in Hs 578T (-0.613) and 41/54 breast cancer lines (-0.629)."
+      },
+      {
+        "candidate_name": "Eliglustat",
+        "target_gene": "PFKFB4",
+        "archive_date": "2026-12-06",
+        "archive_source": "NCBI PubMed + Europe PMC REST (Dec 6, 2026 TNBC Breast sweep)",
+        "novelty_status": "NO_DIRECT_REPORT_IN_ARCHIVE",
+        "novelty_label": "No Direct Target Report Found (Dated Archive)",
+        "query": "(\"Eliglustat\"[Title/Abstract]) AND (\"PFKFB4\"[Title/Abstract])",
+        "direct_hit_count": 0,
+        "oncology_context_hit_count": 1,
+        "citations": [
+          {
+            "pmid": "41406946",
+            "pmcid": "",
+            "doi": "",
+            "year": "2025",
+            "title": "Vesicle-mediated mitochondrial clearance presents an actionable metabolic vulnerability in triple-negative breast cancer (disease-context TNBC reference; no PFKFB4 TiAb hit)"
+          }
+        ],
+        "summary_note": "0 PubMed / 0 Europe PMC TiAb reports linking Eliglustat to PFKFB4 (1 full-text mention). 6/6 T=0.7 seed stability in HS-578T down to 0.10 uM."
+      },
+      {
+        "candidate_name": "Cephalothin",
+        "target_gene": "MARCKS",
+        "archive_date": "2026-12-06",
+        "archive_source": "NCBI PubMed + Europe PMC REST (Dec 6, 2026 TNBC Breast sweep)",
+        "novelty_status": "NO_DIRECT_REPORT_IN_ARCHIVE",
+        "novelty_label": "No Direct Target Report Found (Dated Archive)",
+        "query": "(\"Cephalothin\"[Title/Abstract]) AND (\"MARCKS\"[Title/Abstract])",
+        "direct_hit_count": 0,
+        "oncology_context_hit_count": 0,
+        "citations": [],
+        "summary_note": "0 PubMed / 0 Europe PMC TiAb reports linking Cephalothin to MARCKS (3 full-text mentions). 4/4 expressing HS-578T TNBC cells and 6/6 T=0.7 seeds down to 0.05 uM; 0 direct TNBC therapy papers (2 unrelated breast/CSF hits: PMID 29436232, 7805042)."
+      },
+      {
+        "candidate_name": "Cephalothin",
+        "target_gene": "SERPINE1",
+        "archive_date": "2026-12-06",
+        "archive_source": "NCBI PubMed + Europe PMC REST (Dec 6, 2026 TNBC Breast sweep)",
+        "novelty_status": "NO_DIRECT_REPORT_IN_ARCHIVE",
+        "novelty_label": "No Direct Target Report Found (Dated Archive)",
+        "query": "(\"Cephalothin\"[Title/Abstract]) AND (\"SERPINE1\"[Title/Abstract] OR \"PAI-1\"[Title/Abstract])",
+        "direct_hit_count": 0,
+        "oncology_context_hit_count": 0,
+        "citations": [],
+        "summary_note": "0 PubMed / 0 Europe PMC TiAb reports linking Cephalothin to SERPINE1/PAI-1 (13 full-text mentions). Hit 3/3 expressing HS-578T TNBC cells."
+      },
+      {
+        "candidate_name": "Cephalothin",
+        "target_gene": "IER3",
+        "archive_date": "2026-12-06",
+        "archive_source": "NCBI PubMed + Europe PMC REST (Dec 6, 2026 TNBC Breast sweep)",
+        "novelty_status": "NO_DIRECT_REPORT_IN_ARCHIVE",
+        "novelty_label": "0/0/0 Full-Text White Space (Dated Archive)",
+        "query": "(\"Cephalothin\"[Title/Abstract]) AND (\"IER3\"[Title/Abstract] OR \"IEX-1\"[Title/Abstract])",
+        "direct_hit_count": 0,
+        "oncology_context_hit_count": 0,
+        "citations": [],
+        "summary_note": "0 PubMed TiAb / 0 Europe PMC TiAb / 0 Europe PMC full-text hits linking Cephalothin to IER3/IEX-1. Hit 4/5 HS-578T TNBC cells and 5/6 T=0.7 seeds."
+      },
+      {
+        "candidate_name": "Vaborbactam",
+        "target_gene": "PFKFB4",
+        "archive_date": "2026-12-06",
+        "archive_source": "NCBI PubMed + Europe PMC REST (Dec 6, 2026 TNBC Breast sweep)",
+        "novelty_status": "NO_DIRECT_REPORT_IN_ARCHIVE",
+        "novelty_label": "0/0/0 Full-Text White Space (Dated Archive)",
+        "query": "(\"Vaborbactam\"[Title/Abstract]) AND (\"PFKFB4\"[Title/Abstract])",
+        "direct_hit_count": 0,
+        "oncology_context_hit_count": 0,
+        "citations": [],
+        "summary_note": "0 PubMed TiAb / 0 Europe PMC TiAb / 0 Europe PMC full-text hits for Vaborbactam × PFKFB4, and 0 TiAb hits for Vaborbactam × Breast Cancer. 5/6 T=0.7 seeds in HS-578T down to 0.10 uM."
+      }
+    ]
+  },
+  "reconciliation_notes": {
+    "depmap_scope": "orthogonal_biology.target_genes contains the initial 13 A549/pan-cancer genes queried on 2026-12-06 via Open Targets Platform GraphQL v4. Frozen Hs 578T (ACH-000148) DepMap CRISPR Chronos scores for TNBC targets (VDAC1=-0.6134, 41/54 breast lines, 912/1257 pan-cancer, is_common_essential=true; MARCKS; PFKFB4; IER3; SERPINE1) are archived in validation_studies/tnbc_hs578t_depmap_and_prior_art.json. Exact DepMap quarterly tag and Open Targets release version were not recorded in the query responses.",
+    "literature_prior_art_counts": "Across 33 archived drug-target pairs, 30/33 had direct_hit_count == 0 and 31/33 were archived under NO_DIRECT_REPORT_IN_ARCHIVE after excluding one incidental co-mention (Ondansetron x FNDC3B, direct_hit_count=1, PMC6509567). Entries 0-5 (2026-12-03) used unqualified text queries; entries 6-32 (2026-12-06) used Title/Abstract queries. Among the two PRIOR_PRECEDENT_FOUND exceptions, Celecoxib x FNDC3B reflects direct experimental precedent (doi:10.1371/journal.pone.0065569), whereas Mebendazole x FNDC3B cites indirect oncology combination references (PMC7397152, PMC4096024) rather than a gene-specific Mebendazole->FNDC3B assay."
+  }
+}

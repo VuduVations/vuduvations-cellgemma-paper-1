@@ -1,0 +1,142 @@
+{
+  "artifact_type": "paper_1_public_case_summary",
+  "case": "LIVE 12",
+  "case_reference": "mcos_audit_20261206T201941Z_480a6889b9",
+  "recorded_utc": "2026-12-06T20:19:41.974708+00:00",
+  "archived_case_file_sha256": "1bdefaa244675a4060ea4c20935d6a5a92604f23a574aaadc6283fae8dbe4b0e",
+  "archived_receipt_sha256": "a5ec4d0f9570bb7ee229fc9b5020a8e70cce69733a249c11536517cbe44e32a4",
+  "outcome_counts": {
+    "promoted": 0,
+    "assumption_flagged": 0,
+    "hard_vetoed": 0,
+    "below_threshold": 13
+  },
+  "context_reports": [
+    {
+      "cell_line": "A549",
+      "target_gene": "ICAM1",
+      "target_direction": "upregulate",
+      "model_id": "google/cellgemma-e4b (MLX-4bit)",
+      "candidates": [
+        {
+          "candidate_name": "Vaborbactam",
+          "target_gene": "ICAM1",
+          "dose_um": 1.0,
+          "predicted_residual_z": 0.0,
+          "predicted_log2fc": 0.0049,
+          "disposition": "below_threshold",
+          "is_vehicle_control": false
+        },
+        {
+          "candidate_name": "Ondansetron",
+          "target_gene": "ICAM1",
+          "dose_um": 1.0,
+          "predicted_residual_z": 0.0,
+          "predicted_log2fc": 0.0049,
+          "disposition": "below_threshold",
+          "is_vehicle_control": false
+        },
+        {
+          "candidate_name": "Cephalothin",
+          "target_gene": "ICAM1",
+          "dose_um": 1.0,
+          "predicted_residual_z": 0.0,
+          "predicted_log2fc": 0.0049,
+          "disposition": "below_threshold",
+          "is_vehicle_control": false
+        },
+        {
+          "candidate_name": "Eliglustat",
+          "target_gene": "ICAM1",
+          "dose_um": 1.0,
+          "predicted_residual_z": 0.0,
+          "predicted_log2fc": 0.0049,
+          "disposition": "below_threshold",
+          "is_vehicle_control": false
+        },
+        {
+          "candidate_name": "Praziquantel",
+          "target_gene": "ICAM1",
+          "dose_um": 0.2,
+          "predicted_residual_z": 0.0,
+          "predicted_log2fc": 0.0049,
+          "disposition": "below_threshold",
+          "is_vehicle_control": false
+        },
+        {
+          "candidate_name": "Ribavirin",
+          "target_gene": "ICAM1",
+          "dose_um": 1.0,
+          "predicted_residual_z": 0.0,
+          "predicted_log2fc": 0.0049,
+          "disposition": "below_threshold",
+          "is_vehicle_control": false
+        },
+        {
+          "candidate_name": "Bupivacaine",
+          "target_gene": "ICAM1",
+          "dose_um": 1.0,
+          "predicted_residual_z": 0.0,
+          "predicted_log2fc": 0.0049,
+          "disposition": "below_threshold",
+          "is_vehicle_control": false
+        },
+        {
+          "candidate_name": "Pinacidil Anhydrous",
+          "target_gene": "ICAM1",
+          "dose_um": 1.0,
+          "predicted_residual_z": 0.0,
+          "predicted_log2fc": 0.0049,
+          "disposition": "below_threshold",
+          "is_vehicle_control": false
+        },
+        {
+          "candidate_name": "Pentazocine",
+          "target_gene": "ICAM1",
+          "dose_um": 0.2,
+          "predicted_residual_z": 0.0,
+          "predicted_log2fc": 0.0049,
+          "disposition": "below_threshold",
+          "is_vehicle_control": false
+        },
+        {
+          "candidate_name": "Fluphenazine Decanoate",
+          "target_gene": "ICAM1",
+          "dose_um": 1.0,
+          "predicted_residual_z": 0.0,
+          "predicted_log2fc": 0.0049,
+          "disposition": "below_threshold",
+          "is_vehicle_control": false
+        },
+        {
+          "candidate_name": "Feprazone",
+          "target_gene": "ICAM1",
+          "dose_um": 0.5,
+          "predicted_residual_z": 0.0,
+          "predicted_log2fc": 0.0049,
+          "disposition": "below_threshold",
+          "is_vehicle_control": false
+        },
+        {
+          "candidate_name": "Sorivudine",
+          "target_gene": "ICAM1",
+          "dose_um": 0.5,
+          "predicted_residual_z": 0.0,
+          "predicted_log2fc": 0.0049,
+          "disposition": "below_threshold",
+          "is_vehicle_control": false
+        },
+        {
+          "candidate_name": "DMSO",
+          "target_gene": "ICAM1",
+          "dose_um": 0.0,
+          "predicted_residual_z": 0.0,
+          "predicted_log2fc": 0.0,
+          "disposition": "below_threshold",
+          "is_vehicle_control": true
+        }
+      ]
+    }
+  ],
+  "scope_note": "Curated from a saved computational run. Dispositions describe the recorded software screen."
+}

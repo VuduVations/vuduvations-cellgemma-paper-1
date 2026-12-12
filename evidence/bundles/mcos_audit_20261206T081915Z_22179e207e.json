@@ -1,0 +1,73 @@
+{
+  "artifact_type": "paper_1_public_case_summary",
+  "case": "LIVE 1",
+  "case_reference": "mcos_audit_20261206T081915Z_22179e207e",
+  "recorded_utc": "2026-12-06T08:19:15.246939+00:00",
+  "archived_case_file_sha256": "cc565320b3eb5ef43c7752cd04bd5a7034487bfe90204a9edf5de919c1456d6a",
+  "archived_receipt_sha256": "948d8f44a3aaddcdc4d4a1579ebf2a6a6a4e392b2542bbc1e45f09ae45f327d9",
+  "outcome_counts": {
+    "promoted": 0,
+    "assumption_flagged": 1,
+    "hard_vetoed": 1,
+    "below_threshold": 3
+  },
+  "context_reports": [
+    {
+      "cell_line": "TAHOE_TUMOR_A",
+      "target_gene": "FNDC3B",
+      "target_direction": "downregulate",
+      "model_id": "google/cellgemma-e4b (MLX-4bit)",
+      "candidates": [
+        {
+          "candidate_name": "Panobinostat",
+          "target_gene": "FNDC3B",
+          "dose_um": 5.0,
+          "predicted_residual_z": -1.446,
+          "predicted_log2fc": -0.2472,
+          "disposition": "assumption_flagged",
+          "is_vehicle_control": false
+        },
+        {
+          "candidate_name": "Trametinib",
+          "target_gene": "FNDC3B",
+          "dose_um": 0.5,
+          "predicted_residual_z": -1.329,
+          "predicted_log2fc": -0.2297,
+          "disposition": "hard_vetoed",
+          "is_vehicle_control": false,
+          "decision_reasons": [
+            "The candidate matched the excluded MEK inhibitor class."
+          ]
+        },
+        {
+          "candidate_name": "Vorinostat",
+          "target_gene": "FNDC3B",
+          "dose_um": 0.5,
+          "predicted_residual_z": 0.0,
+          "predicted_log2fc": -0.0304,
+          "disposition": "below_threshold",
+          "is_vehicle_control": false
+        },
+        {
+          "candidate_name": "NVP-BHG712",
+          "target_gene": "FNDC3B",
+          "dose_um": 0.5,
+          "predicted_residual_z": 0.0,
+          "predicted_log2fc": -0.0304,
+          "disposition": "below_threshold",
+          "is_vehicle_control": false
+        },
+        {
+          "candidate_name": "DMSO",
+          "target_gene": "FNDC3B",
+          "dose_um": 0.0,
+          "predicted_residual_z": 0.0,
+          "predicted_log2fc": 0.0,
+          "disposition": "below_threshold",
+          "is_vehicle_control": true
+        }
+      ]
+    }
+  ],
+  "scope_note": "Curated from a saved computational run. Dispositions describe the recorded software screen."
+}

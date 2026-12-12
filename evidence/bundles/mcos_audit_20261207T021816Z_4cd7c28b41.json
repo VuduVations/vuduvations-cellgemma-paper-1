@@ -1,0 +1,79 @@
+{
+  "artifact_type": "paper_1_public_case_summary",
+  "case": "LIVE 22",
+  "case_reference": "mcos_audit_20261207T021816Z_4cd7c28b41",
+  "recorded_utc": "2026-12-07T02:18:16.074650+00:00",
+  "archived_case_file_sha256": "4542cd800e4d99fab6b786d5376b744b4ec02dabb50cd7a1be1234ebfef2f54a",
+  "archived_receipt_sha256": "99a6a4facd89ef28c66659f15499e67ef26be86ee5c8e988b2011a116ca3052c",
+  "outcome_counts": {
+    "promoted": 2,
+    "assumption_flagged": 0,
+    "hard_vetoed": 0,
+    "below_threshold": 4
+  },
+  "context_reports": [
+    {
+      "cell_line": "HS-578T",
+      "target_gene": "PFKFB4",
+      "target_direction": "downregulate",
+      "model_id": "google/cellgemma-e4b (MLX-4bit)",
+      "candidates": [
+        {
+          "candidate_name": "Eliglustat",
+          "target_gene": "PFKFB4",
+          "dose_um": 1.0,
+          "predicted_residual_z": -1.215,
+          "predicted_log2fc": -0.1968,
+          "disposition": "promoted",
+          "is_vehicle_control": false
+        },
+        {
+          "candidate_name": "Vaborbactam",
+          "target_gene": "PFKFB4",
+          "dose_um": 1.0,
+          "predicted_residual_z": -0.956,
+          "predicted_log2fc": -0.1579,
+          "disposition": "promoted",
+          "is_vehicle_control": false
+        },
+        {
+          "candidate_name": "Praziquantel",
+          "target_gene": "PFKFB4",
+          "dose_um": 1.0,
+          "predicted_residual_z": 0.0,
+          "predicted_log2fc": -0.0146,
+          "disposition": "below_threshold",
+          "is_vehicle_control": false
+        },
+        {
+          "candidate_name": "Pentazocine",
+          "target_gene": "PFKFB4",
+          "dose_um": 0.25,
+          "predicted_residual_z": 0.0,
+          "predicted_log2fc": -0.0146,
+          "disposition": "below_threshold",
+          "is_vehicle_control": false
+        },
+        {
+          "candidate_name": "Sorivudine",
+          "target_gene": "PFKFB4",
+          "dose_um": 1.0,
+          "predicted_residual_z": 0.0,
+          "predicted_log2fc": -0.0146,
+          "disposition": "below_threshold",
+          "is_vehicle_control": false
+        },
+        {
+          "candidate_name": "DMSO",
+          "target_gene": "PFKFB4",
+          "dose_um": 0.0,
+          "predicted_residual_z": 0.0,
+          "predicted_log2fc": 0.0,
+          "disposition": "below_threshold",
+          "is_vehicle_control": true
+        }
+      ]
+    }
+  ],
+  "scope_note": "Curated from a saved computational run. Dispositions describe the recorded software screen."
+}

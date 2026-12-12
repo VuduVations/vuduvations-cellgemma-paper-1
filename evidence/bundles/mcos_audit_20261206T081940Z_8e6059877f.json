@@ -1,0 +1,61 @@
+{
+  "artifact_type": "paper_1_public_case_summary",
+  "case": "LIVE 2",
+  "case_reference": "mcos_audit_20261206T081940Z_8e6059877f",
+  "recorded_utc": "2026-12-06T08:19:40.525475+00:00",
+  "archived_case_file_sha256": "e12ff17f8814f6e9470b28f50c296107a50c21d86ff9e2d53f2ee1332d99f0a8",
+  "archived_receipt_sha256": "8ec167051ae0336c6e553bb6c6bd2f8660ef5eadfc1cd49f215334b7ea8a6c13",
+  "outcome_counts": {
+    "promoted": 0,
+    "assumption_flagged": 0,
+    "hard_vetoed": 0,
+    "below_threshold": 4
+  },
+  "context_reports": [
+    {
+      "cell_line": "TAHOE_CELL_1",
+      "target_gene": "FNDC3B",
+      "target_direction": "downregulate",
+      "model_id": "google/cellgemma-e4b (MLX-4bit)",
+      "candidates": [
+        {
+          "candidate_name": "Panobinostat",
+          "target_gene": "FNDC3B",
+          "dose_um": 0.5,
+          "predicted_residual_z": -0.372,
+          "predicted_log2fc": -0.0862,
+          "disposition": "below_threshold",
+          "is_vehicle_control": false
+        },
+        {
+          "candidate_name": "Bortezomib",
+          "target_gene": "FNDC3B",
+          "dose_um": 0.05,
+          "predicted_residual_z": 0.0,
+          "predicted_log2fc": -0.0304,
+          "disposition": "below_threshold",
+          "is_vehicle_control": false
+        },
+        {
+          "candidate_name": "Vorinostat",
+          "target_gene": "FNDC3B",
+          "dose_um": 0.5,
+          "predicted_residual_z": 0.0,
+          "predicted_log2fc": -0.0304,
+          "disposition": "below_threshold",
+          "is_vehicle_control": false
+        },
+        {
+          "candidate_name": "DMSO",
+          "target_gene": "FNDC3B",
+          "dose_um": 0.0,
+          "predicted_residual_z": 0.0,
+          "predicted_log2fc": 0.0,
+          "disposition": "below_threshold",
+          "is_vehicle_control": true
+        }
+      ]
+    }
+  ],
+  "scope_note": "Curated from a saved computational run. Dispositions describe the recorded software screen."
+}

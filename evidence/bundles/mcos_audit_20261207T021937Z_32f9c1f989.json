@@ -1,0 +1,79 @@
+{
+  "artifact_type": "paper_1_public_case_summary",
+  "case": "LIVE 24",
+  "case_reference": "mcos_audit_20261207T021937Z_32f9c1f989",
+  "recorded_utc": "2026-12-07T02:19:37.320065+00:00",
+  "archived_case_file_sha256": "f29e03e049d0913a8f6f5823df31f794d82bd2598cd2ec3702bec42a17c537f0",
+  "archived_receipt_sha256": "b1947a4fbc3cc2602ffebe5c897ebb236a5d1a5856bfa899071dc154c2e61cd9",
+  "outcome_counts": {
+    "promoted": 1,
+    "assumption_flagged": 0,
+    "hard_vetoed": 0,
+    "below_threshold": 5
+  },
+  "context_reports": [
+    {
+      "cell_line": "HT-29",
+      "target_gene": "MMP7",
+      "target_direction": "downregulate",
+      "model_id": "google/cellgemma-e4b (MLX-4bit)",
+      "candidates": [
+        {
+          "candidate_name": "Eliglustat",
+          "target_gene": "MMP7",
+          "dose_um": 1.0,
+          "predicted_residual_z": -0.633,
+          "predicted_log2fc": -0.1068,
+          "disposition": "promoted",
+          "is_vehicle_control": false
+        },
+        {
+          "candidate_name": "Sorivudine",
+          "target_gene": "MMP7",
+          "dose_um": 1.0,
+          "predicted_residual_z": -0.084,
+          "predicted_log2fc": -0.0245,
+          "disposition": "below_threshold",
+          "is_vehicle_control": false
+        },
+        {
+          "candidate_name": "Vaborbactam",
+          "target_gene": "MMP7",
+          "dose_um": 1.0,
+          "predicted_residual_z": -0.436,
+          "predicted_log2fc": -0.0772,
+          "disposition": "below_threshold",
+          "is_vehicle_control": false
+        },
+        {
+          "candidate_name": "Praziquantel",
+          "target_gene": "MMP7",
+          "dose_um": 1.0,
+          "predicted_residual_z": 0.0,
+          "predicted_log2fc": -0.0119,
+          "disposition": "below_threshold",
+          "is_vehicle_control": false
+        },
+        {
+          "candidate_name": "Pentazocine",
+          "target_gene": "MMP7",
+          "dose_um": 0.25,
+          "predicted_residual_z": 0.0,
+          "predicted_log2fc": -0.0119,
+          "disposition": "below_threshold",
+          "is_vehicle_control": false
+        },
+        {
+          "candidate_name": "DMSO",
+          "target_gene": "MMP7",
+          "dose_um": 0.0,
+          "predicted_residual_z": 0.0,
+          "predicted_log2fc": 0.0,
+          "disposition": "below_threshold",
+          "is_vehicle_control": true
+        }
+      ]
+    }
+  ],
+  "scope_note": "Curated from a saved computational run. Dispositions describe the recorded software screen."
+}

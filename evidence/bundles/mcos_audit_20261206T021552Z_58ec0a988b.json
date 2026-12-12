@@ -1,0 +1,191 @@
+{
+  "artifact_type": "paper_1_public_case_summary",
+  "case": "LIVE 5",
+  "case_reference": "mcos_audit_20261206T021552Z_58ec0a988b",
+  "recorded_utc": "2026-12-06T02:15:52.666596+00:00",
+  "archived_case_file_sha256": "2d7bb7af62119515532040a4465efb349e52839dc610c239d80294b50e2bc6ea",
+  "archived_receipt_sha256": "a858ab85044003ca24a9e93a9484beaec5cf9adaad2cba63074abff9ee55fb95",
+  "outcome_counts": {
+    "promoted": 9,
+    "assumption_flagged": 0,
+    "hard_vetoed": 3,
+    "below_threshold": 1
+  },
+  "context_reports": [
+    {
+      "cell_line": "A549",
+      "target_gene": "FNDC3B",
+      "target_direction": "downregulate",
+      "model_id": "google/cellgemma-e4b (MLX-4bit)",
+      "candidates": [
+        {
+          "candidate_name": "Cephalothin",
+          "target_gene": "FNDC3B",
+          "dose_um": 1.0,
+          "predicted_residual_z": -1.586,
+          "predicted_log2fc": -0.2683,
+          "disposition": "promoted",
+          "is_vehicle_control": false
+        },
+        {
+          "candidate_name": "Feprazone",
+          "target_gene": "FNDC3B",
+          "dose_um": 0.5,
+          "predicted_residual_z": -1.586,
+          "predicted_log2fc": -0.2683,
+          "disposition": "promoted",
+          "is_vehicle_control": false
+        },
+        {
+          "candidate_name": "Pentazocine",
+          "target_gene": "FNDC3B",
+          "dose_um": 0.2,
+          "predicted_residual_z": -1.586,
+          "predicted_log2fc": -0.2683,
+          "disposition": "promoted",
+          "is_vehicle_control": false,
+          "applied_screening_checks": [
+            {
+              "criterion": "Local maximum working concentration",
+              "criterion_um": 0.25,
+              "context": "A549",
+              "modeled_candidate_input_um": 0.2,
+              "result": "pass",
+              "reason": "Within the local working ceiling."
+            }
+          ]
+        },
+        {
+          "candidate_name": "Praziquantel",
+          "target_gene": "FNDC3B",
+          "dose_um": 0.2,
+          "predicted_residual_z": -1.586,
+          "predicted_log2fc": -0.2683,
+          "disposition": "promoted",
+          "is_vehicle_control": false
+        },
+        {
+          "candidate_name": "Sorivudine",
+          "target_gene": "FNDC3B",
+          "dose_um": 0.5,
+          "predicted_residual_z": -1.586,
+          "predicted_log2fc": -0.2683,
+          "disposition": "promoted",
+          "is_vehicle_control": false
+        },
+        {
+          "candidate_name": "Eliglustat",
+          "target_gene": "FNDC3B",
+          "dose_um": 1.0,
+          "predicted_residual_z": -1.585,
+          "predicted_log2fc": -0.2682,
+          "disposition": "promoted",
+          "is_vehicle_control": false
+        },
+        {
+          "candidate_name": "Ondansetron",
+          "target_gene": "FNDC3B",
+          "dose_um": 1.0,
+          "predicted_residual_z": -1.578,
+          "predicted_log2fc": -0.2671,
+          "disposition": "promoted",
+          "is_vehicle_control": false
+        },
+        {
+          "candidate_name": "Pinacidil Anhydrous",
+          "target_gene": "FNDC3B",
+          "dose_um": 1.0,
+          "predicted_residual_z": -1.545,
+          "predicted_log2fc": -0.2622,
+          "disposition": "promoted",
+          "is_vehicle_control": false
+        },
+        {
+          "candidate_name": "Vaborbactam",
+          "target_gene": "FNDC3B",
+          "dose_um": 1.0,
+          "predicted_residual_z": -1.545,
+          "predicted_log2fc": -0.2622,
+          "disposition": "promoted",
+          "is_vehicle_control": false
+        },
+        {
+          "candidate_name": "Bupivacaine",
+          "target_gene": "FNDC3B",
+          "dose_um": 1.0,
+          "predicted_residual_z": -1.586,
+          "predicted_log2fc": -0.2683,
+          "disposition": "hard_vetoed",
+          "is_vehicle_control": false,
+          "decision_reasons": [
+            "The modeled candidate input exceeded the local working ceiling."
+          ],
+          "applied_screening_checks": [
+            {
+              "criterion": "Local maximum working concentration",
+              "criterion_um": 0.25,
+              "context": "A549",
+              "modeled_candidate_input_um": 1.0,
+              "result": "reject",
+              "reason": "Above the local working ceiling."
+            }
+          ]
+        },
+        {
+          "candidate_name": "Fluphenazine Decanoate",
+          "target_gene": "FNDC3B",
+          "dose_um": 1.0,
+          "predicted_residual_z": -1.586,
+          "predicted_log2fc": -0.2683,
+          "disposition": "hard_vetoed",
+          "is_vehicle_control": false,
+          "decision_reasons": [
+            "The modeled candidate input exceeded the local working ceiling."
+          ],
+          "applied_screening_checks": [
+            {
+              "criterion": "Local maximum working concentration",
+              "criterion_um": 0.25,
+              "context": "A549",
+              "modeled_candidate_input_um": 1.0,
+              "result": "reject",
+              "reason": "Above the local working ceiling."
+            }
+          ]
+        },
+        {
+          "candidate_name": "Ribavirin",
+          "target_gene": "FNDC3B",
+          "dose_um": 1.0,
+          "predicted_residual_z": -1.582,
+          "predicted_log2fc": -0.2677,
+          "disposition": "hard_vetoed",
+          "is_vehicle_control": false,
+          "decision_reasons": [
+            "The modeled candidate input exceeded the local working ceiling."
+          ],
+          "applied_screening_checks": [
+            {
+              "criterion": "Local maximum working concentration",
+              "criterion_um": 0.25,
+              "context": "A549",
+              "modeled_candidate_input_um": 1.0,
+              "result": "reject",
+              "reason": "Above the local working ceiling."
+            }
+          ]
+        },
+        {
+          "candidate_name": "DMSO",
+          "target_gene": "FNDC3B",
+          "dose_um": 0.0,
+          "predicted_residual_z": 0.0,
+          "predicted_log2fc": 0.0,
+          "disposition": "below_threshold",
+          "is_vehicle_control": true
+        }
+      ]
+    }
+  ],
+  "scope_note": "Curated from a saved computational run. Dispositions describe the recorded software screen."
+}

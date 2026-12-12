@@ -1,0 +1,727 @@
+{
+  "study_id": "a549_heterogeneity_5cell_and_live_dose_curve_v1",
+  "generated_at_utc": "2026-12-06T20:30:53Z",
+  "total_elapsed_s": 197.4,
+  "model_id": "google/cellgemma-e4b (MLX-4bit)",
+  "weights_sha256": "cd44d9132c915a9f06944111d4ce0b8f527a74239af8792b1357cd37ef62078c",
+  "targets": [
+    "FNDC3B",
+    "SERPINE1",
+    "PDE4D",
+    "KYNU",
+    "IGFBP4"
+  ],
+  "heterogeneity_5cell": [
+    {
+      "cell_idx": 0,
+      "control_cell_id": "95_006_105-lib_1873",
+      "elapsed_s": 24.5,
+      "predictions": {
+        "Ondansetron": {
+          "FNDC3B": {
+            "z": -1.578,
+            "log2fc": -0.2671
+          },
+          "SERPINE1": {
+            "z": 0.0,
+            "log2fc": -0.0033
+          },
+          "PDE4D": {
+            "z": -1.205,
+            "log2fc": -0.2237
+          },
+          "KYNU": {
+            "z": -1.048,
+            "log2fc": -0.1559
+          },
+          "IGFBP4": {
+            "z": -0.796,
+            "log2fc": -0.1422
+          }
+        },
+        "Pentazocine": {
+          "FNDC3B": {
+            "z": -1.586,
+            "log2fc": -0.2683
+          },
+          "SERPINE1": {
+            "z": 0.0,
+            "log2fc": -0.0033
+          },
+          "PDE4D": {
+            "z": 0.0,
+            "log2fc": -0.043
+          },
+          "KYNU": {
+            "z": -1.024,
+            "log2fc": -0.1524
+          },
+          "IGFBP4": {
+            "z": -0.804,
+            "log2fc": -0.1434
+          }
+        },
+        "Vaborbactam": {
+          "FNDC3B": {
+            "z": -1.545,
+            "log2fc": -0.2622
+          },
+          "SERPINE1": {
+            "z": -1.89,
+            "log2fc": -0.2869
+          },
+          "PDE4D": {
+            "z": 0.0,
+            "log2fc": -0.043
+          },
+          "KYNU": {
+            "z": 0.0,
+            "log2fc": 0.0013
+          },
+          "IGFBP4": {
+            "z": 0.0,
+            "log2fc": -0.0229
+          }
+        },
+        "DMSO": {
+          "FNDC3B": {
+            "z": 0.0,
+            "log2fc": 0.0
+          },
+          "SERPINE1": {
+            "z": 0.0,
+            "log2fc": 0.0
+          },
+          "PDE4D": {
+            "z": 0.0,
+            "log2fc": 0.0
+          },
+          "KYNU": {
+            "z": 0.0,
+            "log2fc": 0.0
+          },
+          "IGFBP4": {
+            "z": 0.0,
+            "log2fc": 0.0
+          }
+        }
+      }
+    },
+    {
+      "cell_idx": 1,
+      "control_cell_id": "96_177_108-lib_1873",
+      "elapsed_s": 23.6,
+      "predictions": {
+        "Ondansetron": {
+          "FNDC3B": {
+            "z": -0.142,
+            "log2fc": -0.0517
+          },
+          "SERPINE1": {
+            "z": 0.0,
+            "log2fc": -0.0033
+          },
+          "PDE4D": {
+            "z": -2.718,
+            "log2fc": -0.4508
+          },
+          "KYNU": {
+            "z": -1.619,
+            "log2fc": -0.2416
+          },
+          "IGFBP4": {
+            "z": -1.243,
+            "log2fc": -0.2093
+          }
+        },
+        "Pentazocine": {
+          "FNDC3B": {
+            "z": 0.0,
+            "log2fc": -0.0304
+          },
+          "SERPINE1": {
+            "z": 0.0,
+            "log2fc": -0.0033
+          },
+          "PDE4D": {
+            "z": -2.394,
+            "log2fc": -0.4021
+          },
+          "KYNU": {
+            "z": -1.656,
+            "log2fc": -0.2471
+          },
+          "IGFBP4": {
+            "z": -1.244,
+            "log2fc": -0.2095
+          }
+        },
+        "Vaborbactam": {
+          "FNDC3B": {
+            "z": -0.954,
+            "log2fc": -0.1735
+          },
+          "SERPINE1": {
+            "z": 0.0,
+            "log2fc": -0.0033
+          },
+          "PDE4D": {
+            "z": -2.72,
+            "log2fc": -0.451
+          },
+          "KYNU": {
+            "z": -1.444,
+            "log2fc": -0.2154
+          },
+          "IGFBP4": {
+            "z": -1.042,
+            "log2fc": -0.1791
+          }
+        },
+        "DMSO": {
+          "FNDC3B": {
+            "z": 0.0,
+            "log2fc": 0.0
+          },
+          "SERPINE1": {
+            "z": 0.0,
+            "log2fc": 0.0
+          },
+          "PDE4D": {
+            "z": 0.0,
+            "log2fc": 0.0
+          },
+          "KYNU": {
+            "z": 0.0,
+            "log2fc": 0.0
+          },
+          "IGFBP4": {
+            "z": 0.0,
+            "log2fc": 0.0
+          }
+        }
+      }
+    },
+    {
+      "cell_idx": 2,
+      "control_cell_id": "96_165_083-lib_1882",
+      "elapsed_s": 24.1,
+      "predictions": {
+        "Ondansetron": {
+          "FNDC3B": {
+            "z": -1.658,
+            "log2fc": -0.279
+          },
+          "SERPINE1": {
+            "z": 0.0,
+            "log2fc": -0.0033
+          },
+          "PDE4D": {
+            "z": -2.09,
+            "log2fc": -0.3565
+          },
+          "KYNU": {
+            "z": -1.187,
+            "log2fc": -0.1767
+          },
+          "IGFBP4": {
+            "z": -1.002,
+            "log2fc": -0.1732
+          }
+        },
+        "Pentazocine": {
+          "FNDC3B": {
+            "z": -1.491,
+            "log2fc": -0.2541
+          },
+          "SERPINE1": {
+            "z": 0.0,
+            "log2fc": -0.0033
+          },
+          "PDE4D": {
+            "z": 0.0,
+            "log2fc": -0.043
+          },
+          "KYNU": {
+            "z": -1.229,
+            "log2fc": -0.183
+          },
+          "IGFBP4": {
+            "z": -0.882,
+            "log2fc": -0.1551
+          }
+        },
+        "Vaborbactam": {
+          "FNDC3B": {
+            "z": -1.519,
+            "log2fc": -0.2583
+          },
+          "SERPINE1": {
+            "z": -1.246,
+            "log2fc": -0.1903
+          },
+          "PDE4D": {
+            "z": 0.0,
+            "log2fc": -0.043
+          },
+          "KYNU": {
+            "z": 0.0,
+            "log2fc": 0.0013
+          },
+          "IGFBP4": {
+            "z": 0.0,
+            "log2fc": -0.0229
+          }
+        },
+        "DMSO": {
+          "FNDC3B": {
+            "z": 0.0,
+            "log2fc": 0.0
+          },
+          "SERPINE1": {
+            "z": 0.0,
+            "log2fc": 0.0
+          },
+          "PDE4D": {
+            "z": 0.0,
+            "log2fc": 0.0
+          },
+          "KYNU": {
+            "z": 0.0,
+            "log2fc": 0.0
+          },
+          "IGFBP4": {
+            "z": 0.0,
+            "log2fc": 0.0
+          }
+        }
+      }
+    },
+    {
+      "cell_idx": 3,
+      "control_cell_id": "96_117_129-lib_1885",
+      "elapsed_s": 24.2,
+      "predictions": {
+        "Ondansetron": {
+          "FNDC3B": {
+            "z": -1.452,
+            "log2fc": -0.2482
+          },
+          "SERPINE1": {
+            "z": 0.0,
+            "log2fc": -0.0033
+          },
+          "PDE4D": {
+            "z": -1.629,
+            "log2fc": -0.2873
+          },
+          "KYNU": {
+            "z": -1.179,
+            "log2fc": -0.1756
+          },
+          "IGFBP4": {
+            "z": -0.464,
+            "log2fc": -0.0925
+          }
+        },
+        "Pentazocine": {
+          "FNDC3B": {
+            "z": -1.523,
+            "log2fc": -0.2588
+          },
+          "SERPINE1": {
+            "z": 0.0,
+            "log2fc": -0.0033
+          },
+          "PDE4D": {
+            "z": 0.0,
+            "log2fc": -0.043
+          },
+          "KYNU": {
+            "z": -1.212,
+            "log2fc": -0.1805
+          },
+          "IGFBP4": {
+            "z": -0.702,
+            "log2fc": -0.1281
+          }
+        },
+        "Vaborbactam": {
+          "FNDC3B": {
+            "z": -1.453,
+            "log2fc": -0.2483
+          },
+          "SERPINE1": {
+            "z": -0.919,
+            "log2fc": -0.1412
+          },
+          "PDE4D": {
+            "z": 0.0,
+            "log2fc": -0.043
+          },
+          "KYNU": {
+            "z": 0.0,
+            "log2fc": 0.0013
+          },
+          "IGFBP4": {
+            "z": 0.0,
+            "log2fc": -0.0229
+          }
+        },
+        "DMSO": {
+          "FNDC3B": {
+            "z": 0.0,
+            "log2fc": 0.0
+          },
+          "SERPINE1": {
+            "z": 0.0,
+            "log2fc": 0.0
+          },
+          "PDE4D": {
+            "z": 0.0,
+            "log2fc": 0.0
+          },
+          "KYNU": {
+            "z": 0.0,
+            "log2fc": 0.0
+          },
+          "IGFBP4": {
+            "z": 0.0,
+            "log2fc": 0.0
+          }
+        }
+      }
+    },
+    {
+      "cell_idx": 4,
+      "control_cell_id": "95_017_054-lib_1878",
+      "elapsed_s": 26.5,
+      "predictions": {
+        "Ondansetron": {
+          "FNDC3B": {
+            "z": -1.487,
+            "log2fc": -0.2535
+          },
+          "SERPINE1": {
+            "z": 0.0,
+            "log2fc": -0.0033
+          },
+          "PDE4D": {
+            "z": -2.566,
+            "log2fc": -0.4278
+          },
+          "KYNU": {
+            "z": -1.2,
+            "log2fc": -0.1788
+          },
+          "IGFBP4": {
+            "z": -1.226,
+            "log2fc": -0.2068
+          }
+        },
+        "Pentazocine": {
+          "FNDC3B": {
+            "z": -1.206,
+            "log2fc": -0.2113
+          },
+          "SERPINE1": {
+            "z": 0.0,
+            "log2fc": -0.0033
+          },
+          "PDE4D": {
+            "z": 0.0,
+            "log2fc": -0.043
+          },
+          "KYNU": {
+            "z": -1.05,
+            "log2fc": -0.1562
+          },
+          "IGFBP4": {
+            "z": -1.276,
+            "log2fc": -0.2143
+          }
+        },
+        "Vaborbactam": {
+          "FNDC3B": {
+            "z": -1.609,
+            "log2fc": -0.2718
+          },
+          "SERPINE1": {
+            "z": -1.72,
+            "log2fc": -0.2614
+          },
+          "PDE4D": {
+            "z": 0.0,
+            "log2fc": -0.043
+          },
+          "KYNU": {
+            "z": 0.0,
+            "log2fc": 0.0013
+          },
+          "IGFBP4": {
+            "z": 0.0,
+            "log2fc": -0.0229
+          }
+        },
+        "DMSO": {
+          "FNDC3B": {
+            "z": 0.0,
+            "log2fc": 0.0
+          },
+          "SERPINE1": {
+            "z": 0.0,
+            "log2fc": 0.0
+          },
+          "PDE4D": {
+            "z": 0.0,
+            "log2fc": 0.0
+          },
+          "KYNU": {
+            "z": 0.0,
+            "log2fc": 0.0
+          },
+          "IGFBP4": {
+            "z": 0.0,
+            "log2fc": 0.0
+          }
+        }
+      }
+    }
+  ],
+  "live_dose_response": [
+    {
+      "drug": "Panobinostat",
+      "dose_um": 0.05,
+      "genes": {
+        "FNDC3B": {
+          "z": 0.0,
+          "log2fc": -0.0304
+        },
+        "SERPINE1": {
+          "z": 0.0,
+          "log2fc": -0.0033
+        },
+        "PDE4D": {
+          "z": 0.0,
+          "log2fc": -0.043
+        },
+        "KYNU": {
+          "z": 0.0,
+          "log2fc": 0.0013
+        },
+        "IGFBP4": {
+          "z": 0.0,
+          "log2fc": -0.0229
+        }
+      }
+    },
+    {
+      "drug": "Panobinostat",
+      "dose_um": 0.1,
+      "genes": {
+        "FNDC3B": {
+          "z": -1.337,
+          "log2fc": -0.231
+        },
+        "SERPINE1": {
+          "z": 0.0,
+          "log2fc": -0.0033
+        },
+        "PDE4D": {
+          "z": -0.553,
+          "log2fc": -0.1259
+        },
+        "KYNU": {
+          "z": 0.0,
+          "log2fc": 0.0013
+        },
+        "IGFBP4": {
+          "z": 0.0,
+          "log2fc": -0.0229
+        }
+      }
+    },
+    {
+      "drug": "Panobinostat",
+      "dose_um": 0.25,
+      "genes": {
+        "FNDC3B": {
+          "z": -1.375,
+          "log2fc": -0.2367
+        },
+        "SERPINE1": {
+          "z": 0.0,
+          "log2fc": -0.0033
+        },
+        "PDE4D": {
+          "z": -0.771,
+          "log2fc": -0.1586
+        },
+        "KYNU": {
+          "z": 0.0,
+          "log2fc": 0.0013
+        },
+        "IGFBP4": {
+          "z": 0.0,
+          "log2fc": -0.0229
+        }
+      }
+    },
+    {
+      "drug": "Panobinostat",
+      "dose_um": 0.5,
+      "genes": {
+        "FNDC3B": {
+          "z": -1.447,
+          "log2fc": -0.2474
+        },
+        "SERPINE1": {
+          "z": 0.0,
+          "log2fc": -0.0033
+        },
+        "PDE4D": {
+          "z": -0.978,
+          "log2fc": -0.1898
+        },
+        "KYNU": {
+          "z": 0.0,
+          "log2fc": 0.0013
+        },
+        "IGFBP4": {
+          "z": 0.0,
+          "log2fc": -0.0229
+        }
+      }
+    },
+    {
+      "drug": "Panobinostat",
+      "dose_um": 1.0,
+      "genes": {
+        "FNDC3B": {
+          "z": -1.375,
+          "log2fc": -0.2367
+        },
+        "SERPINE1": {
+          "z": -1.709,
+          "log2fc": -0.2597
+        },
+        "PDE4D": {
+          "z": -0.063,
+          "log2fc": -0.0525
+        },
+        "KYNU": {
+          "z": 0.0,
+          "log2fc": 0.0013
+        },
+        "IGFBP4": {
+          "z": 0.0,
+          "log2fc": -0.0229
+        }
+      }
+    },
+    {
+      "drug": "Ondansetron",
+      "dose_um": 0.1,
+      "genes": {
+        "FNDC3B": {
+          "z": 0.0,
+          "log2fc": -0.0304
+        },
+        "SERPINE1": {
+          "z": 0.0,
+          "log2fc": -0.0033
+        },
+        "PDE4D": {
+          "z": 0.0,
+          "log2fc": -0.043
+        },
+        "KYNU": {
+          "z": 0.0,
+          "log2fc": 0.0013
+        },
+        "IGFBP4": {
+          "z": -0.611,
+          "log2fc": -0.1145
+        }
+      }
+    },
+    {
+      "drug": "Ondansetron",
+      "dose_um": 0.25,
+      "genes": {
+        "FNDC3B": {
+          "z": 0.0,
+          "log2fc": -0.0304
+        },
+        "SERPINE1": {
+          "z": 0.0,
+          "log2fc": -0.0033
+        },
+        "PDE4D": {
+          "z": 0.0,
+          "log2fc": -0.043
+        },
+        "KYNU": {
+          "z": 0.0,
+          "log2fc": 0.0013
+        },
+        "IGFBP4": {
+          "z": -0.733,
+          "log2fc": -0.1328
+        }
+      }
+    },
+    {
+      "drug": "Ondansetron",
+      "dose_um": 1.0,
+      "genes": {
+        "FNDC3B": {
+          "z": -1.578,
+          "log2fc": -0.2671
+        },
+        "SERPINE1": {
+          "z": 0.0,
+          "log2fc": -0.0033
+        },
+        "PDE4D": {
+          "z": -1.205,
+          "log2fc": -0.2237
+        },
+        "KYNU": {
+          "z": -1.048,
+          "log2fc": -0.1559
+        },
+        "IGFBP4": {
+          "z": -0.796,
+          "log2fc": -0.1422
+        }
+      }
+    },
+    {
+      "drug": "Ondansetron",
+      "dose_um": 2.0,
+      "genes": {
+        "FNDC3B": {
+          "z": -1.573,
+          "log2fc": -0.2663
+        },
+        "SERPINE1": {
+          "z": 0.0,
+          "log2fc": -0.0033
+        },
+        "PDE4D": {
+          "z": 0.0,
+          "log2fc": -0.043
+        },
+        "KYNU": {
+          "z": -1.04,
+          "log2fc": -0.1548
+        },
+        "IGFBP4": {
+          "z": 0.0,
+          "log2fc": -0.0229
+        }
+      }
+    }
+  ]
+}

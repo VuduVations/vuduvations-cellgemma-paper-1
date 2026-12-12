@@ -1,0 +1,43 @@
+{
+  "artifact_type": "paper_1_public_case_summary",
+  "case": "Rescue",
+  "case_reference": "mcos_audit_20261206T201802Z_accb9bb64f",
+  "recorded_utc": "2026-12-06T20:18:02.793958+00:00",
+  "archived_case_file_sha256": "b40fad8025e58a367afc754b1759b42a8061a0ac9264cf1ec5407a6b2b28ff1e",
+  "archived_receipt_sha256": "6f29bd983605494fa0de9331cb93ed3eff11479d2cb2ffd4d754c3909a15e898",
+  "outcome_counts": {
+    "promoted": 1,
+    "assumption_flagged": 0,
+    "hard_vetoed": 0,
+    "below_threshold": 1
+  },
+  "context_reports": [
+    {
+      "cell_line": "A549",
+      "target_gene": "FNDC3B",
+      "target_direction": "downregulate",
+      "model_id": "google/cellgemma-e4b (MLX-4bit)",
+      "candidates": [
+        {
+          "candidate_name": "Panobinostat",
+          "target_gene": "FNDC3B",
+          "dose_um": 0.25,
+          "predicted_residual_z": -1.375,
+          "predicted_log2fc": -0.2367,
+          "disposition": "promoted",
+          "is_vehicle_control": false
+        },
+        {
+          "candidate_name": "DMSO",
+          "target_gene": "FNDC3B",
+          "dose_um": 0.0,
+          "predicted_residual_z": 0.0,
+          "predicted_log2fc": 0.0,
+          "disposition": "below_threshold",
+          "is_vehicle_control": true
+        }
+      ]
+    }
+  ],
+  "scope_note": "Curated from a saved computational run. Dispositions describe the recorded software screen."
+}

@@ -1,0 +1,6396 @@
+{
+  "study_id": "abhey_adlakha_sebopsoriasis_and_positive_control_audit_v1",
+  "generated_at_utc": "2026-12-07T02:27:27Z",
+  "model_id": "google/cellgemma-e4b (MLX-4bit)",
+  "weights_sha256": "cd44d9132c915a9f06944111d4ce0b8f527a74239af8792b1357cd37ef62078c",
+  "device": "apple-m5-mlx-4bit",
+  "scope_note": "Independent verification of the 11 dermatology compounds explicitly named in Abhey Adlakha's LinkedIn post and peer-review comment (ResearchGate full preprint returned HTTP 403 Cloudflare, so the remaining 8 unnamed compounds were not guessed), plus his requested MAPK/steroid positive controls (Trametinib, Dexamethasone) and DMSO negative control.",
+  "watch_genes": [
+    "NFKBIZ",
+    "MT2A",
+    "DUSP1",
+    "CDKN1A",
+    "FKBP5",
+    "DUSP6",
+    "SPRY2",
+    "FNDC3B",
+    "VCL",
+    "ICAM1"
+  ],
+  "compounds": [
+    {
+      "name": "Carbazole",
+      "role": "abhey_nfkbiz_panel",
+      "source_id": "PubChem:6854",
+      "smiles": "C1=CC=C2C(=C1)C3=CC=CC=C3N2",
+      "abhey_claim": "Lowered NFKBIZ (coal tar active)"
+    },
+    {
+      "name": "Ketoconazole",
+      "role": "abhey_nfkbiz_panel",
+      "source_id": "CHEMBL157101",
+      "smiles": "CC(=O)N1CCN(c2ccc(OCC3COC(Cn4ccnc4)(c4ccc(Cl)cc4Cl)O3)cc2)CC1",
+      "abhey_claim": "Lowered NFKBIZ"
+    },
+    {
+      "name": "Ciclopirox",
+      "role": "abhey_nfkbiz_panel",
+      "source_id": "CHEMBL1413",
+      "smiles": "Cc1cc(C2CCCCC2)n(O)c(=O)c1",
+      "abhey_claim": "Lowered NFKBIZ"
+    },
+    {
+      "name": "Anthralin",
+      "role": "abhey_nfkbiz_panel",
+      "source_id": "PubChem:2202",
+      "smiles": "C1C2=C(C(=CC=C2)O)C(=O)C3=C1C=CC=C3O",
+      "abhey_claim": "Lowered NFKBIZ"
+    },
+    {
+      "name": "Calcipotriol",
+      "role": "abhey_nfkbiz_panel",
+      "source_id": "CHEMBL1200666",
+      "smiles": "C=C1/C(=C\\C=C2/CCC[C@]3(C)[C@@H]([C@H](C)/C=C/[C@@H](O)C4CC4)CC[C@@H]23)C[C@@H](O)C[C@@H]1O",
+      "abhey_claim": "Lowered NFKBIZ"
+    },
+    {
+      "name": "Fluocinolone acetonide",
+      "role": "abhey_nfkbiz_panel",
+      "source_id": "CHEMBL989",
+      "smiles": "CC1(C)O[C@@H]2C[C@H]3[C@@H]4C[C@H](F)C5=CC(=O)C=C[C@]5(C)[C@@]4(F)[C@@H](O)C[C@]3(C)[C@]2(C(=O)CO)O1",
+      "abhey_claim": "Lowered NFKBIZ"
+    },
+    {
+      "name": "Zinc pyrithione",
+      "role": "abhey_metal_stress",
+      "source_id": "PubChem:26041",
+      "smiles": "C1=CC=[N+](C(=C1)[S-])[O-].C1=CC=[N+](C(=C1)[S-])[O-].[Zn+2]",
+      "abhey_claim": "Raised MT2A (+0.21)"
+    },
+    {
+      "name": "Clobetasol propionate",
+      "role": "abhey_potent_steroid",
+      "source_id": "CHEMBL1159650",
+      "smiles": "CCC(=O)O[C@]1(C(=O)CCl)[C@@H](C)C[C@H]2[C@@H]3CCC4=CC(=O)C=C[C@]4(C)[C@@]3(F)[C@@H](O)C[C@]21C",
+      "abhey_claim": "Activated DUSP1 & CDKN1A + higher cellular stress"
+    },
+    {
+      "name": "Mometasone furoate",
+      "role": "abhey_potent_steroid",
+      "source_id": "CHEMBL1161",
+      "smiles": "C[C@@H]1C[C@H]2[C@@H]3CCC4=CC(=O)C=C[C@]4(C)[C@@]3(Cl)[C@@H](O)C[C@]2(C)[C@@]1(OC(=O)c1ccco1)C(=O)CCl",
+      "abhey_claim": "Activated DUSP1 & CDKN1A + higher cellular stress"
+    },
+    {
+      "name": "Fluconazole",
+      "role": "abhey_fndc3b_overlap",
+      "source_id": "CHEMBL106",
+      "smiles": "OC(Cn1cncn1)(Cn1cncn1)c1ccc(F)cc1F",
+      "abhey_claim": "Lowered FNDC3B (-0.30) in 4/4 runs at 1 uM and 10 uM"
+    },
+    {
+      "name": "Climbazole",
+      "role": "abhey_fndc3b_overlap",
+      "source_id": "PubChem:37907",
+      "smiles": "CC(C)(C)C(=O)C(N1C=CN=C1)OC2=CC=C(C=C2)Cl",
+      "abhey_claim": "Lowered FNDC3B (-0.30) in 4/4 runs at 1 uM and 10 uM"
+    },
+    {
+      "name": "Trametinib",
+      "role": "positive_control_mapk",
+      "source_id": "CHEMBL2103875",
+      "smiles": "CC(=O)Nc1cccc(-n2c(=O)n(C3CC3)c(=O)c3c(Nc4ccc(I)cc4F)n(C)c(=O)c(C)c32)c1",
+      "abhey_claim": "Check #1 positive control: lower DUSP6 / SPRY2 in A549"
+    },
+    {
+      "name": "Dexamethasone",
+      "role": "positive_control_steroid",
+      "source_id": "CHEMBL384467",
+      "smiles": "C[C@@H]1C[C@H]2[C@@H]3CCC4=CC(=O)C=C[C@]4(C)[C@@]3(F)[C@@H](O)C[C@]2(C)[C@@]1(O)C(=O)CO",
+      "abhey_claim": "Check #1 positive control: induce FKBP5 / DUSP1"
+    },
+    {
+      "name": "DMSO",
+      "role": "vehicle_negative_control",
+      "source_id": "vehicle",
+      "smiles": "CS(=O)C",
+      "abhey_claim": "Matched negative control (0/4 FNDC3B drop)",
+      "kind": "vehicle_control"
+    }
+  ],
+  "tahoe_overlap": {
+    "Carbazole": {
+      "manifest_size": 379,
+      "in_tahoe_100m": false,
+      "matches": []
+    },
+    "Ketoconazole": {
+      "manifest_size": 379,
+      "in_tahoe_100m": false,
+      "matches": []
+    },
+    "Ciclopirox": {
+      "manifest_size": 379,
+      "in_tahoe_100m": true,
+      "matches": [
+        "Ciclopirox"
+      ]
+    },
+    "Anthralin": {
+      "manifest_size": 379,
+      "in_tahoe_100m": false,
+      "matches": []
+    },
+    "Calcipotriol": {
+      "manifest_size": 379,
+      "in_tahoe_100m": false,
+      "matches": []
+    },
+    "Fluocinolone acetonide": {
+      "manifest_size": 379,
+      "in_tahoe_100m": false,
+      "matches": []
+    },
+    "Zinc pyrithione": {
+      "manifest_size": 379,
+      "in_tahoe_100m": false,
+      "matches": []
+    },
+    "Clobetasol propionate": {
+      "manifest_size": 379,
+      "in_tahoe_100m": true,
+      "matches": [
+        "Clobetasol propionate"
+      ]
+    },
+    "Mometasone furoate": {
+      "manifest_size": 379,
+      "in_tahoe_100m": false,
+      "matches": []
+    },
+    "Fluconazole": {
+      "manifest_size": 379,
+      "in_tahoe_100m": false,
+      "matches": []
+    },
+    "Climbazole": {
+      "manifest_size": 379,
+      "in_tahoe_100m": false,
+      "matches": []
+    },
+    "Trametinib": {
+      "manifest_size": 379,
+      "in_tahoe_100m": true,
+      "matches": [
+        "Trametinib",
+        "Trametinib (DMSO_TF solvate)"
+      ]
+    },
+    "Dexamethasone": {
+      "manifest_size": 379,
+      "in_tahoe_100m": true,
+      "matches": [
+        "Dexamethasone"
+      ]
+    },
+    "DMSO": {
+      "manifest_size": 379,
+      "in_tahoe_100m": true,
+      "matches": [
+        "Trametinib (DMSO_TF solvate)"
+      ]
+    },
+    "Vaborbactam": {
+      "manifest_size": 379,
+      "in_tahoe_100m": false,
+      "matches": []
+    }
+  },
+  "part_a_a549_dual_dose": {
+    "1uM": {
+      "control_provenance": {
+        "control_resolution_mode": "legacy_tahoe_default",
+        "requested_cell_line": "A549",
+        "consumed_control_id": "95_006_105-lib_1873",
+        "consumed_cell_line": "A549",
+        "consumed_cellosaurus_id": "CVCL_0023",
+        "consumed_assay_modality": "single_cell_rna_seq",
+        "consumed_source_provider": "google/cellgemma-e4b controls_sample.json",
+        "consumed_control_sha256": "88e7f840638538effb5a2aa4b4250b56fe869d15e002a60efc58cb0d890d94c3",
+        "decoder_applied": true,
+        "decoder_name": "tahoe",
+        "hf_snapshot_rev": "6212145e0131d3744171739ea5232afc6aaa7c76",
+        "decoder_weights_sha256": "69715e94f9bb6b8f730ead78c64cd1236086784f7f8572ce6aa0fa6e0f6754a0",
+        "mean_delta_sha256": "a1aede845f37e3273573fcbc54173c479289d1486172c8796ca3c7063fba8407",
+        "decoder_config_sha256": "d424d3f4e6637258a8dc82788c0d508d5cda845ce1c8eb2e77f368205a9714ce",
+        "controls_sample_sha256": "3b8508d709bff931693c7b917a8bee043f42a37cd3e4fe1d0d99ded6516dd935",
+        "max_new_tokens": 200,
+        "temperature": 0.0
+      },
+      "raw_evidence_sha256": "621ed0cbb9b65cbf896b04169d46d497aa4998b65d1c2b67c1d893c4b6307d56",
+      "predictions": [
+        {
+          "name": "Carbazole",
+          "dose_um": 1.0,
+          "off_target_stress": 0.12,
+          "top_up": "PFKFB3, GPI, FTH1, LTBP4, GANAB, RPTOR, RUSC2, NCOR2, PLEC, FHIT",
+          "top_down": "CLINT1, TM4SF1, KLF6, IRAK2, NCOA7, OSMR, ELL2, SP100, KYNU, RICTOR",
+          "inference_s": "8.3s",
+          "prompt_sha256": "d51734ae255b06cbdeb4603e4ef99989ce9d9c3aa873028a9f959128c501ffc1",
+          "genes": {
+            "NFKBIZ": {
+              "z": -0.487,
+              "lfc": -0.0723,
+              "res": -0.0731
+            },
+            "MT2A": {
+              "z": 0.0,
+              "lfc": 0.0578,
+              "res": 0.0
+            },
+            "DUSP1": {
+              "z": 0.0,
+              "lfc": 0.005,
+              "res": 0.0
+            },
+            "CDKN1A": {
+              "z": 0.0,
+              "lfc": -0.0004,
+              "res": 0.0
+            },
+            "FKBP5": {
+              "z": 0.0,
+              "lfc": 0.0071,
+              "res": 0.0
+            },
+            "DUSP6": {
+              "z": 0.0,
+              "lfc": 0.0022,
+              "res": 0.0
+            },
+            "SPRY2": {
+              "z": 0.0,
+              "lfc": 0.0029,
+              "res": 0.0
+            },
+            "FNDC3B": {
+              "z": 0.0,
+              "lfc": -0.0304,
+              "res": 0.0
+            },
+            "VCL": {
+              "z": -0.616,
+              "lfc": -0.1426,
+              "res": -0.0923
+            },
+            "ICAM1": {
+              "z": 0.0,
+              "lfc": 0.0049,
+              "res": 0.0
+            }
+          }
+        },
+        {
+          "name": "Ketoconazole",
+          "dose_um": 1.0,
+          "off_target_stress": 0.12,
+          "top_up": "PFKFB3, RPTOR, NCOR2, GPI, RUSC2, DNM1, NEK6, DCAF5, RPH3AL, DNHD1",
+          "top_down": "SERPINE1, CLINT1, SAT1, TAX1BP1, IRAK2, KLF6, TM4SF1, RPLP2, UBC, QKI",
+          "inference_s": "7.7s",
+          "prompt_sha256": "132ec511832f3b2021839e9c89237cc81520d61aa13a8d3c6d32e0ae4a8a0a0a",
+          "genes": {
+            "NFKBIZ": {
+              "z": 0.0,
+              "lfc": 0.0008,
+              "res": 0.0
+            },
+            "MT2A": {
+              "z": 0.0,
+              "lfc": 0.0578,
+              "res": 0.0
+            },
+            "DUSP1": {
+              "z": 0.0,
+              "lfc": 0.005,
+              "res": 0.0
+            },
+            "CDKN1A": {
+              "z": 0.0,
+              "lfc": -0.0004,
+              "res": 0.0
+            },
+            "FKBP5": {
+              "z": 0.0,
+              "lfc": 0.0071,
+              "res": 0.0
+            },
+            "DUSP6": {
+              "z": 0.0,
+              "lfc": 0.0022,
+              "res": 0.0
+            },
+            "SPRY2": {
+              "z": 0.0,
+              "lfc": 0.0029,
+              "res": 0.0
+            },
+            "FNDC3B": {
+              "z": 0.0,
+              "lfc": -0.0304,
+              "res": 0.0
+            },
+            "VCL": {
+              "z": 0.0,
+              "lfc": -0.0503,
+              "res": 0.0
+            },
+            "ICAM1": {
+              "z": 0.0,
+              "lfc": 0.0049,
+              "res": 0.0
+            }
+          }
+        },
+        {
+          "name": "Ciclopirox",
+          "dose_um": 1.0,
+          "off_target_stress": 0.12,
+          "top_up": "PLEC, VIM, SMYD3, PFKFB3, MYH9, LAMC1, MSN, LAMC2, ACTG1, MT-ATP8",
+          "top_down": "ALDH1A1, ETNK1, CNOT2, FTH1, AKT3, MKLN1, TMEM123, ATP1B1, TANK, CCNL1",
+          "inference_s": "7.9s",
+          "prompt_sha256": "0fabd3bdc769e896e31c64b066c107040d92cd39b1b9172fce2a5cce78897aaf",
+          "genes": {
+            "NFKBIZ": {
+              "z": 0.0,
+              "lfc": 0.0008,
+              "res": 0.0
+            },
+            "MT2A": {
+              "z": 0.0,
+              "lfc": 0.0578,
+              "res": 0.0
+            },
+            "DUSP1": {
+              "z": 0.0,
+              "lfc": 0.005,
+              "res": 0.0
+            },
+            "CDKN1A": {
+              "z": 0.0,
+              "lfc": -0.0004,
+              "res": 0.0
+            },
+            "FKBP5": {
+              "z": 0.0,
+              "lfc": 0.0071,
+              "res": 0.0
+            },
+            "DUSP6": {
+              "z": 0.0,
+              "lfc": 0.0022,
+              "res": 0.0
+            },
+            "SPRY2": {
+              "z": 0.0,
+              "lfc": 0.0029,
+              "res": 0.0
+            },
+            "FNDC3B": {
+              "z": 0.0,
+              "lfc": -0.0304,
+              "res": 0.0
+            },
+            "VCL": {
+              "z": -0.051,
+              "lfc": -0.0579,
+              "res": -0.0077
+            },
+            "ICAM1": {
+              "z": 0.0,
+              "lfc": 0.0049,
+              "res": 0.0
+            }
+          }
+        },
+        {
+          "name": "Anthralin",
+          "dose_um": 1.0,
+          "off_target_stress": 0.12,
+          "top_up": "FTH1, PFKFB3, LENG8, RPTOR, PLEC, NCOR2, BRD4, LTBP4, PPP2R2C, DNM1",
+          "top_down": "ITGB1, TM4SF1, BTG1, ELL2, KLF6, GRB10, KYNU, RICTOR, CRIM1, ATP2B1",
+          "inference_s": "7.9s",
+          "prompt_sha256": "414ced185609945a63c1ed9fe7aad9e8170f30737c4c409c41a8a8c361c3419b",
+          "genes": {
+            "NFKBIZ": {
+              "z": -0.156,
+              "lfc": -0.0225,
+              "res": -0.0233
+            },
+            "MT2A": {
+              "z": 0.0,
+              "lfc": 0.0578,
+              "res": 0.0
+            },
+            "DUSP1": {
+              "z": 0.0,
+              "lfc": 0.005,
+              "res": 0.0
+            },
+            "CDKN1A": {
+              "z": 0.0,
+              "lfc": -0.0004,
+              "res": 0.0
+            },
+            "FKBP5": {
+              "z": 0.0,
+              "lfc": 0.0071,
+              "res": 0.0
+            },
+            "DUSP6": {
+              "z": 0.0,
+              "lfc": 0.0022,
+              "res": 0.0
+            },
+            "SPRY2": {
+              "z": 0.0,
+              "lfc": 0.0029,
+              "res": 0.0
+            },
+            "FNDC3B": {
+              "z": 0.0,
+              "lfc": -0.0304,
+              "res": 0.0
+            },
+            "VCL": {
+              "z": -0.419,
+              "lfc": -0.1131,
+              "res": -0.0628
+            },
+            "ICAM1": {
+              "z": 0.0,
+              "lfc": 0.0049,
+              "res": 0.0
+            }
+          }
+        },
+        {
+          "name": "Calcipotriol",
+          "dose_um": 1.0,
+          "off_target_stress": 0.12,
+          "top_up": "PLEC, MYH9, PPP1R15A, PFKFB3, TNIP1, MSN, KDM5C, SET, RPS17, TPM3",
+          "top_down": "GAPDH, FTH1, IGFBP4, MT-CO1, MT-CO3, MT-ND1, NCOA7, ZBTB20, IGFBP3, ABLIM1",
+          "inference_s": "8.1s",
+          "prompt_sha256": "94f31b897255f03b0ba649ffca5ca1df996416099a079ed98b2201b31a06534e",
+          "genes": {
+            "NFKBIZ": {
+              "z": 0.0,
+              "lfc": 0.0008,
+              "res": 0.0
+            },
+            "MT2A": {
+              "z": 0.0,
+              "lfc": 0.0578,
+              "res": 0.0
+            },
+            "DUSP1": {
+              "z": 0.0,
+              "lfc": 0.005,
+              "res": 0.0
+            },
+            "CDKN1A": {
+              "z": 0.0,
+              "lfc": -0.0004,
+              "res": 0.0
+            },
+            "FKBP5": {
+              "z": 0.0,
+              "lfc": 0.0071,
+              "res": 0.0
+            },
+            "DUSP6": {
+              "z": 0.0,
+              "lfc": 0.0022,
+              "res": 0.0
+            },
+            "SPRY2": {
+              "z": 0.0,
+              "lfc": 0.0029,
+              "res": 0.0
+            },
+            "FNDC3B": {
+              "z": 0.0,
+              "lfc": -0.0304,
+              "res": 0.0
+            },
+            "VCL": {
+              "z": 0.0,
+              "lfc": -0.0503,
+              "res": 0.0
+            },
+            "ICAM1": {
+              "z": 0.0,
+              "lfc": 0.0049,
+              "res": 0.0
+            }
+          }
+        },
+        {
+          "name": "Fluocinolone acetonide",
+          "dose_um": 1.0,
+          "off_target_stress": 0.12,
+          "top_up": "HSP90AA1, FAT1, MT-CO1, RPS17, KRT7, RPS16, RPL18, ACTG1, RPS27A, RPS19",
+          "top_down": "NDRG1, KCTD9, SCD, NPEPPS, RAB1A, PTPRJ, EIF2AK3, KDM3A, NFAT5, SPAG9",
+          "inference_s": "8.0s",
+          "prompt_sha256": "5e951d171fc01be2378e85934cee1fc5c544912d0715113e5b6a5f847984b590",
+          "genes": {
+            "NFKBIZ": {
+              "z": 0.0,
+              "lfc": 0.0008,
+              "res": 0.0
+            },
+            "MT2A": {
+              "z": 0.0,
+              "lfc": 0.0578,
+              "res": 0.0
+            },
+            "DUSP1": {
+              "z": 0.0,
+              "lfc": 0.005,
+              "res": 0.0
+            },
+            "CDKN1A": {
+              "z": 0.0,
+              "lfc": -0.0004,
+              "res": 0.0
+            },
+            "FKBP5": {
+              "z": 0.0,
+              "lfc": 0.0071,
+              "res": 0.0
+            },
+            "DUSP6": {
+              "z": 0.0,
+              "lfc": 0.0022,
+              "res": 0.0
+            },
+            "SPRY2": {
+              "z": 0.0,
+              "lfc": 0.0029,
+              "res": 0.0
+            },
+            "FNDC3B": {
+              "z": 0.0,
+              "lfc": -0.0304,
+              "res": 0.0
+            },
+            "VCL": {
+              "z": 0.0,
+              "lfc": -0.0503,
+              "res": 0.0
+            },
+            "ICAM1": {
+              "z": 0.0,
+              "lfc": 0.0049,
+              "res": 0.0
+            }
+          }
+        },
+        {
+          "name": "Zinc pyrithione",
+          "dose_um": 1.0,
+          "off_target_stress": 0.12,
+          "top_up": "MT2A, AKAP12, PLOD2, MT1X, PFKFB3, CALM1, MSN, TPM3, SET, NPM1",
+          "top_down": "PTK2, CNOT2, MKLN1, EPS8, ZBTB20, AKR1C2, NCOA7, NFAT5, SLCO1B3-SLCO1B7, MT-CO3",
+          "inference_s": "7.9s",
+          "prompt_sha256": "f307399bae3be534777b262792bc1ea32ec94e3aba45657da9921df5ae6ff803",
+          "genes": {
+            "NFKBIZ": {
+              "z": 0.0,
+              "lfc": 0.0008,
+              "res": 0.0
+            },
+            "MT2A": {
+              "z": 0.972,
+              "lfc": 0.2035,
+              "res": 0.1457
+            },
+            "DUSP1": {
+              "z": 0.0,
+              "lfc": 0.005,
+              "res": 0.0
+            },
+            "CDKN1A": {
+              "z": 0.0,
+              "lfc": -0.0004,
+              "res": 0.0
+            },
+            "FKBP5": {
+              "z": 0.0,
+              "lfc": 0.0071,
+              "res": 0.0
+            },
+            "DUSP6": {
+              "z": 0.0,
+              "lfc": 0.0022,
+              "res": 0.0
+            },
+            "SPRY2": {
+              "z": 0.0,
+              "lfc": 0.0029,
+              "res": 0.0
+            },
+            "FNDC3B": {
+              "z": 0.0,
+              "lfc": -0.0304,
+              "res": 0.0
+            },
+            "VCL": {
+              "z": 0.0,
+              "lfc": -0.0503,
+              "res": 0.0
+            },
+            "ICAM1": {
+              "z": 0.0,
+              "lfc": 0.0049,
+              "res": 0.0
+            }
+          }
+        },
+        {
+          "name": "Clobetasol propionate",
+          "dose_um": 1.0,
+          "off_target_stress": 0.12,
+          "top_up": "AKAP12, MT2A, MT1X, TANC2, TBC1D8, ERRFI1, FKBP5, AHNAK, MAML3, LPP",
+          "top_down": "NDRG1, FNDC3B, ETNK1, GRB10, FA2H, ATP1B1, PPP1R15B, RAB1A, FAM107B, BHLHE40",
+          "inference_s": "8.2s",
+          "prompt_sha256": "8383aa31458be7667f720cff27b16f075efe37af2c55921521c5136a0f8735f2",
+          "genes": {
+            "NFKBIZ": {
+              "z": 0.0,
+              "lfc": 0.0008,
+              "res": 0.0
+            },
+            "MT2A": {
+              "z": 0.943,
+              "lfc": 0.1992,
+              "res": 0.1414
+            },
+            "DUSP1": {
+              "z": 0.0,
+              "lfc": 0.005,
+              "res": 0.0
+            },
+            "CDKN1A": {
+              "z": 0.0,
+              "lfc": -0.0004,
+              "res": 0.0
+            },
+            "FKBP5": {
+              "z": 0.655,
+              "lfc": 0.1053,
+              "res": 0.0983
+            },
+            "DUSP6": {
+              "z": 0.0,
+              "lfc": 0.0022,
+              "res": 0.0
+            },
+            "SPRY2": {
+              "z": 0.0,
+              "lfc": 0.0029,
+              "res": 0.0
+            },
+            "FNDC3B": {
+              "z": -1.552,
+              "lfc": -0.2631,
+              "res": -0.2327
+            },
+            "VCL": {
+              "z": 0.0,
+              "lfc": -0.0503,
+              "res": 0.0
+            },
+            "ICAM1": {
+              "z": 0.0,
+              "lfc": 0.0049,
+              "res": 0.0
+            }
+          }
+        },
+        {
+          "name": "Mometasone furoate",
+          "dose_um": 1.0,
+          "off_target_stress": 0.12,
+          "top_up": "AKAP12, TANC2, TBC1D8, MT1X, MT2A, THSD4, MTHFD1L, MAML3, PFKP, ERRFI1",
+          "top_down": "NDRG1, ETNK1, PPP1R15B, RICTOR, GRB10, SPAG9, NINJ1, BTG1, ARL5B, FBXL2",
+          "inference_s": "7.8s",
+          "prompt_sha256": "4852fb87457ad9ec79800f50cbf7254b42062862eb1bd8435eb7826180bf977b",
+          "genes": {
+            "NFKBIZ": {
+              "z": -0.117,
+              "lfc": -0.0168,
+              "res": -0.0176
+            },
+            "MT2A": {
+              "z": 0.841,
+              "lfc": 0.184,
+              "res": 0.1262
+            },
+            "DUSP1": {
+              "z": 0.0,
+              "lfc": 0.005,
+              "res": 0.0
+            },
+            "CDKN1A": {
+              "z": 0.0,
+              "lfc": -0.0004,
+              "res": 0.0
+            },
+            "FKBP5": {
+              "z": 0.0,
+              "lfc": 0.0071,
+              "res": 0.0
+            },
+            "DUSP6": {
+              "z": 0.0,
+              "lfc": 0.0022,
+              "res": 0.0
+            },
+            "SPRY2": {
+              "z": 0.0,
+              "lfc": 0.0029,
+              "res": 0.0
+            },
+            "FNDC3B": {
+              "z": 0.0,
+              "lfc": -0.0304,
+              "res": 0.0
+            },
+            "VCL": {
+              "z": 0.0,
+              "lfc": -0.0503,
+              "res": 0.0
+            },
+            "ICAM1": {
+              "z": 0.0,
+              "lfc": 0.0049,
+              "res": 0.0
+            }
+          }
+        },
+        {
+          "name": "Fluconazole",
+          "dose_um": 1.0,
+          "off_target_stress": 0.12,
+          "top_up": "RPS27A, MYH9, TNIP1, MSN, HSPD1, SET, NCL, ENO1, RPS17, NPM1",
+          "top_down": "GAPDH, P4HB, GOLGB1, RRBP1, MT-ND1, MT-CO3, SLC38A2, MT-CO1, CDKL5, MT-ND5",
+          "inference_s": "8.0s",
+          "prompt_sha256": "7d10088140b02be16dbe6e9978f94d07ef53c27819e03bc5d4797c3144c2eef5",
+          "genes": {
+            "NFKBIZ": {
+              "z": 0.0,
+              "lfc": 0.0008,
+              "res": 0.0
+            },
+            "MT2A": {
+              "z": 0.0,
+              "lfc": 0.0578,
+              "res": 0.0
+            },
+            "DUSP1": {
+              "z": 0.0,
+              "lfc": 0.005,
+              "res": 0.0
+            },
+            "CDKN1A": {
+              "z": 0.0,
+              "lfc": -0.0004,
+              "res": 0.0
+            },
+            "FKBP5": {
+              "z": 0.0,
+              "lfc": 0.0071,
+              "res": 0.0
+            },
+            "DUSP6": {
+              "z": 0.0,
+              "lfc": 0.0022,
+              "res": 0.0
+            },
+            "SPRY2": {
+              "z": 0.0,
+              "lfc": 0.0029,
+              "res": 0.0
+            },
+            "FNDC3B": {
+              "z": 0.0,
+              "lfc": -0.0304,
+              "res": 0.0
+            },
+            "VCL": {
+              "z": 0.0,
+              "lfc": -0.0503,
+              "res": 0.0
+            },
+            "ICAM1": {
+              "z": 0.0,
+              "lfc": 0.0049,
+              "res": 0.0
+            }
+          }
+        },
+        {
+          "name": "Climbazole",
+          "dose_um": 1.0,
+          "off_target_stress": 0.12,
+          "top_up": "PLEC, AHNAK, PFKFB3, RPL18, RPS17, RPS27A, GPI, MYH9, TPD52, HSPD1",
+          "top_down": "FNDC3B, ETNK1, TRIP12, IGFBP4, NCOA7, EXT1, MT-CO3, GOLGB1, TDRD7, BTG1",
+          "inference_s": "8.1s",
+          "prompt_sha256": "6cc06a29801cbd81f34baec28a07a009907dd1debfc2d3ac2dcf509b8497afeb",
+          "genes": {
+            "NFKBIZ": {
+              "z": 0.0,
+              "lfc": 0.0008,
+              "res": 0.0
+            },
+            "MT2A": {
+              "z": 0.0,
+              "lfc": 0.0578,
+              "res": 0.0
+            },
+            "DUSP1": {
+              "z": 0.0,
+              "lfc": 0.005,
+              "res": 0.0
+            },
+            "CDKN1A": {
+              "z": 0.0,
+              "lfc": -0.0004,
+              "res": 0.0
+            },
+            "FKBP5": {
+              "z": 0.0,
+              "lfc": 0.0071,
+              "res": 0.0
+            },
+            "DUSP6": {
+              "z": 0.0,
+              "lfc": 0.0022,
+              "res": 0.0
+            },
+            "SPRY2": {
+              "z": 0.0,
+              "lfc": 0.0029,
+              "res": 0.0
+            },
+            "FNDC3B": {
+              "z": -1.567,
+              "lfc": -0.2655,
+              "res": -0.2351
+            },
+            "VCL": {
+              "z": -0.601,
+              "lfc": -0.1404,
+              "res": -0.0901
+            },
+            "ICAM1": {
+              "z": 0.0,
+              "lfc": 0.0049,
+              "res": 0.0
+            }
+          }
+        },
+        {
+          "name": "Trametinib",
+          "dose_um": 1.0,
+          "off_target_stress": 0.12,
+          "top_up": "ACTG1, TRIO, SAMD4A, MAP4, CAVIN1, MYOF, FLNA, PLEC, GPI, PLCB4",
+          "top_down": "STC1, ARHGAP26, ITGB1, CNOT2, IRAK2, ARHGAP5, ATP2B1, RICTOR, FTH1, ITGA2",
+          "inference_s": "7.9s",
+          "prompt_sha256": "3ddda9be7fd067d69221c14f87c5d104bf9c576a02e9a7895cd2c0e33512c08e",
+          "genes": {
+            "NFKBIZ": {
+              "z": 0.0,
+              "lfc": 0.0008,
+              "res": 0.0
+            },
+            "MT2A": {
+              "z": -0.419,
+              "lfc": -0.0051,
+              "res": -0.0629
+            },
+            "DUSP1": {
+              "z": 0.0,
+              "lfc": 0.005,
+              "res": 0.0
+            },
+            "CDKN1A": {
+              "z": 0.0,
+              "lfc": -0.0004,
+              "res": 0.0
+            },
+            "FKBP5": {
+              "z": 0.0,
+              "lfc": 0.0071,
+              "res": 0.0
+            },
+            "DUSP6": {
+              "z": 0.0,
+              "lfc": 0.0022,
+              "res": 0.0
+            },
+            "SPRY2": {
+              "z": 0.0,
+              "lfc": 0.0029,
+              "res": 0.0
+            },
+            "FNDC3B": {
+              "z": -1.214,
+              "lfc": -0.2124,
+              "res": -0.1821
+            },
+            "VCL": {
+              "z": 0.0,
+              "lfc": -0.0503,
+              "res": 0.0
+            },
+            "ICAM1": {
+              "z": 0.0,
+              "lfc": 0.0049,
+              "res": 0.0
+            }
+          }
+        },
+        {
+          "name": "Dexamethasone",
+          "dose_um": 1.0,
+          "off_target_stress": 0.12,
+          "top_up": "PLEC, MYH9, FLNA, KRT18, KRT8, TNIP1, MSN, KRT7, SET, PKM",
+          "top_down": "ETNK1, TDRD7, BTG1, ABLIM1, MT-CO3, NCOA1, NF1, GOLGB1, GCC2, NBEAL1",
+          "inference_s": "7.7s",
+          "prompt_sha256": "6b4b57c075f2662e8e0ba68c24d4ed058a820fddd0a07a05f8374e0fd0c4a166",
+          "genes": {
+            "NFKBIZ": {
+              "z": 0.0,
+              "lfc": 0.0008,
+              "res": 0.0
+            },
+            "MT2A": {
+              "z": 0.0,
+              "lfc": 0.0578,
+              "res": 0.0
+            },
+            "DUSP1": {
+              "z": 0.0,
+              "lfc": 0.005,
+              "res": 0.0
+            },
+            "CDKN1A": {
+              "z": 0.0,
+              "lfc": -0.0004,
+              "res": 0.0
+            },
+            "FKBP5": {
+              "z": 0.0,
+              "lfc": 0.0071,
+              "res": 0.0
+            },
+            "DUSP6": {
+              "z": 0.0,
+              "lfc": 0.0022,
+              "res": 0.0
+            },
+            "SPRY2": {
+              "z": 0.0,
+              "lfc": 0.0029,
+              "res": 0.0
+            },
+            "FNDC3B": {
+              "z": 0.0,
+              "lfc": -0.0304,
+              "res": 0.0
+            },
+            "VCL": {
+              "z": -0.301,
+              "lfc": -0.0954,
+              "res": -0.0452
+            },
+            "ICAM1": {
+              "z": 0.0,
+              "lfc": 0.0049,
+              "res": 0.0
+            }
+          }
+        },
+        {
+          "name": "DMSO",
+          "dose_um": 0.0,
+          "off_target_stress": 0.12,
+          "top_up": "(none)",
+          "top_down": "(none)",
+          "inference_s": "0.0s",
+          "prompt_sha256": null,
+          "genes": {
+            "NFKBIZ": {
+              "z": 0.0,
+              "lfc": 0.0,
+              "res": 0.0
+            },
+            "MT2A": {
+              "z": 0.0,
+              "lfc": 0.0,
+              "res": 0.0
+            },
+            "DUSP1": {
+              "z": 0.0,
+              "lfc": 0.0,
+              "res": 0.0
+            },
+            "CDKN1A": {
+              "z": 0.0,
+              "lfc": 0.0,
+              "res": 0.0
+            },
+            "FKBP5": {
+              "z": 0.0,
+              "lfc": 0.0,
+              "res": 0.0
+            },
+            "DUSP6": {
+              "z": 0.0,
+              "lfc": 0.0,
+              "res": 0.0
+            },
+            "SPRY2": {
+              "z": 0.0,
+              "lfc": 0.0,
+              "res": 0.0
+            },
+            "FNDC3B": {
+              "z": 0.0,
+              "lfc": 0.0,
+              "res": 0.0
+            },
+            "VCL": {
+              "z": 0.0,
+              "lfc": 0.0,
+              "res": 0.0
+            },
+            "ICAM1": {
+              "z": 0.0,
+              "lfc": 0.0,
+              "res": 0.0
+            }
+          }
+        }
+      ],
+      "label": "PartA_A549_cell0_1uM_T0",
+      "elapsed_s": 103.55,
+      "temperature": 0.0,
+      "raw_evidence_file": "raw_evidence/raw-20261207T022910Z-a77c64cd_A549.json"
+    },
+    "10uM": {
+      "control_provenance": {
+        "control_resolution_mode": "legacy_tahoe_default",
+        "requested_cell_line": "A549",
+        "consumed_control_id": "95_006_105-lib_1873",
+        "consumed_cell_line": "A549",
+        "consumed_cellosaurus_id": "CVCL_0023",
+        "consumed_assay_modality": "single_cell_rna_seq",
+        "consumed_source_provider": "google/cellgemma-e4b controls_sample.json",
+        "consumed_control_sha256": "88e7f840638538effb5a2aa4b4250b56fe869d15e002a60efc58cb0d890d94c3",
+        "decoder_applied": true,
+        "decoder_name": "tahoe",
+        "hf_snapshot_rev": "6212145e0131d3744171739ea5232afc6aaa7c76",
+        "decoder_weights_sha256": "69715e94f9bb6b8f730ead78c64cd1236086784f7f8572ce6aa0fa6e0f6754a0",
+        "mean_delta_sha256": "a1aede845f37e3273573fcbc54173c479289d1486172c8796ca3c7063fba8407",
+        "decoder_config_sha256": "d424d3f4e6637258a8dc82788c0d508d5cda845ce1c8eb2e77f368205a9714ce",
+        "controls_sample_sha256": "3b8508d709bff931693c7b917a8bee043f42a37cd3e4fe1d0d99ded6516dd935",
+        "max_new_tokens": 200,
+        "temperature": 0.0
+      },
+      "raw_evidence_sha256": "9597fa086081ddd039933a5030a2931b277caac762feaa90bd7afa13583c479b",
+      "predictions": [
+        {
+          "name": "Carbazole",
+          "dose_um": 10.0,
+          "off_target_stress": 0.12,
+          "top_up": "PFKFB3, GPI, FTH1, LTBP4, GANAB, RPTOR, RUSC2, NCOR2, PLEC, FHIT",
+          "top_down": "CLINT1, TM4SF1, KLF6, IRAK2, NCOA7, OSMR, ELL2, SP100, RICTOR, FAM107B",
+          "inference_s": "7.7s",
+          "prompt_sha256": "7edb4a33ff8f38b003a5a3a2a696420768aad765f8134e2b44e7437ae2bfa2c2",
+          "genes": {
+            "NFKBIZ": {
+              "z": -0.487,
+              "lfc": -0.0723,
+              "res": -0.0731
+            },
+            "MT2A": {
+              "z": 0.0,
+              "lfc": 0.0578,
+              "res": 0.0
+            },
+            "DUSP1": {
+              "z": 0.0,
+              "lfc": 0.005,
+              "res": 0.0
+            },
+            "CDKN1A": {
+              "z": 0.0,
+              "lfc": -0.0004,
+              "res": 0.0
+            },
+            "FKBP5": {
+              "z": 0.0,
+              "lfc": 0.0071,
+              "res": 0.0
+            },
+            "DUSP6": {
+              "z": 0.0,
+              "lfc": 0.0022,
+              "res": 0.0
+            },
+            "SPRY2": {
+              "z": 0.0,
+              "lfc": 0.0029,
+              "res": 0.0
+            },
+            "FNDC3B": {
+              "z": 0.0,
+              "lfc": -0.0304,
+              "res": 0.0
+            },
+            "VCL": {
+              "z": -0.549,
+              "lfc": -0.1325,
+              "res": -0.0823
+            },
+            "ICAM1": {
+              "z": 0.0,
+              "lfc": 0.0049,
+              "res": 0.0
+            }
+          }
+        },
+        {
+          "name": "Ketoconazole",
+          "dose_um": 10.0,
+          "off_target_stress": 0.12,
+          "top_up": "RPTOR, PFKFB3, NCOR2, RUSC2, DNM1, GPI, DCAF5, DNHD1, NPHS1, HUNK",
+          "top_down": "SERPINE1, CLINT1, SAT1, TAX1BP1, IRAK2, KLF6, TM4SF1, UBC, RPLP2, QKI",
+          "inference_s": "7.6s",
+          "prompt_sha256": "6010b25a085ff4d5f92d073d2eb146cfc6da5f80add9072ceb3fda6cc0fa2950",
+          "genes": {
+            "NFKBIZ": {
+              "z": -0.311,
+              "lfc": -0.0458,
+              "res": -0.0466
+            },
+            "MT2A": {
+              "z": 0.0,
+              "lfc": 0.0578,
+              "res": 0.0
+            },
+            "DUSP1": {
+              "z": 0.0,
+              "lfc": 0.005,
+              "res": 0.0
+            },
+            "CDKN1A": {
+              "z": 0.0,
+              "lfc": -0.0004,
+              "res": 0.0
+            },
+            "FKBP5": {
+              "z": 0.0,
+              "lfc": 0.0071,
+              "res": 0.0
+            },
+            "DUSP6": {
+              "z": 0.0,
+              "lfc": 0.0022,
+              "res": 0.0
+            },
+            "SPRY2": {
+              "z": 0.0,
+              "lfc": 0.0029,
+              "res": 0.0
+            },
+            "FNDC3B": {
+              "z": 0.0,
+              "lfc": -0.0304,
+              "res": 0.0
+            },
+            "VCL": {
+              "z": 0.0,
+              "lfc": -0.0503,
+              "res": 0.0
+            },
+            "ICAM1": {
+              "z": 0.0,
+              "lfc": 0.0049,
+              "res": 0.0
+            }
+          }
+        },
+        {
+          "name": "Ciclopirox",
+          "dose_um": 10.0,
+          "off_target_stress": 0.12,
+          "top_up": "PLEC, VIM, SMYD3, PFKFB3, MYH9, MT-ATP8, LAMC1, MSN, LAMC2, ACTG1",
+          "top_down": "ALDH1A1, ETNK1, CNOT2, FTH1, AKT3, MKLN1, TMEM123, ATP1B1, TANK, CCNL1",
+          "inference_s": "7.6s",
+          "prompt_sha256": "5dbbc3b9bc6db721378b42fe2624c891b1ca96258cbfe9524bbbbdca57af4b72",
+          "genes": {
+            "NFKBIZ": {
+              "z": 0.0,
+              "lfc": 0.0008,
+              "res": 0.0
+            },
+            "MT2A": {
+              "z": 0.0,
+              "lfc": 0.0578,
+              "res": 0.0
+            },
+            "DUSP1": {
+              "z": 0.0,
+              "lfc": 0.005,
+              "res": 0.0
+            },
+            "CDKN1A": {
+              "z": 0.0,
+              "lfc": -0.0004,
+              "res": 0.0
+            },
+            "FKBP5": {
+              "z": 0.0,
+              "lfc": 0.0071,
+              "res": 0.0
+            },
+            "DUSP6": {
+              "z": 0.0,
+              "lfc": 0.0022,
+              "res": 0.0
+            },
+            "SPRY2": {
+              "z": 0.0,
+              "lfc": 0.0029,
+              "res": 0.0
+            },
+            "FNDC3B": {
+              "z": 0.0,
+              "lfc": -0.0304,
+              "res": 0.0
+            },
+            "VCL": {
+              "z": -0.137,
+              "lfc": -0.0708,
+              "res": -0.0206
+            },
+            "ICAM1": {
+              "z": 0.0,
+              "lfc": 0.0049,
+              "res": 0.0
+            }
+          }
+        },
+        {
+          "name": "Anthralin",
+          "dose_um": 10.0,
+          "off_target_stress": 0.12,
+          "top_up": "PLEC, FTH1, PFKFB3, LENG8, NCOR2, RPTOR, BRD4, FLNA, PPP2R2C, COL7A1",
+          "top_down": "ITGB1, ELL2, BTG1, TM4SF1, KYNU, GRB10, STC1, NBEAL1, RICTOR, CRIM1",
+          "inference_s": "8.3s",
+          "prompt_sha256": "6dec284ba5cdbceff128194e222f5b27d425659e9a769fd10b3a585591ebc5d2",
+          "genes": {
+            "NFKBIZ": {
+              "z": 0.0,
+              "lfc": 0.0008,
+              "res": 0.0
+            },
+            "MT2A": {
+              "z": 0.0,
+              "lfc": 0.0578,
+              "res": 0.0
+            },
+            "DUSP1": {
+              "z": 0.0,
+              "lfc": 0.005,
+              "res": 0.0
+            },
+            "CDKN1A": {
+              "z": 0.0,
+              "lfc": -0.0004,
+              "res": 0.0
+            },
+            "FKBP5": {
+              "z": 0.0,
+              "lfc": 0.0071,
+              "res": 0.0
+            },
+            "DUSP6": {
+              "z": 0.0,
+              "lfc": 0.0022,
+              "res": 0.0
+            },
+            "SPRY2": {
+              "z": 0.0,
+              "lfc": 0.0029,
+              "res": 0.0
+            },
+            "FNDC3B": {
+              "z": -1.151,
+              "lfc": -0.2031,
+              "res": -0.1727
+            },
+            "VCL": {
+              "z": -0.376,
+              "lfc": -0.1067,
+              "res": -0.0564
+            },
+            "ICAM1": {
+              "z": 0.0,
+              "lfc": 0.0049,
+              "res": 0.0
+            }
+          }
+        },
+        {
+          "name": "Calcipotriol",
+          "dose_um": 10.0,
+          "off_target_stress": 0.12,
+          "top_up": "PLEC, MYH9, PPP1R15A, PFKFB3, MSN, TNIP1, KDM5C, TPD52, SET, RPS17",
+          "top_down": "GAPDH, FTH1, IGFBP4, MT-CO1, MT-CO3, MT-ND1, NCOA7, ZBTB20, IGFBP3, ETNK1",
+          "inference_s": "8.4s",
+          "prompt_sha256": "bf8954bcc0c143e013b01bfe8e0e7de84651d7cbb02cac5f224e6eff97314aef",
+          "genes": {
+            "NFKBIZ": {
+              "z": 0.0,
+              "lfc": 0.0008,
+              "res": 0.0
+            },
+            "MT2A": {
+              "z": 0.0,
+              "lfc": 0.0578,
+              "res": 0.0
+            },
+            "DUSP1": {
+              "z": 0.0,
+              "lfc": 0.005,
+              "res": 0.0
+            },
+            "CDKN1A": {
+              "z": 0.0,
+              "lfc": -0.0004,
+              "res": 0.0
+            },
+            "FKBP5": {
+              "z": 0.0,
+              "lfc": 0.0071,
+              "res": 0.0
+            },
+            "DUSP6": {
+              "z": 0.0,
+              "lfc": 0.0022,
+              "res": 0.0
+            },
+            "SPRY2": {
+              "z": 0.0,
+              "lfc": 0.0029,
+              "res": 0.0
+            },
+            "FNDC3B": {
+              "z": 0.0,
+              "lfc": -0.0304,
+              "res": 0.0
+            },
+            "VCL": {
+              "z": 0.0,
+              "lfc": -0.0503,
+              "res": 0.0
+            },
+            "ICAM1": {
+              "z": 0.0,
+              "lfc": 0.0049,
+              "res": 0.0
+            }
+          }
+        },
+        {
+          "name": "Fluocinolone acetonide",
+          "dose_um": 10.0,
+          "off_target_stress": 0.12,
+          "top_up": "HSP90AA1, FAT1, MT-CO1, KRT7, CXCL5, WWC1, WWOX, CRIM1, RPS17, KRT18",
+          "top_down": "NDRG1, KDM3A, RAB1A, SCD, KCTD9, SEC24A, EIF2AK3, SPAG9, NPEPPS, FBXL2",
+          "inference_s": "8.2s",
+          "prompt_sha256": "d62f6c98da423082031145f5ef703204187ee372517a6a2141e1dd7dd656c567",
+          "genes": {
+            "NFKBIZ": {
+              "z": 0.0,
+              "lfc": 0.0008,
+              "res": 0.0
+            },
+            "MT2A": {
+              "z": 0.0,
+              "lfc": 0.0578,
+              "res": 0.0
+            },
+            "DUSP1": {
+              "z": 0.0,
+              "lfc": 0.005,
+              "res": 0.0
+            },
+            "CDKN1A": {
+              "z": 0.0,
+              "lfc": -0.0004,
+              "res": 0.0
+            },
+            "FKBP5": {
+              "z": 0.0,
+              "lfc": 0.0071,
+              "res": 0.0
+            },
+            "DUSP6": {
+              "z": 0.0,
+              "lfc": 0.0022,
+              "res": 0.0
+            },
+            "SPRY2": {
+              "z": 0.0,
+              "lfc": 0.0029,
+              "res": 0.0
+            },
+            "FNDC3B": {
+              "z": 0.0,
+              "lfc": -0.0304,
+              "res": 0.0
+            },
+            "VCL": {
+              "z": 0.0,
+              "lfc": -0.0503,
+              "res": 0.0
+            },
+            "ICAM1": {
+              "z": 0.0,
+              "lfc": 0.0049,
+              "res": 0.0
+            }
+          }
+        },
+        {
+          "name": "Zinc pyrithione",
+          "dose_um": 10.0,
+          "off_target_stress": 0.12,
+          "top_up": "MT2A, AKAP12, MT1X, PLOD2, AXL, VIM, CALM1, PFKFB3, CIB1, MSN",
+          "top_down": "PTK2, CNOT2, MKLN1, EPS8, NFAT5, ETNK1, RICTOR, TJP1, ZBTB20, SLCO1B3-SLCO1B7",
+          "inference_s": "8.2s",
+          "prompt_sha256": "66aaafd33dcc5f4d85db1cdcb5cefc2a63c083966728f274c8126c3df94dabe5",
+          "genes": {
+            "NFKBIZ": {
+              "z": 0.0,
+              "lfc": 0.0008,
+              "res": 0.0
+            },
+            "MT2A": {
+              "z": 0.973,
+              "lfc": 0.2038,
+              "res": 0.146
+            },
+            "DUSP1": {
+              "z": 0.0,
+              "lfc": 0.005,
+              "res": 0.0
+            },
+            "CDKN1A": {
+              "z": 0.0,
+              "lfc": -0.0004,
+              "res": 0.0
+            },
+            "FKBP5": {
+              "z": 0.0,
+              "lfc": 0.0071,
+              "res": 0.0
+            },
+            "DUSP6": {
+              "z": 0.0,
+              "lfc": 0.0022,
+              "res": 0.0
+            },
+            "SPRY2": {
+              "z": 0.0,
+              "lfc": 0.0029,
+              "res": 0.0
+            },
+            "FNDC3B": {
+              "z": 0.0,
+              "lfc": -0.0304,
+              "res": 0.0
+            },
+            "VCL": {
+              "z": 0.0,
+              "lfc": -0.0503,
+              "res": 0.0
+            },
+            "ICAM1": {
+              "z": 0.0,
+              "lfc": 0.0049,
+              "res": 0.0
+            }
+          }
+        },
+        {
+          "name": "Clobetasol propionate",
+          "dose_um": 10.0,
+          "off_target_stress": 0.12,
+          "top_up": "AKAP12, MT2A, MT1X, TANC2, TBC1D8, MAML3, ERRFI1, FKBP5, AHNAK, LPP",
+          "top_down": "NDRG1, FNDC3B, ETNK1, GRB10, PPP1R15B, RAB1A, ATP1B1, FAM107B, FA2H, BHLHE40",
+          "inference_s": "8.3s",
+          "prompt_sha256": "18e10e30291841fff5f022b8de2aeb0031aff15f39beda9b62cd8ccecbb82994",
+          "genes": {
+            "NFKBIZ": {
+              "z": 0.0,
+              "lfc": 0.0008,
+              "res": 0.0
+            },
+            "MT2A": {
+              "z": 0.943,
+              "lfc": 0.1992,
+              "res": 0.1414
+            },
+            "DUSP1": {
+              "z": 0.0,
+              "lfc": 0.005,
+              "res": 0.0
+            },
+            "CDKN1A": {
+              "z": 0.0,
+              "lfc": -0.0004,
+              "res": 0.0
+            },
+            "FKBP5": {
+              "z": 0.632,
+              "lfc": 0.1018,
+              "res": 0.0947
+            },
+            "DUSP6": {
+              "z": 0.0,
+              "lfc": 0.0022,
+              "res": 0.0
+            },
+            "SPRY2": {
+              "z": 0.0,
+              "lfc": 0.0029,
+              "res": 0.0
+            },
+            "FNDC3B": {
+              "z": -1.552,
+              "lfc": -0.2631,
+              "res": -0.2327
+            },
+            "VCL": {
+              "z": 0.0,
+              "lfc": -0.0503,
+              "res": 0.0
+            },
+            "ICAM1": {
+              "z": 0.0,
+              "lfc": 0.0049,
+              "res": 0.0
+            }
+          }
+        },
+        {
+          "name": "Mometasone furoate",
+          "dose_um": 10.0,
+          "off_target_stress": 0.12,
+          "top_up": "AKAP12, TANC2, MT1X, MT2A, TBC1D8, MTHFD1L, PFKP, THSD4, ERRFI1, MAML3",
+          "top_down": "ETNK1, PPP1R15B, TXNRD1, RICTOR, MKLN1, ARL5B, ARIH1, BTG1, GRB10, SPAG9",
+          "inference_s": "9.0s",
+          "prompt_sha256": "50c10ce20d3648356b54c93d83444b71800b34c292b30cb7b0d50e78988dbd64",
+          "genes": {
+            "NFKBIZ": {
+              "z": -0.154,
+              "lfc": -0.0223,
+              "res": -0.0232
+            },
+            "MT2A": {
+              "z": 0.874,
+              "lfc": 0.1888,
+              "res": 0.131
+            },
+            "DUSP1": {
+              "z": 0.0,
+              "lfc": 0.005,
+              "res": 0.0
+            },
+            "CDKN1A": {
+              "z": 0.0,
+              "lfc": -0.0004,
+              "res": 0.0
+            },
+            "FKBP5": {
+              "z": 0.0,
+              "lfc": 0.0071,
+              "res": 0.0
+            },
+            "DUSP6": {
+              "z": 0.0,
+              "lfc": 0.0022,
+              "res": 0.0
+            },
+            "SPRY2": {
+              "z": 0.0,
+              "lfc": 0.0029,
+              "res": 0.0
+            },
+            "FNDC3B": {
+              "z": 0.0,
+              "lfc": -0.0304,
+              "res": 0.0
+            },
+            "VCL": {
+              "z": 0.0,
+              "lfc": -0.0503,
+              "res": 0.0
+            },
+            "ICAM1": {
+              "z": 0.0,
+              "lfc": 0.0049,
+              "res": 0.0
+            }
+          }
+        },
+        {
+          "name": "Fluconazole",
+          "dose_um": 10.0,
+          "off_target_stress": 0.12,
+          "top_up": "RPS27A, TNIP1, MSN, MYH9, HSPD1, SET, NCL, ENO1, RPS17, NPM1",
+          "top_down": "GAPDH, P4HB, GOLGB1, RRBP1, MT-CO3, MT-ND1, SLC38A2, MT-CO1, MT-ND5, CDKL5",
+          "inference_s": "8.3s",
+          "prompt_sha256": "44c430ba0bd6b14a14a139686540d0577ffe1f29af1ecfbf54bfda36d5d2a842",
+          "genes": {
+            "NFKBIZ": {
+              "z": 0.0,
+              "lfc": 0.0008,
+              "res": 0.0
+            },
+            "MT2A": {
+              "z": 0.0,
+              "lfc": 0.0578,
+              "res": 0.0
+            },
+            "DUSP1": {
+              "z": 0.0,
+              "lfc": 0.005,
+              "res": 0.0
+            },
+            "CDKN1A": {
+              "z": 0.0,
+              "lfc": -0.0004,
+              "res": 0.0
+            },
+            "FKBP5": {
+              "z": 0.0,
+              "lfc": 0.0071,
+              "res": 0.0
+            },
+            "DUSP6": {
+              "z": 0.0,
+              "lfc": 0.0022,
+              "res": 0.0
+            },
+            "SPRY2": {
+              "z": 0.0,
+              "lfc": 0.0029,
+              "res": 0.0
+            },
+            "FNDC3B": {
+              "z": 0.0,
+              "lfc": -0.0304,
+              "res": 0.0
+            },
+            "VCL": {
+              "z": 0.0,
+              "lfc": -0.0503,
+              "res": 0.0
+            },
+            "ICAM1": {
+              "z": 0.0,
+              "lfc": 0.0049,
+              "res": 0.0
+            }
+          }
+        },
+        {
+          "name": "Climbazole",
+          "dose_um": 10.0,
+          "off_target_stress": 0.12,
+          "top_up": "PLEC, AHNAK, PFKFB3, RPL18, RPS17, RPS27A, VIM, MYH9, GPI, TPD52",
+          "top_down": "FNDC3B, ETNK1, TRIP12, IGFBP4, NCOA7, MT-CO3, EXT1, ZBTB20, GOLGB1, SLCO1B3-SLCO1B7",
+          "inference_s": "7.9s",
+          "prompt_sha256": "78238ca896e89f90b0261301b7c9fff0c9209f7a4f8de2e0af2d34d5981505f9",
+          "genes": {
+            "NFKBIZ": {
+              "z": 0.0,
+              "lfc": 0.0008,
+              "res": 0.0
+            },
+            "MT2A": {
+              "z": 0.0,
+              "lfc": 0.0578,
+              "res": 0.0
+            },
+            "DUSP1": {
+              "z": 0.0,
+              "lfc": 0.005,
+              "res": 0.0
+            },
+            "CDKN1A": {
+              "z": 0.0,
+              "lfc": -0.0004,
+              "res": 0.0
+            },
+            "FKBP5": {
+              "z": 0.0,
+              "lfc": 0.0071,
+              "res": 0.0
+            },
+            "DUSP6": {
+              "z": 0.0,
+              "lfc": 0.0022,
+              "res": 0.0
+            },
+            "SPRY2": {
+              "z": 0.0,
+              "lfc": 0.0029,
+              "res": 0.0
+            },
+            "FNDC3B": {
+              "z": -1.567,
+              "lfc": -0.2655,
+              "res": -0.2351
+            },
+            "VCL": {
+              "z": -0.567,
+              "lfc": -0.1353,
+              "res": -0.0851
+            },
+            "ICAM1": {
+              "z": 0.0,
+              "lfc": 0.0049,
+              "res": 0.0
+            }
+          }
+        },
+        {
+          "name": "Trametinib",
+          "dose_um": 10.0,
+          "off_target_stress": 0.12,
+          "top_up": "ACTG1, TRIO, SAMD4A, CAVIN1, MYOF, MAP4, PLCB4, FLNA, PLEC, ACTB",
+          "top_down": "STC1, ARHGAP26, ITGB1, CNOT2, IRAK2, ARHGAP5, ATP2B1, RICTOR, FTH1, ITGA2",
+          "inference_s": "7.9s",
+          "prompt_sha256": "2536457b25ff6414fa2ee25582c7b82be35453bed2076610b58c6cc370dc2f42",
+          "genes": {
+            "NFKBIZ": {
+              "z": 0.0,
+              "lfc": 0.0008,
+              "res": 0.0
+            },
+            "MT2A": {
+              "z": -0.368,
+              "lfc": 0.0025,
+              "res": -0.0553
+            },
+            "DUSP1": {
+              "z": 0.0,
+              "lfc": 0.005,
+              "res": 0.0
+            },
+            "CDKN1A": {
+              "z": 0.0,
+              "lfc": -0.0004,
+              "res": 0.0
+            },
+            "FKBP5": {
+              "z": 0.0,
+              "lfc": 0.0071,
+              "res": 0.0
+            },
+            "DUSP6": {
+              "z": 0.0,
+              "lfc": 0.0022,
+              "res": 0.0
+            },
+            "SPRY2": {
+              "z": 0.0,
+              "lfc": 0.0029,
+              "res": 0.0
+            },
+            "FNDC3B": {
+              "z": -1.221,
+              "lfc": -0.2135,
+              "res": -0.1832
+            },
+            "VCL": {
+              "z": 0.0,
+              "lfc": -0.0503,
+              "res": 0.0
+            },
+            "ICAM1": {
+              "z": 0.0,
+              "lfc": 0.0049,
+              "res": 0.0
+            }
+          }
+        },
+        {
+          "name": "Dexamethasone",
+          "dose_um": 10.0,
+          "off_target_stress": 0.12,
+          "top_up": "PLEC, MYH9, AHNAK, FLNA, PFKFB3, TNIP1, KRT18, MSN, GPI, PGK1",
+          "top_down": "ETNK1, TDRD7, ABLIM1, MT-CO3, NCOA7, GOLGB1, GCC2, NCOA1, SLCO1B3-SLCO1B7, NF1",
+          "inference_s": "7.9s",
+          "prompt_sha256": "11533a5a60b8b0ce6f18c0f46aaa501cdeb976a450d2defe3d5ce81289a4a2db",
+          "genes": {
+            "NFKBIZ": {
+              "z": 0.0,
+              "lfc": 0.0008,
+              "res": 0.0
+            },
+            "MT2A": {
+              "z": 0.0,
+              "lfc": 0.0578,
+              "res": 0.0
+            },
+            "DUSP1": {
+              "z": 0.0,
+              "lfc": 0.005,
+              "res": 0.0
+            },
+            "CDKN1A": {
+              "z": 0.0,
+              "lfc": -0.0004,
+              "res": 0.0
+            },
+            "FKBP5": {
+              "z": 0.0,
+              "lfc": 0.0071,
+              "res": 0.0
+            },
+            "DUSP6": {
+              "z": 0.0,
+              "lfc": 0.0022,
+              "res": 0.0
+            },
+            "SPRY2": {
+              "z": 0.0,
+              "lfc": 0.0029,
+              "res": 0.0
+            },
+            "FNDC3B": {
+              "z": -0.236,
+              "lfc": -0.0658,
+              "res": -0.0354
+            },
+            "VCL": {
+              "z": -0.308,
+              "lfc": -0.0965,
+              "res": -0.0462
+            },
+            "ICAM1": {
+              "z": 0.0,
+              "lfc": 0.0049,
+              "res": 0.0
+            }
+          }
+        },
+        {
+          "name": "DMSO",
+          "dose_um": 0.0,
+          "off_target_stress": 0.12,
+          "top_up": "(none)",
+          "top_down": "(none)",
+          "inference_s": "0.0s",
+          "prompt_sha256": null,
+          "genes": {
+            "NFKBIZ": {
+              "z": 0.0,
+              "lfc": 0.0,
+              "res": 0.0
+            },
+            "MT2A": {
+              "z": 0.0,
+              "lfc": 0.0,
+              "res": 0.0
+            },
+            "DUSP1": {
+              "z": 0.0,
+              "lfc": 0.0,
+              "res": 0.0
+            },
+            "CDKN1A": {
+              "z": 0.0,
+              "lfc": 0.0,
+              "res": 0.0
+            },
+            "FKBP5": {
+              "z": 0.0,
+              "lfc": 0.0,
+              "res": 0.0
+            },
+            "DUSP6": {
+              "z": 0.0,
+              "lfc": 0.0,
+              "res": 0.0
+            },
+            "SPRY2": {
+              "z": 0.0,
+              "lfc": 0.0,
+              "res": 0.0
+            },
+            "FNDC3B": {
+              "z": 0.0,
+              "lfc": 0.0,
+              "res": 0.0
+            },
+            "VCL": {
+              "z": 0.0,
+              "lfc": 0.0,
+              "res": 0.0
+            },
+            "ICAM1": {
+              "z": 0.0,
+              "lfc": 0.0,
+              "res": 0.0
+            }
+          }
+        }
+      ],
+      "label": "PartA_A549_cell0_10uM_T0",
+      "elapsed_s": 105.51,
+      "temperature": 0.0,
+      "raw_evidence_file": "raw_evidence/raw-20261207T023056Z-5d270553_A549.json"
+    }
+  },
+  "part_b_a549_multicell_1uM": {
+    "cell_2": {
+      "control_provenance": {
+        "control_resolution_mode": "legacy_tahoe_default",
+        "requested_cell_line": "A549",
+        "consumed_control_id": "96_165_083-lib_1882",
+        "consumed_cell_line": "A549",
+        "consumed_cellosaurus_id": "CVCL_0023",
+        "consumed_assay_modality": "single_cell_rna_seq",
+        "consumed_source_provider": "google/cellgemma-e4b controls_sample.json",
+        "consumed_control_sha256": "dcfe64d3acd274be4cab5a8d91055fa50e0b33cd947aeade4352ccf9817049db",
+        "decoder_applied": true,
+        "decoder_name": "tahoe",
+        "hf_snapshot_rev": "6212145e0131d3744171739ea5232afc6aaa7c76",
+        "decoder_weights_sha256": "69715e94f9bb6b8f730ead78c64cd1236086784f7f8572ce6aa0fa6e0f6754a0",
+        "mean_delta_sha256": "a1aede845f37e3273573fcbc54173c479289d1486172c8796ca3c7063fba8407",
+        "decoder_config_sha256": "d424d3f4e6637258a8dc82788c0d508d5cda845ce1c8eb2e77f368205a9714ce",
+        "controls_sample_sha256": "3b8508d709bff931693c7b917a8bee043f42a37cd3e4fe1d0d99ded6516dd935",
+        "max_new_tokens": 200,
+        "temperature": 0.0
+      },
+      "raw_evidence_sha256": "8bd52c4b9a21aa4ee6b7a36d92c6b211a962556739b3e9bcf154cac516dc7b0d",
+      "predictions": [
+        {
+          "name": "Carbazole",
+          "dose_um": 1.0,
+          "off_target_stress": 0.12,
+          "top_up": "FTH1, GPI, BCL2L1, NCOR2, PFKFB3, FHIT, GANAB, TNFRSF10D, ITPR3, LTBP4",
+          "top_down": "OSMR, TM4SF1, KLF6, CLINT1, SP100, ELL2, IRAK2, IFIH1, ZFP36L1, VCL",
+          "inference_s": "7.7s",
+          "prompt_sha256": "7eb200bedc8f73f2ab239d2a0d7b05992d94b167438fee123743d13416f6382f",
+          "genes": {
+            "NFKBIZ": {
+              "z": -0.425,
+              "lfc": -0.0629,
+              "res": -0.0638
+            },
+            "MT2A": {
+              "z": 0.0,
+              "lfc": 0.0578,
+              "res": 0.0
+            },
+            "DUSP1": {
+              "z": 0.0,
+              "lfc": 0.005,
+              "res": 0.0
+            },
+            "CDKN1A": {
+              "z": 0.0,
+              "lfc": -0.0004,
+              "res": 0.0
+            },
+            "FKBP5": {
+              "z": 0.0,
+              "lfc": 0.0071,
+              "res": 0.0
+            },
+            "DUSP6": {
+              "z": 0.0,
+              "lfc": 0.0022,
+              "res": 0.0
+            },
+            "SPRY2": {
+              "z": 0.0,
+              "lfc": 0.0029,
+              "res": 0.0
+            },
+            "FNDC3B": {
+              "z": 0.0,
+              "lfc": -0.0304,
+              "res": 0.0
+            },
+            "VCL": {
+              "z": -0.844,
+              "lfc": -0.1768,
+              "res": -0.1265
+            },
+            "ICAM1": {
+              "z": 0.0,
+              "lfc": 0.0049,
+              "res": 0.0
+            }
+          }
+        },
+        {
+          "name": "Ketoconazole",
+          "dose_um": 1.0,
+          "off_target_stress": 0.12,
+          "top_up": "NCOR2, RPTOR, BCL2L1, DNM1, RUSC2, TNFRSF10D, ANXA11, DCAF5, LENG8, SETD7",
+          "top_down": "SERPINE1, SP100, TAX1BP1, KLF6, ZFP36L1, RPL7, IFIH1, OSMR, ADM, ERRFI1",
+          "inference_s": "7.6s",
+          "prompt_sha256": "9f4ebf3e19be6626ec71bb39741c2e7a783757082b6ed28db26c0403f3eb6629",
+          "genes": {
+            "NFKBIZ": {
+              "z": 0.0,
+              "lfc": 0.0008,
+              "res": 0.0
+            },
+            "MT2A": {
+              "z": 0.0,
+              "lfc": 0.0578,
+              "res": 0.0
+            },
+            "DUSP1": {
+              "z": 0.0,
+              "lfc": 0.005,
+              "res": 0.0
+            },
+            "CDKN1A": {
+              "z": 0.0,
+              "lfc": -0.0004,
+              "res": 0.0
+            },
+            "FKBP5": {
+              "z": 0.0,
+              "lfc": 0.0071,
+              "res": 0.0
+            },
+            "DUSP6": {
+              "z": 0.0,
+              "lfc": 0.0022,
+              "res": 0.0
+            },
+            "SPRY2": {
+              "z": 0.0,
+              "lfc": 0.0029,
+              "res": 0.0
+            },
+            "FNDC3B": {
+              "z": 0.0,
+              "lfc": -0.0304,
+              "res": 0.0
+            },
+            "VCL": {
+              "z": 0.0,
+              "lfc": -0.0503,
+              "res": 0.0
+            },
+            "ICAM1": {
+              "z": 0.0,
+              "lfc": 0.0049,
+              "res": 0.0
+            }
+          }
+        },
+        {
+          "name": "Ciclopirox",
+          "dose_um": 1.0,
+          "off_target_stress": 0.12,
+          "top_up": "ACTG1, RPS19, PLEC, RPL23, SMYD3, RPS24, MYH9, RPS17, RPL26, TPT1",
+          "top_down": "PDE4D, SP100, MT-ND1, OSMR, DDX60L, FTH1, PNPT1, CSGALNACT1, PLSCR1, NCOA7",
+          "inference_s": "7.7s",
+          "prompt_sha256": "5defd550e8795739863c3c93bbe20465758eda8dbb4e738834495c04c575795a",
+          "genes": {
+            "NFKBIZ": {
+              "z": 0.0,
+              "lfc": 0.0008,
+              "res": 0.0
+            },
+            "MT2A": {
+              "z": 0.0,
+              "lfc": 0.0578,
+              "res": 0.0
+            },
+            "DUSP1": {
+              "z": 0.0,
+              "lfc": 0.005,
+              "res": 0.0
+            },
+            "CDKN1A": {
+              "z": 0.0,
+              "lfc": -0.0004,
+              "res": 0.0
+            },
+            "FKBP5": {
+              "z": 0.0,
+              "lfc": 0.0071,
+              "res": 0.0
+            },
+            "DUSP6": {
+              "z": 0.0,
+              "lfc": 0.0022,
+              "res": 0.0
+            },
+            "SPRY2": {
+              "z": 0.0,
+              "lfc": 0.0029,
+              "res": 0.0
+            },
+            "FNDC3B": {
+              "z": 0.0,
+              "lfc": -0.0304,
+              "res": 0.0
+            },
+            "VCL": {
+              "z": -0.804,
+              "lfc": -0.1709,
+              "res": -0.1206
+            },
+            "ICAM1": {
+              "z": 0.0,
+              "lfc": 0.0049,
+              "res": 0.0
+            }
+          }
+        },
+        {
+          "name": "Anthralin",
+          "dose_um": 1.0,
+          "off_target_stress": 0.12,
+          "top_up": "FTH1, TGFBI, NCOR2, RPTOR, DNM1, LENG8, PLEC, FHIT, BCL2L1, COL7A1",
+          "top_down": "ELL2, TM4SF1, ERRFI1, SP100, KLF6, GOLGB1, USP47, FBXO11, ANXA1, RICTOR",
+          "inference_s": "7.7s",
+          "prompt_sha256": "38682ff736d6dc662b50dc90a3dfaca007f7d5b1148aaa9e51a51c6f3a0935c3",
+          "genes": {
+            "NFKBIZ": {
+              "z": -0.089,
+              "lfc": -0.0125,
+              "res": -0.0134
+            },
+            "MT2A": {
+              "z": 0.0,
+              "lfc": 0.0578,
+              "res": 0.0
+            },
+            "DUSP1": {
+              "z": 0.0,
+              "lfc": 0.005,
+              "res": 0.0
+            },
+            "CDKN1A": {
+              "z": 0.0,
+              "lfc": -0.0004,
+              "res": 0.0
+            },
+            "FKBP5": {
+              "z": 0.0,
+              "lfc": 0.0071,
+              "res": 0.0
+            },
+            "DUSP6": {
+              "z": 0.0,
+              "lfc": 0.0022,
+              "res": 0.0
+            },
+            "SPRY2": {
+              "z": 0.0,
+              "lfc": 0.0029,
+              "res": 0.0
+            },
+            "FNDC3B": {
+              "z": 0.0,
+              "lfc": -0.0304,
+              "res": 0.0
+            },
+            "VCL": {
+              "z": -0.178,
+              "lfc": -0.0769,
+              "res": -0.0266
+            },
+            "ICAM1": {
+              "z": 0.0,
+              "lfc": 0.0049,
+              "res": 0.0
+            }
+          }
+        },
+        {
+          "name": "Calcipotriol",
+          "dose_um": 1.0,
+          "off_target_stress": 0.12,
+          "top_up": "RPS19, PLEC, MYH9, BCL2L1, PFKFB3, AHNAK2, TPM3, RPS17, RPL26, EEF1A1",
+          "top_down": "OSMR, MT-ND1, IGFBP4, MT-CO3, NCOA7, FTH1, EHBP1, IGFBP3, MT-CO1, PNPT1",
+          "inference_s": "7.6s",
+          "prompt_sha256": "f12b9ac0c8344ef016db9020922725e2354c2ca5d9a2e4d6ab5c0b45123c5747",
+          "genes": {
+            "NFKBIZ": {
+              "z": 0.0,
+              "lfc": 0.0008,
+              "res": 0.0
+            },
+            "MT2A": {
+              "z": 0.0,
+              "lfc": 0.0578,
+              "res": 0.0
+            },
+            "DUSP1": {
+              "z": 0.0,
+              "lfc": 0.005,
+              "res": 0.0
+            },
+            "CDKN1A": {
+              "z": 0.0,
+              "lfc": -0.0004,
+              "res": 0.0
+            },
+            "FKBP5": {
+              "z": 0.0,
+              "lfc": 0.0071,
+              "res": 0.0
+            },
+            "DUSP6": {
+              "z": 0.0,
+              "lfc": 0.0022,
+              "res": 0.0
+            },
+            "SPRY2": {
+              "z": 0.0,
+              "lfc": 0.0029,
+              "res": 0.0
+            },
+            "FNDC3B": {
+              "z": 0.0,
+              "lfc": -0.0304,
+              "res": 0.0
+            },
+            "VCL": {
+              "z": 0.0,
+              "lfc": -0.0503,
+              "res": 0.0
+            },
+            "ICAM1": {
+              "z": 0.0,
+              "lfc": 0.0049,
+              "res": 0.0
+            }
+          }
+        },
+        {
+          "name": "Fluocinolone acetonide",
+          "dose_um": 1.0,
+          "off_target_stress": 0.12,
+          "top_up": "MT-CO1, BCL2L1, ACTG1, ITGA3, HSP90AA1, KRT7, KRT18, RPS19, WWC1, KRT81",
+          "top_down": "GBE1, GFPT1, KCTD9, SPAG9, NGLY1, NDRG1, RAB1A, NFAT5, ERRFI1, FBXL2",
+          "inference_s": "7.6s",
+          "prompt_sha256": "89ba882d81f2c905d9d2720f184219454f7796a3ebde3218814cc9a00475bbdf",
+          "genes": {
+            "NFKBIZ": {
+              "z": 0.0,
+              "lfc": 0.0008,
+              "res": 0.0
+            },
+            "MT2A": {
+              "z": 0.0,
+              "lfc": 0.0578,
+              "res": 0.0
+            },
+            "DUSP1": {
+              "z": 0.0,
+              "lfc": 0.005,
+              "res": 0.0
+            },
+            "CDKN1A": {
+              "z": 0.0,
+              "lfc": -0.0004,
+              "res": 0.0
+            },
+            "FKBP5": {
+              "z": 0.0,
+              "lfc": 0.0071,
+              "res": 0.0
+            },
+            "DUSP6": {
+              "z": 0.0,
+              "lfc": 0.0022,
+              "res": 0.0
+            },
+            "SPRY2": {
+              "z": 0.0,
+              "lfc": 0.0029,
+              "res": 0.0
+            },
+            "FNDC3B": {
+              "z": 0.0,
+              "lfc": -0.0304,
+              "res": 0.0
+            },
+            "VCL": {
+              "z": 0.0,
+              "lfc": -0.0503,
+              "res": 0.0
+            },
+            "ICAM1": {
+              "z": 0.0,
+              "lfc": 0.0049,
+              "res": 0.0
+            }
+          }
+        },
+        {
+          "name": "Zinc pyrithione",
+          "dose_um": 1.0,
+          "off_target_stress": 0.12,
+          "top_up": "RPS19, RPL26, RPL23, RPS2, RPL19, RPS17, TKT, FTL, RPS6, SET",
+          "top_down": "OSMR, MYO1E, EHBP1, MT-ND1, NFAT5, MT-CO3, NF1, NCOA7, TJP1, ZBTB20",
+          "inference_s": "7.7s",
+          "prompt_sha256": "385cbb1601855eea2c33eed60b60ab872f780ecfd5e0ac2420a29f8767de0362",
+          "genes": {
+            "NFKBIZ": {
+              "z": 0.0,
+              "lfc": 0.0008,
+              "res": 0.0
+            },
+            "MT2A": {
+              "z": 0.0,
+              "lfc": 0.0578,
+              "res": 0.0
+            },
+            "DUSP1": {
+              "z": 0.0,
+              "lfc": 0.005,
+              "res": 0.0
+            },
+            "CDKN1A": {
+              "z": 0.0,
+              "lfc": -0.0004,
+              "res": 0.0
+            },
+            "FKBP5": {
+              "z": 0.0,
+              "lfc": 0.0071,
+              "res": 0.0
+            },
+            "DUSP6": {
+              "z": 0.0,
+              "lfc": 0.0022,
+              "res": 0.0
+            },
+            "SPRY2": {
+              "z": 0.0,
+              "lfc": 0.0029,
+              "res": 0.0
+            },
+            "FNDC3B": {
+              "z": 0.0,
+              "lfc": -0.0304,
+              "res": 0.0
+            },
+            "VCL": {
+              "z": -0.531,
+              "lfc": -0.1299,
+              "res": -0.0797
+            },
+            "ICAM1": {
+              "z": 0.0,
+              "lfc": 0.0049,
+              "res": 0.0
+            }
+          }
+        },
+        {
+          "name": "Clobetasol propionate",
+          "dose_um": 1.0,
+          "off_target_stress": 0.12,
+          "top_up": "MT2A, MT1X, TBC1D8, MAML3, PTPRM, FKBP5, LDHA, SAA1, ALDH1A1, WWC1",
+          "top_down": "GRB10, KIRREL3, STC1, NDRG1, IGFBP3, RUNX1, ARHGAP5, LRP1, MT-ND1, KLF7",
+          "inference_s": "7.7s",
+          "prompt_sha256": "db0c36eb7f4afdff90a1dff1e597e2738ec05fc49cd89c4c1b5fefbbad98a637",
+          "genes": {
+            "NFKBIZ": {
+              "z": 0.0,
+              "lfc": 0.0008,
+              "res": 0.0
+            },
+            "MT2A": {
+              "z": 1.108,
+              "lfc": 0.224,
+              "res": 0.1662
+            },
+            "DUSP1": {
+              "z": 0.0,
+              "lfc": 0.005,
+              "res": 0.0
+            },
+            "CDKN1A": {
+              "z": 0.0,
+              "lfc": -0.0004,
+              "res": 0.0
+            },
+            "FKBP5": {
+              "z": 0.681,
+              "lfc": 0.1092,
+              "res": 0.1021
+            },
+            "DUSP6": {
+              "z": 0.0,
+              "lfc": 0.0022,
+              "res": 0.0
+            },
+            "SPRY2": {
+              "z": 0.0,
+              "lfc": 0.0029,
+              "res": 0.0
+            },
+            "FNDC3B": {
+              "z": -0.698,
+              "lfc": -0.1351,
+              "res": -0.1047
+            },
+            "VCL": {
+              "z": 0.0,
+              "lfc": -0.0503,
+              "res": 0.0
+            },
+            "ICAM1": {
+              "z": 0.0,
+              "lfc": 0.0049,
+              "res": 0.0
+            }
+          }
+        },
+        {
+          "name": "Mometasone furoate",
+          "dose_um": 1.0,
+          "off_target_stress": 0.12,
+          "top_up": "TBC1D8, MAML3, KRT81, ALDH1A1, KRT7, PON2, PTPRM, AKR1C2, WWC1, RNF145",
+          "top_down": "RASA2, MT-ND1, ARHGAP5, GRB10, LRP1, STC1, NAV2, SPAG9, KDM7A, FBXL2",
+          "inference_s": "7.6s",
+          "prompt_sha256": "329aefde4b9d49078deb434fe401fa4ffee0b8beffbda2da137ffb252c1332ed",
+          "genes": {
+            "NFKBIZ": {
+              "z": 0.0,
+              "lfc": 0.0008,
+              "res": 0.0
+            },
+            "MT2A": {
+              "z": 0.0,
+              "lfc": 0.0578,
+              "res": 0.0
+            },
+            "DUSP1": {
+              "z": 0.0,
+              "lfc": 0.005,
+              "res": 0.0
+            },
+            "CDKN1A": {
+              "z": 0.0,
+              "lfc": -0.0004,
+              "res": 0.0
+            },
+            "FKBP5": {
+              "z": 0.0,
+              "lfc": 0.0071,
+              "res": 0.0
+            },
+            "DUSP6": {
+              "z": 0.0,
+              "lfc": 0.0022,
+              "res": 0.0
+            },
+            "SPRY2": {
+              "z": 0.0,
+              "lfc": 0.0029,
+              "res": 0.0
+            },
+            "FNDC3B": {
+              "z": 0.0,
+              "lfc": -0.0304,
+              "res": 0.0
+            },
+            "VCL": {
+              "z": 0.0,
+              "lfc": -0.0503,
+              "res": 0.0
+            },
+            "ICAM1": {
+              "z": 0.0,
+              "lfc": 0.0049,
+              "res": 0.0
+            }
+          }
+        },
+        {
+          "name": "Fluconazole",
+          "dose_um": 1.0,
+          "off_target_stress": 0.12,
+          "top_up": "ADAM17, S100A6, TMSB10, RPL26, RPS27A, TNIP1, TMSB4X, PDK3, RPS17, MYH9",
+          "top_down": "MT-ND1, MT-CYB, MT-CO3, MT-ND5, TM4SF1, CDKL5, RRBP1, EGR1, IGFBP4, MT-CO1",
+          "inference_s": "7.6s",
+          "prompt_sha256": "1a1f296f5590cf5b58a392e45434dd52392f4438118c7f1b898341e0e58ae46e",
+          "genes": {
+            "NFKBIZ": {
+              "z": 0.0,
+              "lfc": 0.0008,
+              "res": 0.0
+            },
+            "MT2A": {
+              "z": 0.0,
+              "lfc": 0.0578,
+              "res": 0.0
+            },
+            "DUSP1": {
+              "z": 0.0,
+              "lfc": 0.005,
+              "res": 0.0
+            },
+            "CDKN1A": {
+              "z": 0.0,
+              "lfc": -0.0004,
+              "res": 0.0
+            },
+            "FKBP5": {
+              "z": 0.0,
+              "lfc": 0.0071,
+              "res": 0.0
+            },
+            "DUSP6": {
+              "z": 0.0,
+              "lfc": 0.0022,
+              "res": 0.0
+            },
+            "SPRY2": {
+              "z": 0.0,
+              "lfc": 0.0029,
+              "res": 0.0
+            },
+            "FNDC3B": {
+              "z": 0.0,
+              "lfc": -0.0304,
+              "res": 0.0
+            },
+            "VCL": {
+              "z": 0.0,
+              "lfc": -0.0503,
+              "res": 0.0
+            },
+            "ICAM1": {
+              "z": 0.0,
+              "lfc": 0.0049,
+              "res": 0.0
+            }
+          }
+        },
+        {
+          "name": "Climbazole",
+          "dose_um": 1.0,
+          "off_target_stress": 0.12,
+          "top_up": "TMSB10, RPS19, RPL26, ACTG1, FTL, RPS17, RPL23, RPLP1, RPL12, RPL31",
+          "top_down": "FNDC3B, OSMR, KYNU, TFPI, SP100, BMAL2, MT-ND1, VCL, ETNK1, TRIP12",
+          "inference_s": "7.6s",
+          "prompt_sha256": "cc22088171d0ab476200717a764afdff59791bb623e61526ee570dd17a0c0888",
+          "genes": {
+            "NFKBIZ": {
+              "z": 0.0,
+              "lfc": 0.0008,
+              "res": 0.0
+            },
+            "MT2A": {
+              "z": 0.0,
+              "lfc": 0.0578,
+              "res": 0.0
+            },
+            "DUSP1": {
+              "z": 0.0,
+              "lfc": 0.005,
+              "res": 0.0
+            },
+            "CDKN1A": {
+              "z": 0.0,
+              "lfc": -0.0004,
+              "res": 0.0
+            },
+            "FKBP5": {
+              "z": 0.0,
+              "lfc": 0.0071,
+              "res": 0.0
+            },
+            "DUSP6": {
+              "z": 0.0,
+              "lfc": 0.0022,
+              "res": 0.0
+            },
+            "SPRY2": {
+              "z": 0.0,
+              "lfc": 0.0029,
+              "res": 0.0
+            },
+            "FNDC3B": {
+              "z": -1.791,
+              "lfc": -0.2991,
+              "res": -0.2687
+            },
+            "VCL": {
+              "z": -0.911,
+              "lfc": -0.1868,
+              "res": -0.1366
+            },
+            "ICAM1": {
+              "z": 0.0,
+              "lfc": 0.0049,
+              "res": 0.0
+            }
+          }
+        },
+        {
+          "name": "Trametinib",
+          "dose_um": 1.0,
+          "off_target_stress": 0.12,
+          "top_up": "TXNRD1, ACTG1, MYOF, TNS3, CMIP, TRIO, SAMD4A, PLEC, PLCB4, CAVIN1",
+          "top_down": "STC1, ITGA2, THSD4, ARHGAP26, TFPI, EPAS1, MT2A, MT1X, PITPNC1, PHLDA1",
+          "inference_s": "7.6s",
+          "prompt_sha256": "c9f8ace7d6d82ab9b14d8d45c44946b15d327c43c48042b7ef5fb1b7bcf5c715",
+          "genes": {
+            "NFKBIZ": {
+              "z": 0.0,
+              "lfc": 0.0008,
+              "res": 0.0
+            },
+            "MT2A": {
+              "z": -0.961,
+              "lfc": -0.0863,
+              "res": -0.1441
+            },
+            "DUSP1": {
+              "z": 0.0,
+              "lfc": 0.005,
+              "res": 0.0
+            },
+            "CDKN1A": {
+              "z": 0.0,
+              "lfc": -0.0004,
+              "res": 0.0
+            },
+            "FKBP5": {
+              "z": 0.0,
+              "lfc": 0.0071,
+              "res": 0.0
+            },
+            "DUSP6": {
+              "z": 0.0,
+              "lfc": 0.0022,
+              "res": 0.0
+            },
+            "SPRY2": {
+              "z": 0.0,
+              "lfc": 0.0029,
+              "res": 0.0
+            },
+            "FNDC3B": {
+              "z": 0.0,
+              "lfc": -0.0304,
+              "res": 0.0
+            },
+            "VCL": {
+              "z": 0.0,
+              "lfc": -0.0503,
+              "res": 0.0
+            },
+            "ICAM1": {
+              "z": 0.0,
+              "lfc": 0.0049,
+              "res": 0.0
+            }
+          }
+        },
+        {
+          "name": "Dexamethasone",
+          "dose_um": 1.0,
+          "off_target_stress": 0.12,
+          "top_up": "PLEC, MINK1, PPP2R2C, LTBP4, MACF1, MYH9, ADAM17, AHNAK2, PFKFB3, YEATS2",
+          "top_down": "OSMR, MT-CYB, MT-CO3, MT-ND1, MT-ND5, IGFBP4, BMAL2, VMP1, EGR1, KYNU",
+          "inference_s": "7.7s",
+          "prompt_sha256": "679a0f15caec9d4be6e93c6b9c1ae8363e9169cdf8f9d4ef07bbbd72c1f81833",
+          "genes": {
+            "NFKBIZ": {
+              "z": 0.0,
+              "lfc": 0.0008,
+              "res": 0.0
+            },
+            "MT2A": {
+              "z": 0.0,
+              "lfc": 0.0578,
+              "res": 0.0
+            },
+            "DUSP1": {
+              "z": 0.0,
+              "lfc": 0.005,
+              "res": 0.0
+            },
+            "CDKN1A": {
+              "z": 0.0,
+              "lfc": -0.0004,
+              "res": 0.0
+            },
+            "FKBP5": {
+              "z": 0.0,
+              "lfc": 0.0071,
+              "res": 0.0
+            },
+            "DUSP6": {
+              "z": 0.0,
+              "lfc": 0.0022,
+              "res": 0.0
+            },
+            "SPRY2": {
+              "z": 0.0,
+              "lfc": 0.0029,
+              "res": 0.0
+            },
+            "FNDC3B": {
+              "z": 0.0,
+              "lfc": -0.0304,
+              "res": 0.0
+            },
+            "VCL": {
+              "z": -0.421,
+              "lfc": -0.1135,
+              "res": -0.0632
+            },
+            "ICAM1": {
+              "z": 0.0,
+              "lfc": 0.0049,
+              "res": 0.0
+            }
+          }
+        },
+        {
+          "name": "DMSO",
+          "dose_um": 0.0,
+          "off_target_stress": 0.12,
+          "top_up": "(none)",
+          "top_down": "(none)",
+          "inference_s": "0.0s",
+          "prompt_sha256": null,
+          "genes": {
+            "NFKBIZ": {
+              "z": 0.0,
+              "lfc": 0.0,
+              "res": 0.0
+            },
+            "MT2A": {
+              "z": 0.0,
+              "lfc": 0.0,
+              "res": 0.0
+            },
+            "DUSP1": {
+              "z": 0.0,
+              "lfc": 0.0,
+              "res": 0.0
+            },
+            "CDKN1A": {
+              "z": 0.0,
+              "lfc": 0.0,
+              "res": 0.0
+            },
+            "FKBP5": {
+              "z": 0.0,
+              "lfc": 0.0,
+              "res": 0.0
+            },
+            "DUSP6": {
+              "z": 0.0,
+              "lfc": 0.0,
+              "res": 0.0
+            },
+            "SPRY2": {
+              "z": 0.0,
+              "lfc": 0.0,
+              "res": 0.0
+            },
+            "FNDC3B": {
+              "z": 0.0,
+              "lfc": 0.0,
+              "res": 0.0
+            },
+            "VCL": {
+              "z": 0.0,
+              "lfc": 0.0,
+              "res": 0.0
+            },
+            "ICAM1": {
+              "z": 0.0,
+              "lfc": 0.0,
+              "res": 0.0
+            }
+          }
+        }
+      ],
+      "label": "PartB_A549_cell2_1uM_T0",
+      "elapsed_s": 99.87,
+      "temperature": 0.0,
+      "raw_evidence_file": "raw_evidence/raw-20261207T023235Z-5199aaf7_A549.json"
+    },
+    "cell_4": {
+      "control_provenance": {
+        "control_resolution_mode": "legacy_tahoe_default",
+        "requested_cell_line": "A549",
+        "consumed_control_id": "95_017_054-lib_1878",
+        "consumed_cell_line": "A549",
+        "consumed_cellosaurus_id": "CVCL_0023",
+        "consumed_assay_modality": "single_cell_rna_seq",
+        "consumed_source_provider": "google/cellgemma-e4b controls_sample.json",
+        "consumed_control_sha256": "93115bd7d2755fc2a685daa8ba69f91dca851871b21a3a56736e0e729780c935",
+        "decoder_applied": true,
+        "decoder_name": "tahoe",
+        "hf_snapshot_rev": "6212145e0131d3744171739ea5232afc6aaa7c76",
+        "decoder_weights_sha256": "69715e94f9bb6b8f730ead78c64cd1236086784f7f8572ce6aa0fa6e0f6754a0",
+        "mean_delta_sha256": "a1aede845f37e3273573fcbc54173c479289d1486172c8796ca3c7063fba8407",
+        "decoder_config_sha256": "d424d3f4e6637258a8dc82788c0d508d5cda845ce1c8eb2e77f368205a9714ce",
+        "controls_sample_sha256": "3b8508d709bff931693c7b917a8bee043f42a37cd3e4fe1d0d99ded6516dd935",
+        "max_new_tokens": 200,
+        "temperature": 0.0
+      },
+      "raw_evidence_sha256": "e535376e4f66475bc0af1b5f354ec217a22159d52d0a9525ce1eddeb4386a959",
+      "predictions": [
+        {
+          "name": "Carbazole",
+          "dose_um": 1.0,
+          "off_target_stress": 0.12,
+          "top_up": "FTH1, GPI, PFKFB3, FHIT, MATR3, NCOR2, GANAB, TNFRSF10D, RPTOR, RUSC2",
+          "top_down": "ELL2, TM4SF1, KLF6, CLINT1, ZFP36L1, IFIH1, SP100, OSMR, ZSWIM6, EDN1",
+          "inference_s": "7.8s",
+          "prompt_sha256": "52570010d30bad9e52cd80332b50304ca42edbb49b2ba4d406873b6bbffe9347",
+          "genes": {
+            "NFKBIZ": {
+              "z": -0.581,
+              "lfc": -0.0863,
+              "res": -0.0872
+            },
+            "MT2A": {
+              "z": 0.0,
+              "lfc": 0.0578,
+              "res": 0.0
+            },
+            "DUSP1": {
+              "z": 0.0,
+              "lfc": 0.005,
+              "res": 0.0
+            },
+            "CDKN1A": {
+              "z": 0.0,
+              "lfc": -0.0004,
+              "res": 0.0
+            },
+            "FKBP5": {
+              "z": 0.0,
+              "lfc": 0.0071,
+              "res": 0.0
+            },
+            "DUSP6": {
+              "z": 0.0,
+              "lfc": 0.0022,
+              "res": 0.0
+            },
+            "SPRY2": {
+              "z": 0.0,
+              "lfc": 0.0029,
+              "res": 0.0
+            },
+            "FNDC3B": {
+              "z": 0.0,
+              "lfc": -0.0304,
+              "res": 0.0
+            },
+            "VCL": {
+              "z": -0.841,
+              "lfc": -0.1764,
+              "res": -0.1262
+            },
+            "ICAM1": {
+              "z": 0.0,
+              "lfc": 0.0049,
+              "res": 0.0
+            }
+          }
+        },
+        {
+          "name": "Ketoconazole",
+          "dose_um": 1.0,
+          "off_target_stress": 0.12,
+          "top_up": "NCOR2, TNFRSF10D, RUSC2, RPTOR, DNM1, PFKFB3, DCAF5, DNHD1, SMG9, FBXO7",
+          "top_down": "SERPINE1, ELL2, SP100, CLINT1, FBXO11, ZFP36L1, TAX1BP1, SAT1, TM4SF1, KLF6",
+          "inference_s": "7.8s",
+          "prompt_sha256": "6167193a7372cdd72c9886d0377690b7e7d89adf4cca8f95ed17c4dad9df07cf",
+          "genes": {
+            "NFKBIZ": {
+              "z": 0.0,
+              "lfc": 0.0008,
+              "res": 0.0
+            },
+            "MT2A": {
+              "z": 0.0,
+              "lfc": 0.0578,
+              "res": 0.0
+            },
+            "DUSP1": {
+              "z": 0.0,
+              "lfc": 0.005,
+              "res": 0.0
+            },
+            "CDKN1A": {
+              "z": 0.0,
+              "lfc": -0.0004,
+              "res": 0.0
+            },
+            "FKBP5": {
+              "z": 0.0,
+              "lfc": 0.0071,
+              "res": 0.0
+            },
+            "DUSP6": {
+              "z": 0.0,
+              "lfc": 0.0022,
+              "res": 0.0
+            },
+            "SPRY2": {
+              "z": 0.0,
+              "lfc": 0.0029,
+              "res": 0.0
+            },
+            "FNDC3B": {
+              "z": 0.0,
+              "lfc": -0.0304,
+              "res": 0.0
+            },
+            "VCL": {
+              "z": 0.0,
+              "lfc": -0.0503,
+              "res": 0.0
+            },
+            "ICAM1": {
+              "z": 0.0,
+              "lfc": 0.0049,
+              "res": 0.0
+            }
+          }
+        },
+        {
+          "name": "Ciclopirox",
+          "dose_um": 1.0,
+          "off_target_stress": 0.12,
+          "top_up": "GAPDH, PLEC, MSN, SMYD3, PFKFB3, VIM, RPL28, ACTG1, ACSL3, RPL7A",
+          "top_down": "VCL, RHCG, PTGS2, EXT1, SP100, PDE4D, ATP1B1, GPC6, PNPT1, IFIH1",
+          "inference_s": "7.8s",
+          "prompt_sha256": "49f3b9ecaf15ecc15a2298169f15dac6b36b307f9c55eeb26f37c247c12cc2ca",
+          "genes": {
+            "NFKBIZ": {
+              "z": 0.0,
+              "lfc": 0.0008,
+              "res": 0.0
+            },
+            "MT2A": {
+              "z": 0.0,
+              "lfc": 0.0578,
+              "res": 0.0
+            },
+            "DUSP1": {
+              "z": 0.0,
+              "lfc": 0.005,
+              "res": 0.0
+            },
+            "CDKN1A": {
+              "z": 0.0,
+              "lfc": -0.0004,
+              "res": 0.0
+            },
+            "FKBP5": {
+              "z": 0.0,
+              "lfc": 0.0071,
+              "res": 0.0
+            },
+            "DUSP6": {
+              "z": 0.0,
+              "lfc": 0.0022,
+              "res": 0.0
+            },
+            "SPRY2": {
+              "z": 0.0,
+              "lfc": 0.0029,
+              "res": 0.0
+            },
+            "FNDC3B": {
+              "z": 0.0,
+              "lfc": -0.0304,
+              "res": 0.0
+            },
+            "VCL": {
+              "z": -1.401,
+              "lfc": -0.2603,
+              "res": -0.2101
+            },
+            "ICAM1": {
+              "z": 0.0,
+              "lfc": 0.0049,
+              "res": 0.0
+            }
+          }
+        },
+        {
+          "name": "Anthralin",
+          "dose_um": 1.0,
+          "off_target_stress": 0.12,
+          "top_up": "FTH1, PFKFB3, NCOR2, DNM1, COL7A1, LENG8, GPI, RPTOR, PLEC, FLNA",
+          "top_down": "ELL2, TM4SF1, FBXO11, SP100, RND3, GOLGB1, KLF6, BASP1, CLINT1, ANXA1",
+          "inference_s": "7.8s",
+          "prompt_sha256": "cbefb8af9ea33f8aa02432b7260bd9102ff5eb7f01094afb8ce0b489ca363045",
+          "genes": {
+            "NFKBIZ": {
+              "z": -0.406,
+              "lfc": -0.06,
+              "res": -0.0609
+            },
+            "MT2A": {
+              "z": 0.0,
+              "lfc": 0.0578,
+              "res": 0.0
+            },
+            "DUSP1": {
+              "z": 0.0,
+              "lfc": 0.005,
+              "res": 0.0
+            },
+            "CDKN1A": {
+              "z": 0.0,
+              "lfc": -0.0004,
+              "res": 0.0
+            },
+            "FKBP5": {
+              "z": 0.0,
+              "lfc": 0.0071,
+              "res": 0.0
+            },
+            "DUSP6": {
+              "z": 0.0,
+              "lfc": 0.0022,
+              "res": 0.0
+            },
+            "SPRY2": {
+              "z": 0.0,
+              "lfc": 0.0029,
+              "res": 0.0
+            },
+            "FNDC3B": {
+              "z": 0.0,
+              "lfc": -0.0304,
+              "res": 0.0
+            },
+            "VCL": {
+              "z": -0.072,
+              "lfc": -0.061,
+              "res": -0.0108
+            },
+            "ICAM1": {
+              "z": 0.0,
+              "lfc": 0.0049,
+              "res": 0.0
+            }
+          }
+        },
+        {
+          "name": "Calcipotriol",
+          "dose_um": 1.0,
+          "off_target_stress": 0.12,
+          "top_up": "MSN, PFKFB3, PLEC, AHNAK2, ANKRD11, TNIP1, MYH9, EEF2, KDM5C, APP",
+          "top_down": "IGFBP4, PNPT1, MT-CO1, MT-CO3, NCOA7, RSPO3, EHBP1, OSMR, PDE4B, PTGS2",
+          "inference_s": "7.9s",
+          "prompt_sha256": "5e12ab5352049941e19ff63a5c785346006ccbe32659b21b9de7e0f820ba0390",
+          "genes": {
+            "NFKBIZ": {
+              "z": 0.0,
+              "lfc": 0.0008,
+              "res": 0.0
+            },
+            "MT2A": {
+              "z": 0.0,
+              "lfc": 0.0578,
+              "res": 0.0
+            },
+            "DUSP1": {
+              "z": 0.0,
+              "lfc": 0.005,
+              "res": 0.0
+            },
+            "CDKN1A": {
+              "z": 0.0,
+              "lfc": -0.0004,
+              "res": 0.0
+            },
+            "FKBP5": {
+              "z": 0.0,
+              "lfc": 0.0071,
+              "res": 0.0
+            },
+            "DUSP6": {
+              "z": 0.0,
+              "lfc": 0.0022,
+              "res": 0.0
+            },
+            "SPRY2": {
+              "z": 0.0,
+              "lfc": 0.0029,
+              "res": 0.0
+            },
+            "FNDC3B": {
+              "z": 0.0,
+              "lfc": -0.0304,
+              "res": 0.0
+            },
+            "VCL": {
+              "z": 0.0,
+              "lfc": -0.0503,
+              "res": 0.0
+            },
+            "ICAM1": {
+              "z": 0.0,
+              "lfc": 0.0049,
+              "res": 0.0
+            }
+          }
+        },
+        {
+          "name": "Fluocinolone acetonide",
+          "dose_um": 1.0,
+          "off_target_stress": 0.12,
+          "top_up": "FTH1, GAPDH, MT-CO1, MT1X, MT2A, MT-ND1, TGM2, TGFBR1, ERGIC1, KRT7",
+          "top_down": "MYO10, PTGS2, NFAT5, FBXO11, CYTH1, ARIH1, KCNMA1, EIF2AK3, PCSK5, SPAG9",
+          "inference_s": "7.9s",
+          "prompt_sha256": "d0e57db9e1e021f91a5ebc0a45a323ae13eacb3bb869b9d4e2275896e3cbdf15",
+          "genes": {
+            "NFKBIZ": {
+              "z": 0.0,
+              "lfc": 0.0008,
+              "res": 0.0
+            },
+            "MT2A": {
+              "z": 1.018,
+              "lfc": 0.2106,
+              "res": 0.1528
+            },
+            "DUSP1": {
+              "z": 0.0,
+              "lfc": 0.005,
+              "res": 0.0
+            },
+            "CDKN1A": {
+              "z": 0.0,
+              "lfc": -0.0004,
+              "res": 0.0
+            },
+            "FKBP5": {
+              "z": 0.0,
+              "lfc": 0.0071,
+              "res": 0.0
+            },
+            "DUSP6": {
+              "z": 0.0,
+              "lfc": 0.0022,
+              "res": 0.0
+            },
+            "SPRY2": {
+              "z": 0.0,
+              "lfc": 0.0029,
+              "res": 0.0
+            },
+            "FNDC3B": {
+              "z": 0.0,
+              "lfc": -0.0304,
+              "res": 0.0
+            },
+            "VCL": {
+              "z": 0.0,
+              "lfc": -0.0503,
+              "res": 0.0
+            },
+            "ICAM1": {
+              "z": 0.0,
+              "lfc": 0.0049,
+              "res": 0.0
+            }
+          }
+        },
+        {
+          "name": "Zinc pyrithione",
+          "dose_um": 1.0,
+          "off_target_stress": 0.12,
+          "top_up": "PFKFB3, SHB, MSN, PLEC, TNIP1, MAFK, CIB1, EEF2, SET, HIVEP2",
+          "top_down": "NFAT5, MT-CO3, SLCO1B3-SLCO1B7, NF1, CD109, BMPR2, MT-ATP6, MKLN1, OSMR, NCOA7",
+          "inference_s": "8.4s",
+          "prompt_sha256": "a34797abee3aad0abf5d1b4b2f7a51ebf59b62faf41aaac232f88fb71a4a97d5",
+          "genes": {
+            "NFKBIZ": {
+              "z": 0.0,
+              "lfc": 0.0008,
+              "res": 0.0
+            },
+            "MT2A": {
+              "z": 0.0,
+              "lfc": 0.0578,
+              "res": 0.0
+            },
+            "DUSP1": {
+              "z": 0.0,
+              "lfc": 0.005,
+              "res": 0.0
+            },
+            "CDKN1A": {
+              "z": 0.0,
+              "lfc": -0.0004,
+              "res": 0.0
+            },
+            "FKBP5": {
+              "z": 0.0,
+              "lfc": 0.0071,
+              "res": 0.0
+            },
+            "DUSP6": {
+              "z": 0.0,
+              "lfc": 0.0022,
+              "res": 0.0
+            },
+            "SPRY2": {
+              "z": 0.0,
+              "lfc": 0.0029,
+              "res": 0.0
+            },
+            "FNDC3B": {
+              "z": 0.0,
+              "lfc": -0.0304,
+              "res": 0.0
+            },
+            "VCL": {
+              "z": 0.0,
+              "lfc": -0.0503,
+              "res": 0.0
+            },
+            "ICAM1": {
+              "z": 0.0,
+              "lfc": 0.0049,
+              "res": 0.0
+            }
+          }
+        },
+        {
+          "name": "Clobetasol propionate",
+          "dose_um": 1.0,
+          "off_target_stress": 0.12,
+          "top_up": "MAML3, TANC2, FKBP5, ALDH1A1, WWC1, TBC1D8, PON2, LAMB1, ADGRG6, ANKRD28",
+          "top_down": "STC1, GRB10, MYO10, PTGS2, ATP1B1, C15ORF48, RAB1A, SH3KBP1, KIAA1217, NGLY1",
+          "inference_s": "8.8s",
+          "prompt_sha256": "25ec914e8009c86a7ada0284cf3fe5d8f1864964926a17470d22e6a3ebbd7e8f",
+          "genes": {
+            "NFKBIZ": {
+              "z": -0.13,
+              "lfc": -0.0187,
+              "res": -0.0195
+            },
+            "MT2A": {
+              "z": 0.0,
+              "lfc": 0.0578,
+              "res": 0.0
+            },
+            "DUSP1": {
+              "z": 0.0,
+              "lfc": 0.005,
+              "res": 0.0
+            },
+            "CDKN1A": {
+              "z": 0.0,
+              "lfc": -0.0004,
+              "res": 0.0
+            },
+            "FKBP5": {
+              "z": 0.759,
+              "lfc": 0.1209,
+              "res": 0.1138
+            },
+            "DUSP6": {
+              "z": 0.0,
+              "lfc": 0.0022,
+              "res": 0.0
+            },
+            "SPRY2": {
+              "z": 0.0,
+              "lfc": 0.0029,
+              "res": 0.0
+            },
+            "FNDC3B": {
+              "z": 0.0,
+              "lfc": -0.0304,
+              "res": 0.0
+            },
+            "VCL": {
+              "z": 0.0,
+              "lfc": -0.0503,
+              "res": 0.0
+            },
+            "ICAM1": {
+              "z": 0.0,
+              "lfc": 0.0049,
+              "res": 0.0
+            }
+          }
+        },
+        {
+          "name": "Mometasone furoate",
+          "dose_um": 1.0,
+          "off_target_stress": 0.12,
+          "top_up": "ALDH1A1, AKR1C2, KRT81, KRT7, PON2, WWC1, MTUS1, KRT18, ABCC2, KRT8",
+          "top_down": "STC1, GRB10, KDM7A, LRP1, NAV2, PTGS2, BTG1, NGLY1, RASA2, NDRG1",
+          "inference_s": "8.5s",
+          "prompt_sha256": "3a9c70ec056018141e1cb1dde1e5a899a3d99c2b598b3346675cede752816d2e",
+          "genes": {
+            "NFKBIZ": {
+              "z": 0.0,
+              "lfc": 0.0008,
+              "res": 0.0
+            },
+            "MT2A": {
+              "z": 0.0,
+              "lfc": 0.0578,
+              "res": 0.0
+            },
+            "DUSP1": {
+              "z": 0.0,
+              "lfc": 0.005,
+              "res": 0.0
+            },
+            "CDKN1A": {
+              "z": 0.0,
+              "lfc": -0.0004,
+              "res": 0.0
+            },
+            "FKBP5": {
+              "z": 0.39,
+              "lfc": 0.0656,
+              "res": 0.0585
+            },
+            "DUSP6": {
+              "z": 0.0,
+              "lfc": 0.0022,
+              "res": 0.0
+            },
+            "SPRY2": {
+              "z": 0.0,
+              "lfc": 0.0029,
+              "res": 0.0
+            },
+            "FNDC3B": {
+              "z": 0.0,
+              "lfc": -0.0304,
+              "res": 0.0
+            },
+            "VCL": {
+              "z": 0.0,
+              "lfc": -0.0503,
+              "res": 0.0
+            },
+            "ICAM1": {
+              "z": 0.0,
+              "lfc": 0.0049,
+              "res": 0.0
+            }
+          }
+        },
+        {
+          "name": "Fluconazole",
+          "dose_um": 1.0,
+          "off_target_stress": 0.12,
+          "top_up": "MSN, PTPRJ, PTP4A2, TNIP1, SLC25A37, S100A6, PFKFB3, ANGPTL4, PDK3, RALB",
+          "top_down": "NABP1, TM4SF1, IGFBP4, EGR1, MT-CO3, MT-CO1, PABPC1, ZSWIM6, FOSB, MT-CYB",
+          "inference_s": "7.8s",
+          "prompt_sha256": "35e8d0b6fda896bfcd3ac84dbced57996f34620e8ba43d49828f3bc307f0eaf2",
+          "genes": {
+            "NFKBIZ": {
+              "z": 0.0,
+              "lfc": 0.0008,
+              "res": 0.0
+            },
+            "MT2A": {
+              "z": 0.0,
+              "lfc": 0.0578,
+              "res": 0.0
+            },
+            "DUSP1": {
+              "z": 0.0,
+              "lfc": 0.005,
+              "res": 0.0
+            },
+            "CDKN1A": {
+              "z": 0.0,
+              "lfc": -0.0004,
+              "res": 0.0
+            },
+            "FKBP5": {
+              "z": 0.0,
+              "lfc": 0.0071,
+              "res": 0.0
+            },
+            "DUSP6": {
+              "z": 0.0,
+              "lfc": 0.0022,
+              "res": 0.0
+            },
+            "SPRY2": {
+              "z": 0.0,
+              "lfc": 0.0029,
+              "res": 0.0
+            },
+            "FNDC3B": {
+              "z": 0.0,
+              "lfc": -0.0304,
+              "res": 0.0
+            },
+            "VCL": {
+              "z": 0.0,
+              "lfc": -0.0503,
+              "res": 0.0
+            },
+            "ICAM1": {
+              "z": 0.0,
+              "lfc": 0.0049,
+              "res": 0.0
+            }
+          }
+        },
+        {
+          "name": "Climbazole",
+          "dose_um": 1.0,
+          "off_target_stress": 0.12,
+          "top_up": "PFKFB3, GPI, PLEC, AHNAK2, ANKRD11, MSN, TPD52, FTL, TMSB10, RPL18",
+          "top_down": "VCL, IGFBP4, EXT1, PTGS2, KYNU, FNDC3B, EGR1, OSMR, BMAL2, RHCG",
+          "inference_s": "7.7s",
+          "prompt_sha256": "804b2117fa792fa66982c31c724a66089514c11f3aca3e06f85bfffa9028bd31",
+          "genes": {
+            "NFKBIZ": {
+              "z": 0.0,
+              "lfc": 0.0008,
+              "res": 0.0
+            },
+            "MT2A": {
+              "z": 0.0,
+              "lfc": 0.0578,
+              "res": 0.0
+            },
+            "DUSP1": {
+              "z": 0.0,
+              "lfc": 0.005,
+              "res": 0.0
+            },
+            "CDKN1A": {
+              "z": 0.0,
+              "lfc": -0.0004,
+              "res": 0.0
+            },
+            "FKBP5": {
+              "z": 0.0,
+              "lfc": 0.0071,
+              "res": 0.0
+            },
+            "DUSP6": {
+              "z": 0.0,
+              "lfc": 0.0022,
+              "res": 0.0
+            },
+            "SPRY2": {
+              "z": 0.0,
+              "lfc": 0.0029,
+              "res": 0.0
+            },
+            "FNDC3B": {
+              "z": -1.539,
+              "lfc": -0.2612,
+              "res": -0.2308
+            },
+            "VCL": {
+              "z": -1.4,
+              "lfc": -0.2602,
+              "res": -0.21
+            },
+            "ICAM1": {
+              "z": 0.0,
+              "lfc": 0.0049,
+              "res": 0.0
+            }
+          }
+        },
+        {
+          "name": "Trametinib",
+          "dose_um": 1.0,
+          "off_target_stress": 0.12,
+          "top_up": "AKR1C2, RNF213, TXNRD1, ALDH1A1, TNS3, PTPRJ, CFB, ROBO1, SLC39A8, ABCC2",
+          "top_down": "STC1, THSD4, PITPNC1, EFNA5, ITGA2, GRB10, FLNB, FMNL2, EGR1, MT1X",
+          "inference_s": "7.7s",
+          "prompt_sha256": "feb99e1ace2208500d29fecd4cf3a2ac1a544445a1f9a6e91748b26da70966c3",
+          "genes": {
+            "NFKBIZ": {
+              "z": -0.089,
+              "lfc": -0.0125,
+              "res": -0.0133
+            },
+            "MT2A": {
+              "z": -0.843,
+              "lfc": -0.0687,
+              "res": -0.1265
+            },
+            "DUSP1": {
+              "z": 0.0,
+              "lfc": 0.005,
+              "res": 0.0
+            },
+            "CDKN1A": {
+              "z": 0.0,
+              "lfc": -0.0004,
+              "res": 0.0
+            },
+            "FKBP5": {
+              "z": 0.0,
+              "lfc": 0.0071,
+              "res": 0.0
+            },
+            "DUSP6": {
+              "z": 0.0,
+              "lfc": 0.0022,
+              "res": 0.0
+            },
+            "SPRY2": {
+              "z": 0.0,
+              "lfc": 0.0029,
+              "res": 0.0
+            },
+            "FNDC3B": {
+              "z": 0.0,
+              "lfc": -0.0304,
+              "res": 0.0
+            },
+            "VCL": {
+              "z": 0.0,
+              "lfc": -0.0503,
+              "res": 0.0
+            },
+            "ICAM1": {
+              "z": 0.0,
+              "lfc": 0.0049,
+              "res": 0.0
+            }
+          }
+        },
+        {
+          "name": "Dexamethasone",
+          "dose_um": 1.0,
+          "off_target_stress": 0.12,
+          "top_up": "MDM2, PFKFB3, PLEC, MINK1, FLNA, FDXR, TNFRSF10D, PPP2R2C, AHNAK2, MSN",
+          "top_down": "BMAL2, EXT1, IGFBP4, RSPO3, PTGS2, OSMR, EGR1, VCL, EPAS1, ELL2",
+          "inference_s": "7.7s",
+          "prompt_sha256": "608cd5a91f97c679aa556553a8453c0538e6a7645185c0662967059b5012dec2",
+          "genes": {
+            "NFKBIZ": {
+              "z": -0.105,
+              "lfc": -0.0149,
+              "res": -0.0157
+            },
+            "MT2A": {
+              "z": 0.0,
+              "lfc": 0.0578,
+              "res": 0.0
+            },
+            "DUSP1": {
+              "z": 0.0,
+              "lfc": 0.005,
+              "res": 0.0
+            },
+            "CDKN1A": {
+              "z": 0.55,
+              "lfc": 0.0821,
+              "res": 0.0825
+            },
+            "FKBP5": {
+              "z": 0.0,
+              "lfc": 0.0071,
+              "res": 0.0
+            },
+            "DUSP6": {
+              "z": 0.0,
+              "lfc": 0.0022,
+              "res": 0.0
+            },
+            "SPRY2": {
+              "z": 0.0,
+              "lfc": 0.0029,
+              "res": 0.0
+            },
+            "FNDC3B": {
+              "z": -0.138,
+              "lfc": -0.0511,
+              "res": -0.0207
+            },
+            "VCL": {
+              "z": -1.158,
+              "lfc": -0.2239,
+              "res": -0.1736
+            },
+            "ICAM1": {
+              "z": 0.0,
+              "lfc": 0.0049,
+              "res": 0.0
+            }
+          }
+        },
+        {
+          "name": "DMSO",
+          "dose_um": 0.0,
+          "off_target_stress": 0.12,
+          "top_up": "(none)",
+          "top_down": "(none)",
+          "inference_s": "0.0s",
+          "prompt_sha256": null,
+          "genes": {
+            "NFKBIZ": {
+              "z": 0.0,
+              "lfc": 0.0,
+              "res": 0.0
+            },
+            "MT2A": {
+              "z": 0.0,
+              "lfc": 0.0,
+              "res": 0.0
+            },
+            "DUSP1": {
+              "z": 0.0,
+              "lfc": 0.0,
+              "res": 0.0
+            },
+            "CDKN1A": {
+              "z": 0.0,
+              "lfc": 0.0,
+              "res": 0.0
+            },
+            "FKBP5": {
+              "z": 0.0,
+              "lfc": 0.0,
+              "res": 0.0
+            },
+            "DUSP6": {
+              "z": 0.0,
+              "lfc": 0.0,
+              "res": 0.0
+            },
+            "SPRY2": {
+              "z": 0.0,
+              "lfc": 0.0,
+              "res": 0.0
+            },
+            "FNDC3B": {
+              "z": 0.0,
+              "lfc": 0.0,
+              "res": 0.0
+            },
+            "VCL": {
+              "z": 0.0,
+              "lfc": 0.0,
+              "res": 0.0
+            },
+            "ICAM1": {
+              "z": 0.0,
+              "lfc": 0.0,
+              "res": 0.0
+            }
+          }
+        }
+      ],
+      "label": "PartB_A549_cell4_1uM_T0",
+      "elapsed_s": 103.51,
+      "temperature": 0.0,
+      "raw_evidence_file": "raw_evidence/raw-20261207T023419Z-4f93c315_A549.json"
+    }
+  },
+  "part_c_cross_lineage_1uM": {
+    "NCI-H460": {
+      "control_provenance": {
+        "control_resolution_mode": "matched_verified_control",
+        "consumed_control_id": "tahoe100m:smp_1877:95_026_091-lib_1105",
+        "consumed_cell_line": "NCI-H460",
+        "consumed_cellosaurus_id": "CVCL_0459",
+        "consumed_depmap_model_id": null,
+        "consumed_assay_modality": "single_cell_rna_seq",
+        "consumed_source_provider": "tahoebio/Tahoe-100M (Hugging Face DMSO_TF single-cell control)",
+        "consumed_source_url": "https://huggingface.co/datasets/tahoebio/Tahoe-100M",
+        "consumed_source_release": "Tahoe-100M (plate=plate4, sample=smp_1877)",
+        "consumed_transformation": "log1p(count / total_umi * 1543.0) aligned to CellGemma tahoe 19720-gene index",
+        "consumed_control_sha256": "ed525e35530686799ebd85a51b593ff753cd54d1d66d9c2489074a10eca051e0",
+        "decoder_gene_overlap_count": 19720,
+        "decoder_gene_total": 19720,
+        "decoder_gene_overlap_pct": 100.0,
+        "decoder_applied": true
+      },
+      "raw_evidence_sha256": "50570a772980e5bcc4482c563e2913740345d56354e46f6e6a0cf50523f56459",
+      "predictions": [
+        {
+          "name": "Carbazole",
+          "dose_um": 1.0,
+          "off_target_stress": 0.12,
+          "top_up": "GPRC5A, FAM13A, HDAC4, PYGL, NPM1, EEF1A1, HSPA8, ARFGEF3, OBSCN, XXYLT1",
+          "top_down": "CD55, GDA, TM4SF1, IER3, TFPI2, CAST, RPL39, GEN1, TRIP12, H3-3B",
+          "inference_s": "7.6s",
+          "prompt_sha256": "d8cef439e910162f99999f80162da563f24da0100349fefc3b3aee264ed0a5bc",
+          "genes": {
+            "NFKBIZ": {
+              "z": 0.0,
+              "lfc": 0.0008,
+              "res": 0.0
+            },
+            "MT2A": {
+              "z": 0.0,
+              "lfc": 0.0578,
+              "res": 0.0
+            },
+            "DUSP1": {
+              "z": 0.0,
+              "lfc": 0.005,
+              "res": 0.0
+            },
+            "CDKN1A": {
+              "z": 0.0,
+              "lfc": 0.0,
+              "res": 0.0
+            },
+            "FKBP5": {
+              "z": 0.0,
+              "lfc": 0.0071,
+              "res": 0.0
+            },
+            "DUSP6": {
+              "z": 0.0,
+              "lfc": 0.0022,
+              "res": 0.0
+            },
+            "SPRY2": {
+              "z": 0.0,
+              "lfc": 0.0029,
+              "res": 0.0
+            },
+            "FNDC3B": {
+              "z": 0.0,
+              "lfc": -0.0304,
+              "res": 0.0
+            },
+            "VCL": {
+              "z": 0.0,
+              "lfc": -0.0503,
+              "res": 0.0
+            },
+            "ICAM1": {
+              "z": 0.0,
+              "lfc": 0.0049,
+              "res": 0.0
+            }
+          }
+        },
+        {
+          "name": "Ketoconazole",
+          "dose_um": 1.0,
+          "off_target_stress": 0.12,
+          "top_up": "PABPC1, B2M, HSPA8, TMSB10, EIF1, RPS26, P4HB, RPL3, EEF2, RPS16",
+          "top_down": "CD55, PDE4D, PDE10A, DGKD, EPB41L3, GDA, SRGN, CEP170, COL5A2, AUTS2",
+          "inference_s": "7.6s",
+          "prompt_sha256": "8392e601db57db7234ffc291d8fbae89178ca5fdce685eb10c0cd7e998b0361a",
+          "genes": {
+            "NFKBIZ": {
+              "z": 0.0,
+              "lfc": 0.0008,
+              "res": 0.0
+            },
+            "MT2A": {
+              "z": 0.0,
+              "lfc": 0.0578,
+              "res": 0.0
+            },
+            "DUSP1": {
+              "z": 0.0,
+              "lfc": 0.005,
+              "res": 0.0
+            },
+            "CDKN1A": {
+              "z": 0.0,
+              "lfc": 0.0,
+              "res": 0.0
+            },
+            "FKBP5": {
+              "z": 0.0,
+              "lfc": 0.0071,
+              "res": 0.0
+            },
+            "DUSP6": {
+              "z": 0.0,
+              "lfc": 0.0022,
+              "res": 0.0
+            },
+            "SPRY2": {
+              "z": 0.0,
+              "lfc": 0.0029,
+              "res": 0.0
+            },
+            "FNDC3B": {
+              "z": 0.0,
+              "lfc": -0.0304,
+              "res": 0.0
+            },
+            "VCL": {
+              "z": 0.0,
+              "lfc": -0.0503,
+              "res": 0.0
+            },
+            "ICAM1": {
+              "z": 0.0,
+              "lfc": 0.0049,
+              "res": 0.0
+            }
+          }
+        },
+        {
+          "name": "Ciclopirox",
+          "dose_um": 1.0,
+          "off_target_stress": 0.12,
+          "top_up": "B2M, TMSB10, GAPDH, PTMA, RPL31, RPL7A, RPS24, RPL19, RPL26, RPLP2",
+          "top_down": "PDE4D, CD55, PDE10A, PSD3, PCBP3, AUTS2, NALF1, TTC28, MAML3, GDA",
+          "inference_s": "7.7s",
+          "prompt_sha256": "df9b152e21cb7f4f59b80e2c0ac670c887b4f92987906dd2e17992292f34c71c",
+          "genes": {
+            "NFKBIZ": {
+              "z": 0.0,
+              "lfc": 0.0008,
+              "res": 0.0
+            },
+            "MT2A": {
+              "z": 0.0,
+              "lfc": 0.0578,
+              "res": 0.0
+            },
+            "DUSP1": {
+              "z": 0.0,
+              "lfc": 0.005,
+              "res": 0.0
+            },
+            "CDKN1A": {
+              "z": 0.0,
+              "lfc": 0.0,
+              "res": 0.0
+            },
+            "FKBP5": {
+              "z": 0.0,
+              "lfc": 0.0071,
+              "res": 0.0
+            },
+            "DUSP6": {
+              "z": 0.0,
+              "lfc": 0.0022,
+              "res": 0.0
+            },
+            "SPRY2": {
+              "z": 0.0,
+              "lfc": 0.0029,
+              "res": 0.0
+            },
+            "FNDC3B": {
+              "z": -1.013,
+              "lfc": -0.1824,
+              "res": -0.152
+            },
+            "VCL": {
+              "z": 0.0,
+              "lfc": -0.0503,
+              "res": 0.0
+            },
+            "ICAM1": {
+              "z": 0.0,
+              "lfc": 0.0049,
+              "res": 0.0
+            }
+          }
+        },
+        {
+          "name": "Zinc pyrithione",
+          "dose_um": 1.0,
+          "off_target_stress": 0.12,
+          "top_up": "RPL26, NPM1, RPL19, RPS12, RPS3, PTMA, RPL31, RPS19, RPS27, RPL23",
+          "top_down": "TTC28, CD55, PDE4D, LSAMP, NRCAM, COL4A5, SOS2, RBMS3, TAS2R14, NALF1",
+          "inference_s": "7.7s",
+          "prompt_sha256": "b3c6fef38f60402941d4bb69224675cc116dc996139873c53554ffe70755d5a5",
+          "genes": {
+            "NFKBIZ": {
+              "z": 0.0,
+              "lfc": 0.0008,
+              "res": 0.0
+            },
+            "MT2A": {
+              "z": 0.0,
+              "lfc": 0.0578,
+              "res": 0.0
+            },
+            "DUSP1": {
+              "z": 0.0,
+              "lfc": 0.005,
+              "res": 0.0
+            },
+            "CDKN1A": {
+              "z": 0.0,
+              "lfc": 0.0,
+              "res": 0.0
+            },
+            "FKBP5": {
+              "z": 0.0,
+              "lfc": 0.0071,
+              "res": 0.0
+            },
+            "DUSP6": {
+              "z": 0.0,
+              "lfc": 0.0022,
+              "res": 0.0
+            },
+            "SPRY2": {
+              "z": 0.0,
+              "lfc": 0.0029,
+              "res": 0.0
+            },
+            "FNDC3B": {
+              "z": 0.0,
+              "lfc": -0.0304,
+              "res": 0.0
+            },
+            "VCL": {
+              "z": 0.0,
+              "lfc": -0.0503,
+              "res": 0.0
+            },
+            "ICAM1": {
+              "z": 0.0,
+              "lfc": 0.0049,
+              "res": 0.0
+            }
+          }
+        },
+        {
+          "name": "Clobetasol propionate",
+          "dose_um": 1.0,
+          "off_target_stress": 0.12,
+          "top_up": "SLC7A2, WDFY2, PHF20, IGF1R, SORBS2, AGTPBP1, TAF15, CSNK1A1, ANKRD28, HIPK2",
+          "top_down": "CD55, DOCK4, LSAMP, IL6, PSD3, PAK3, CEP170, FKBP1A, ASPH, CALM1",
+          "inference_s": "7.6s",
+          "prompt_sha256": "cc98c980ea9f3642fdaa92b15a386de48441e3d0d6a5c322f0dc7343c776acf3",
+          "genes": {
+            "NFKBIZ": {
+              "z": 0.0,
+              "lfc": 0.0008,
+              "res": 0.0
+            },
+            "MT2A": {
+              "z": 0.0,
+              "lfc": 0.0578,
+              "res": 0.0
+            },
+            "DUSP1": {
+              "z": 0.0,
+              "lfc": 0.005,
+              "res": 0.0
+            },
+            "CDKN1A": {
+              "z": 0.0,
+              "lfc": 0.0,
+              "res": 0.0
+            },
+            "FKBP5": {
+              "z": 0.386,
+              "lfc": 0.065,
+              "res": 0.0579
+            },
+            "DUSP6": {
+              "z": -0.116,
+              "lfc": -0.0153,
+              "res": -0.0175
+            },
+            "SPRY2": {
+              "z": 0.0,
+              "lfc": 0.0029,
+              "res": 0.0
+            },
+            "FNDC3B": {
+              "z": 0.0,
+              "lfc": -0.0304,
+              "res": 0.0
+            },
+            "VCL": {
+              "z": 0.0,
+              "lfc": -0.0503,
+              "res": 0.0
+            },
+            "ICAM1": {
+              "z": 0.0,
+              "lfc": 0.0049,
+              "res": 0.0
+            }
+          }
+        },
+        {
+          "name": "Fluconazole",
+          "dose_um": 1.0,
+          "off_target_stress": 0.12,
+          "top_up": "ST7, YAP1, SYNCRIP, GIGYF2, ZFC3H1, TAF15, PUM2, ZNF292, NPM1, AVL9",
+          "top_down": "MT-ND2, MT-ND1, SRGN, TFPI2, MT-ND5, MT-CO3, MT-CYB, CALM1, RRBP1, PFN1",
+          "inference_s": "7.7s",
+          "prompt_sha256": "8de606c2807197f42baf50a0ca8a3dfb035a3c6cb867660ebcc20ee4df53b719",
+          "genes": {
+            "NFKBIZ": {
+              "z": 0.0,
+              "lfc": 0.0008,
+              "res": 0.0
+            },
+            "MT2A": {
+              "z": 0.0,
+              "lfc": 0.0578,
+              "res": 0.0
+            },
+            "DUSP1": {
+              "z": 0.0,
+              "lfc": 0.005,
+              "res": 0.0
+            },
+            "CDKN1A": {
+              "z": 0.0,
+              "lfc": 0.0,
+              "res": 0.0
+            },
+            "FKBP5": {
+              "z": 0.0,
+              "lfc": 0.0071,
+              "res": 0.0
+            },
+            "DUSP6": {
+              "z": 0.0,
+              "lfc": 0.0022,
+              "res": 0.0
+            },
+            "SPRY2": {
+              "z": 0.0,
+              "lfc": 0.0029,
+              "res": 0.0
+            },
+            "FNDC3B": {
+              "z": 0.0,
+              "lfc": -0.0304,
+              "res": 0.0
+            },
+            "VCL": {
+              "z": 0.0,
+              "lfc": -0.0503,
+              "res": 0.0
+            },
+            "ICAM1": {
+              "z": 0.0,
+              "lfc": 0.0049,
+              "res": 0.0
+            }
+          }
+        },
+        {
+          "name": "Climbazole",
+          "dose_um": 1.0,
+          "off_target_stress": 0.12,
+          "top_up": "B2M, RPL26, RPL19, TMSB10, RPS12, RPL31, RPS27, RPL35A, RPL23, RPS19",
+          "top_down": "CD55, MT-ND1, PDE10A, TTC28, NRCAM, SOS2, CDH13, DOCK5, COL4A5, SLCO4A1",
+          "inference_s": "7.8s",
+          "prompt_sha256": "91512a72cd753626d2a2549cea2d87e80f734ff0c888678fe77e7fe595ea9c45",
+          "genes": {
+            "NFKBIZ": {
+              "z": 0.0,
+              "lfc": 0.0008,
+              "res": 0.0
+            },
+            "MT2A": {
+              "z": 0.0,
+              "lfc": 0.0578,
+              "res": 0.0
+            },
+            "DUSP1": {
+              "z": 0.0,
+              "lfc": 0.005,
+              "res": 0.0
+            },
+            "CDKN1A": {
+              "z": 0.0,
+              "lfc": 0.0,
+              "res": 0.0
+            },
+            "FKBP5": {
+              "z": 0.0,
+              "lfc": 0.0071,
+              "res": 0.0
+            },
+            "DUSP6": {
+              "z": 0.0,
+              "lfc": 0.0022,
+              "res": 0.0
+            },
+            "SPRY2": {
+              "z": 0.0,
+              "lfc": 0.0029,
+              "res": 0.0
+            },
+            "FNDC3B": {
+              "z": 0.0,
+              "lfc": -0.0304,
+              "res": 0.0
+            },
+            "VCL": {
+              "z": 0.0,
+              "lfc": -0.0503,
+              "res": 0.0
+            },
+            "ICAM1": {
+              "z": 0.0,
+              "lfc": 0.0049,
+              "res": 0.0
+            }
+          }
+        },
+        {
+          "name": "Trametinib",
+          "dose_um": 1.0,
+          "off_target_stress": 0.12,
+          "top_up": "PDE3A, AGTPBP1, CTNNA1, RORA, DST, ANXA2, NEK7, ZEB2, ABLIM1, TGFBI",
+          "top_down": "MT2A, DOCK4, SLCO4A1, EFNA5, PSD3, PRKAA2, CTSC, NRCAM, FKBP1A, NPAS2",
+          "inference_s": "7.7s",
+          "prompt_sha256": "c7cce6eb6af21c234fe9e403f6ffa1675cd0dbf034dc9e8aee7597eca6580d09",
+          "genes": {
+            "NFKBIZ": {
+              "z": 0.0,
+              "lfc": 0.0008,
+              "res": 0.0
+            },
+            "MT2A": {
+              "z": -1.594,
+              "lfc": -0.1813,
+              "res": -0.2391
+            },
+            "DUSP1": {
+              "z": 0.0,
+              "lfc": 0.005,
+              "res": 0.0
+            },
+            "CDKN1A": {
+              "z": 0.0,
+              "lfc": 0.0,
+              "res": 0.0
+            },
+            "FKBP5": {
+              "z": 0.0,
+              "lfc": 0.0071,
+              "res": 0.0
+            },
+            "DUSP6": {
+              "z": 0.0,
+              "lfc": 0.0022,
+              "res": 0.0
+            },
+            "SPRY2": {
+              "z": 0.0,
+              "lfc": 0.0029,
+              "res": 0.0
+            },
+            "FNDC3B": {
+              "z": 0.0,
+              "lfc": -0.0304,
+              "res": 0.0
+            },
+            "VCL": {
+              "z": 0.0,
+              "lfc": -0.0503,
+              "res": 0.0
+            },
+            "ICAM1": {
+              "z": 0.0,
+              "lfc": 0.0049,
+              "res": 0.0
+            }
+          }
+        },
+        {
+          "name": "Dexamethasone",
+          "dose_um": 1.0,
+          "off_target_stress": 0.12,
+          "top_up": "TAF15, GIGYF2, DENND1A, SND1, HDAC4, KANSL1, SP3, CCNY, PPFIA4, CABIN1",
+          "top_down": "CD55, VIM, GAPDH, SRGN, ALDOA, TFPI2, IER3, CYP1B1, RPL27A, RPL39",
+          "inference_s": "7.6s",
+          "prompt_sha256": "23710812ae509c17350e8058ad4e9ff1f82cbff5bb849e2dee638271144159c8",
+          "genes": {
+            "NFKBIZ": {
+              "z": 0.0,
+              "lfc": 0.0008,
+              "res": 0.0
+            },
+            "MT2A": {
+              "z": 0.0,
+              "lfc": 0.0578,
+              "res": 0.0
+            },
+            "DUSP1": {
+              "z": 0.0,
+              "lfc": 0.005,
+              "res": 0.0
+            },
+            "CDKN1A": {
+              "z": 0.0,
+              "lfc": 0.0,
+              "res": 0.0
+            },
+            "FKBP5": {
+              "z": 0.0,
+              "lfc": 0.0071,
+              "res": 0.0
+            },
+            "DUSP6": {
+              "z": 0.0,
+              "lfc": 0.0022,
+              "res": 0.0
+            },
+            "SPRY2": {
+              "z": 0.0,
+              "lfc": 0.0029,
+              "res": 0.0
+            },
+            "FNDC3B": {
+              "z": 0.0,
+              "lfc": -0.0304,
+              "res": 0.0
+            },
+            "VCL": {
+              "z": 0.0,
+              "lfc": -0.0503,
+              "res": 0.0
+            },
+            "ICAM1": {
+              "z": 0.0,
+              "lfc": 0.0049,
+              "res": 0.0
+            }
+          }
+        },
+        {
+          "name": "DMSO",
+          "dose_um": 0.0,
+          "off_target_stress": 0.12,
+          "top_up": "(none)",
+          "top_down": "(none)",
+          "inference_s": "0.0s",
+          "prompt_sha256": null,
+          "genes": {
+            "NFKBIZ": {
+              "z": 0.0,
+              "lfc": 0.0,
+              "res": 0.0
+            },
+            "MT2A": {
+              "z": 0.0,
+              "lfc": 0.0,
+              "res": 0.0
+            },
+            "DUSP1": {
+              "z": 0.0,
+              "lfc": 0.0,
+              "res": 0.0
+            },
+            "CDKN1A": {
+              "z": 0.0,
+              "lfc": 0.0,
+              "res": 0.0
+            },
+            "FKBP5": {
+              "z": 0.0,
+              "lfc": 0.0,
+              "res": 0.0
+            },
+            "DUSP6": {
+              "z": 0.0,
+              "lfc": 0.0,
+              "res": 0.0
+            },
+            "SPRY2": {
+              "z": 0.0,
+              "lfc": 0.0,
+              "res": 0.0
+            },
+            "FNDC3B": {
+              "z": 0.0,
+              "lfc": 0.0,
+              "res": 0.0
+            },
+            "VCL": {
+              "z": 0.0,
+              "lfc": 0.0,
+              "res": 0.0
+            },
+            "ICAM1": {
+              "z": 0.0,
+              "lfc": 0.0,
+              "res": 0.0
+            }
+          }
+        }
+      ],
+      "label": "PartC_NCI-H460_1uM_T0_INV01",
+      "elapsed_s": 69.04,
+      "temperature": 0.0,
+      "raw_evidence_file": "raw_evidence/raw-20261207T023528Z-0735faf1_NCI-H460.json"
+    },
+    "HS-578T": {
+      "control_provenance": {
+        "control_resolution_mode": "matched_verified_control",
+        "consumed_control_id": "tahoe100m:smp_1878:96_172_100-lib_1105",
+        "consumed_cell_line": "HS-578T",
+        "consumed_cellosaurus_id": "CVCL_0332",
+        "consumed_depmap_model_id": null,
+        "consumed_assay_modality": "single_cell_rna_seq",
+        "consumed_source_provider": "tahoebio/Tahoe-100M (Hugging Face DMSO_TF single-cell control)",
+        "consumed_source_url": "https://huggingface.co/datasets/tahoebio/Tahoe-100M",
+        "consumed_source_release": "Tahoe-100M (plate=plate4, sample=smp_1878)",
+        "consumed_transformation": "log1p(count / total_umi * 1543.0) aligned to CellGemma tahoe 19720-gene index",
+        "consumed_control_sha256": "32f3dff76e9eb15cc7c7e689c2f932a2009c987700e32a7de47ffed660818c1b",
+        "decoder_gene_overlap_count": 19720,
+        "decoder_gene_total": 19720,
+        "decoder_gene_overlap_pct": 100.0,
+        "decoder_applied": true
+      },
+      "raw_evidence_sha256": "302855a69d6017f432bcd740b0cada63246041c65256e18eb24641a129e33053",
+      "predictions": [
+        {
+          "name": "Carbazole",
+          "dose_um": 1.0,
+          "off_target_stress": 0.12,
+          "top_up": "PABPC1, COL6A1, VEGFA, HSPA8, MATR3, NCOR2, ZMIZ1, CYB5R3, SNRNP70, LRP1",
+          "top_down": "SOCS5, SLC38A2, ENO1, MID1, ACTR10, RBBP6, KANSL2, NDUFA12, NKAPD1, LSM8",
+          "inference_s": "7.6s",
+          "prompt_sha256": "4c15eefbbb6cb3c0a5023cf90ae0c71fa22a11570939a729d37e79a8c0412578",
+          "genes": {
+            "NFKBIZ": {
+              "z": -0.006,
+              "lfc": 0.0,
+              "res": -0.0008
+            },
+            "MT2A": {
+              "z": 0.0,
+              "lfc": 0.0578,
+              "res": 0.0
+            },
+            "DUSP1": {
+              "z": 0.0,
+              "lfc": 0.005,
+              "res": 0.0
+            },
+            "CDKN1A": {
+              "z": 0.0,
+              "lfc": 0.0,
+              "res": 0.0
+            },
+            "FKBP5": {
+              "z": 0.0,
+              "lfc": 0.0071,
+              "res": 0.0
+            },
+            "DUSP6": {
+              "z": 0.0,
+              "lfc": 0.0022,
+              "res": 0.0
+            },
+            "SPRY2": {
+              "z": 0.0,
+              "lfc": 0.0029,
+              "res": 0.0
+            },
+            "FNDC3B": {
+              "z": 0.0,
+              "lfc": -0.0304,
+              "res": 0.0
+            },
+            "VCL": {
+              "z": 0.0,
+              "lfc": -0.0503,
+              "res": 0.0
+            },
+            "ICAM1": {
+              "z": 0.0,
+              "lfc": 0.0049,
+              "res": 0.0
+            }
+          }
+        },
+        {
+          "name": "Ketoconazole",
+          "dose_um": 1.0,
+          "off_target_stress": 0.12,
+          "top_up": "PABPC1, COL6A1, SNRNP70, HSPA8, NCOR2, ZMIZ1, VEGFA, SLC6A6, CYB5R3, LAMB2",
+          "top_down": "MYO19, PACRGL, YWHAH, RND3, H1-4, RBBP6, KANSL2, DTNBP1, HNRNPH1, ZNF37A",
+          "inference_s": "7.6s",
+          "prompt_sha256": "bebecaa3ad895d1e42a463e22a167fa3339067bf5dd0828e99235aafc707007b",
+          "genes": {
+            "NFKBIZ": {
+              "z": -0.006,
+              "lfc": 0.0,
+              "res": -0.0008
+            },
+            "MT2A": {
+              "z": 0.0,
+              "lfc": 0.0578,
+              "res": 0.0
+            },
+            "DUSP1": {
+              "z": 0.0,
+              "lfc": 0.005,
+              "res": 0.0
+            },
+            "CDKN1A": {
+              "z": 0.0,
+              "lfc": 0.0,
+              "res": 0.0
+            },
+            "FKBP5": {
+              "z": 0.0,
+              "lfc": 0.0071,
+              "res": 0.0
+            },
+            "DUSP6": {
+              "z": -0.127,
+              "lfc": -0.0169,
+              "res": -0.0191
+            },
+            "SPRY2": {
+              "z": 0.0,
+              "lfc": 0.0029,
+              "res": 0.0
+            },
+            "FNDC3B": {
+              "z": 0.0,
+              "lfc": -0.0304,
+              "res": 0.0
+            },
+            "VCL": {
+              "z": 0.0,
+              "lfc": -0.0503,
+              "res": 0.0
+            },
+            "ICAM1": {
+              "z": 0.0,
+              "lfc": 0.0049,
+              "res": 0.0
+            }
+          }
+        },
+        {
+          "name": "Ciclopirox",
+          "dose_um": 1.0,
+          "off_target_stress": 0.12,
+          "top_up": "MYH9, PABPC1, GAPDH, MT2A, RPL8, EIF1, RPL5, EEF2, UBC, NPM1",
+          "top_down": "PSD3, GRB10, LPP, ATXN1, ZBTB20, FBXL2, VEGFC, RGS17, DPYD, TMEM45A",
+          "inference_s": "7.6s",
+          "prompt_sha256": "8418998009e41656b894f523cb984e16830b6ba8db01aa1485a049134d4a28ec",
+          "genes": {
+            "NFKBIZ": {
+              "z": 0.0,
+              "lfc": 0.0008,
+              "res": 0.0
+            },
+            "MT2A": {
+              "z": 0.746,
+              "lfc": 0.1697,
+              "res": 0.1119
+            },
+            "DUSP1": {
+              "z": 0.0,
+              "lfc": 0.005,
+              "res": 0.0
+            },
+            "CDKN1A": {
+              "z": 0.0,
+              "lfc": 0.0,
+              "res": 0.0
+            },
+            "FKBP5": {
+              "z": 0.0,
+              "lfc": 0.0071,
+              "res": 0.0
+            },
+            "DUSP6": {
+              "z": 0.0,
+              "lfc": 0.0022,
+              "res": 0.0
+            },
+            "SPRY2": {
+              "z": 0.0,
+              "lfc": 0.0029,
+              "res": 0.0
+            },
+            "FNDC3B": {
+              "z": 0.0,
+              "lfc": -0.0304,
+              "res": 0.0
+            },
+            "VCL": {
+              "z": 0.0,
+              "lfc": -0.0503,
+              "res": 0.0
+            },
+            "ICAM1": {
+              "z": 0.0,
+              "lfc": 0.0049,
+              "res": 0.0
+            }
+          }
+        },
+        {
+          "name": "Zinc pyrithione",
+          "dose_um": 1.0,
+          "off_target_stress": 0.12,
+          "top_up": "CADM1, SPTBN1, MYH9, NPM1, PTMA, MT2A, DSTN, TLN1, VEGFA, PLEC",
+          "top_down": "PFKFB4, TMEM45A, RGS17, DPYD, ZBTB20, SUPT3H, RFX7, ATXN1, NREP, FRMD5",
+          "inference_s": "7.6s",
+          "prompt_sha256": "ae37f8d2ee95579dbc8cbf626a080f9ccb6b727837431dae6d3659d8391d9f13",
+          "genes": {
+            "NFKBIZ": {
+              "z": 0.0,
+              "lfc": 0.0008,
+              "res": 0.0
+            },
+            "MT2A": {
+              "z": 0.69,
+              "lfc": 0.1613,
+              "res": 0.1035
+            },
+            "DUSP1": {
+              "z": 0.0,
+              "lfc": 0.005,
+              "res": 0.0
+            },
+            "CDKN1A": {
+              "z": 0.0,
+              "lfc": 0.0,
+              "res": 0.0
+            },
+            "FKBP5": {
+              "z": 0.0,
+              "lfc": 0.0071,
+              "res": 0.0
+            },
+            "DUSP6": {
+              "z": 0.0,
+              "lfc": 0.0022,
+              "res": 0.0
+            },
+            "SPRY2": {
+              "z": 0.0,
+              "lfc": 0.0029,
+              "res": 0.0
+            },
+            "FNDC3B": {
+              "z": 0.0,
+              "lfc": -0.0304,
+              "res": 0.0
+            },
+            "VCL": {
+              "z": 0.0,
+              "lfc": -0.0503,
+              "res": 0.0
+            },
+            "ICAM1": {
+              "z": 0.0,
+              "lfc": 0.0049,
+              "res": 0.0
+            }
+          }
+        },
+        {
+          "name": "Clobetasol propionate",
+          "dose_um": 1.0,
+          "off_target_stress": 0.12,
+          "top_up": "HIPK2, ERRFI1, FTH1, COL6A3, MT2A, LOX, MAML2, MT1X, ATP1B3, ZFHX3",
+          "top_down": "KCNMA1, EXT1, CD44, SLC41A2, NR3C2, SOCS5, FRMD5, VEGFC, NDRG1, LHFPL2",
+          "inference_s": "7.6s",
+          "prompt_sha256": "b336c02372ff028bc853b0de826ab1996bf0fc71f34b7a427c99f154cc02e0b6",
+          "genes": {
+            "NFKBIZ": {
+              "z": 0.0,
+              "lfc": 0.0008,
+              "res": 0.0
+            },
+            "MT2A": {
+              "z": 0.719,
+              "lfc": 0.1656,
+              "res": 0.1078
+            },
+            "DUSP1": {
+              "z": 0.0,
+              "lfc": 0.005,
+              "res": 0.0
+            },
+            "CDKN1A": {
+              "z": 0.0,
+              "lfc": 0.0,
+              "res": 0.0
+            },
+            "FKBP5": {
+              "z": 0.0,
+              "lfc": 0.0071,
+              "res": 0.0
+            },
+            "DUSP6": {
+              "z": 0.0,
+              "lfc": 0.0022,
+              "res": 0.0
+            },
+            "SPRY2": {
+              "z": 0.0,
+              "lfc": 0.0029,
+              "res": 0.0
+            },
+            "FNDC3B": {
+              "z": 0.0,
+              "lfc": -0.0304,
+              "res": 0.0
+            },
+            "VCL": {
+              "z": 0.0,
+              "lfc": -0.0503,
+              "res": 0.0
+            },
+            "ICAM1": {
+              "z": 0.0,
+              "lfc": 0.0049,
+              "res": 0.0
+            }
+          }
+        },
+        {
+          "name": "Fluconazole",
+          "dose_um": 1.0,
+          "off_target_stress": 0.12,
+          "top_up": "CADM1, MRTFA, DYRK1A, PPP2R2A, MYH9, RIPK4, AHDC1, GADD45B, TOP2B, CTNNB1",
+          "top_down": "GAPDH, VIM, MARCKS, TUBB, MT-CO3, RPS11, TGFBI, IFITM3, VDAC1, MT-ATP6",
+          "inference_s": "7.6s",
+          "prompt_sha256": "4ec10a592d2e2ed877a171f6cc2226a7fabf0a2d9fc57aff9352109861fed566",
+          "genes": {
+            "NFKBIZ": {
+              "z": 0.0,
+              "lfc": 0.0008,
+              "res": 0.0
+            },
+            "MT2A": {
+              "z": 0.0,
+              "lfc": 0.0578,
+              "res": 0.0
+            },
+            "DUSP1": {
+              "z": 0.0,
+              "lfc": 0.005,
+              "res": 0.0
+            },
+            "CDKN1A": {
+              "z": 0.0,
+              "lfc": 0.0,
+              "res": 0.0
+            },
+            "FKBP5": {
+              "z": 0.0,
+              "lfc": 0.0071,
+              "res": 0.0
+            },
+            "DUSP6": {
+              "z": 0.0,
+              "lfc": 0.0022,
+              "res": 0.0
+            },
+            "SPRY2": {
+              "z": 0.0,
+              "lfc": 0.0029,
+              "res": 0.0
+            },
+            "FNDC3B": {
+              "z": 0.0,
+              "lfc": -0.0304,
+              "res": 0.0
+            },
+            "VCL": {
+              "z": 0.0,
+              "lfc": -0.0503,
+              "res": 0.0
+            },
+            "ICAM1": {
+              "z": 0.0,
+              "lfc": 0.0049,
+              "res": 0.0
+            }
+          }
+        },
+        {
+          "name": "Climbazole",
+          "dose_um": 1.0,
+          "off_target_stress": 0.12,
+          "top_up": "CADM1, MYH9, GADD45B, BHLHE40, PPP1R15A, DSTN, PABPC1, EEF2, ACSL3, YBX1",
+          "top_down": "SOCS5, SLC38A2, TFPI, PLOD2, FBXL2, NF1, MBD5, ZBTB20, RGS17, CFAP20DC",
+          "inference_s": "7.6s",
+          "prompt_sha256": "41da845c4f64901476a1f3d8c386e8540f3be6fb0e9d2f7d93edcc045c5846d6",
+          "genes": {
+            "NFKBIZ": {
+              "z": 0.0,
+              "lfc": 0.0008,
+              "res": 0.0
+            },
+            "MT2A": {
+              "z": 0.0,
+              "lfc": 0.0578,
+              "res": 0.0
+            },
+            "DUSP1": {
+              "z": 0.0,
+              "lfc": 0.005,
+              "res": 0.0
+            },
+            "CDKN1A": {
+              "z": 0.0,
+              "lfc": 0.0,
+              "res": 0.0
+            },
+            "FKBP5": {
+              "z": 0.0,
+              "lfc": 0.0071,
+              "res": 0.0
+            },
+            "DUSP6": {
+              "z": 0.0,
+              "lfc": 0.0022,
+              "res": 0.0
+            },
+            "SPRY2": {
+              "z": 0.0,
+              "lfc": 0.0029,
+              "res": 0.0
+            },
+            "FNDC3B": {
+              "z": 0.0,
+              "lfc": -0.0304,
+              "res": 0.0
+            },
+            "VCL": {
+              "z": 0.0,
+              "lfc": -0.0503,
+              "res": 0.0
+            },
+            "ICAM1": {
+              "z": 0.0,
+              "lfc": 0.0049,
+              "res": 0.0
+            }
+          }
+        },
+        {
+          "name": "Trametinib",
+          "dose_um": 1.0,
+          "off_target_stress": 0.12,
+          "top_up": "MYH9, SPTBN1, NCOR2, DPYSL3, MEF2A, LRRFIP1, MRTFA, CTNND1, TRAM2, IFI6",
+          "top_down": "RPS21, ZBTB38, RPL30, RPLP0, RPLP1, SOCS5, RPS11, LIMS1, TFPI, FBXO11",
+          "inference_s": "7.6s",
+          "prompt_sha256": "2cc750a11d3212982aae91f51feda2caea5543391282c616acceaf54465b9059",
+          "genes": {
+            "NFKBIZ": {
+              "z": 0.0,
+              "lfc": 0.0008,
+              "res": 0.0
+            },
+            "MT2A": {
+              "z": 0.0,
+              "lfc": 0.0578,
+              "res": 0.0
+            },
+            "DUSP1": {
+              "z": 0.0,
+              "lfc": 0.005,
+              "res": 0.0
+            },
+            "CDKN1A": {
+              "z": 0.0,
+              "lfc": 0.0,
+              "res": 0.0
+            },
+            "FKBP5": {
+              "z": 0.0,
+              "lfc": 0.0071,
+              "res": 0.0
+            },
+            "DUSP6": {
+              "z": -0.082,
+              "lfc": -0.0101,
+              "res": -0.0123
+            },
+            "SPRY2": {
+              "z": 0.0,
+              "lfc": 0.0029,
+              "res": 0.0
+            },
+            "FNDC3B": {
+              "z": 0.0,
+              "lfc": -0.0304,
+              "res": 0.0
+            },
+            "VCL": {
+              "z": 0.0,
+              "lfc": -0.0503,
+              "res": 0.0
+            },
+            "ICAM1": {
+              "z": 0.0,
+              "lfc": 0.0049,
+              "res": 0.0
+            }
+          }
+        },
+        {
+          "name": "Dexamethasone",
+          "dose_um": 1.0,
+          "off_target_stress": 0.12,
+          "top_up": "MYH9, CADM1, MRTFA, ZMIZ1, PLEC, SPTBN1, NCOR2, HIPK2, CABIN1, UBR4",
+          "top_down": "RPS21, MT-CO3, ALDOA, TUBB, VDAC1, MARCKS, IFITM3, GAPDH, TMSB10, SH3BGRL3",
+          "inference_s": "8.4s",
+          "prompt_sha256": "d4e74ce50dd316fb87da28b2ca5685a82f0f0af9e84145d43597f4523adf42e9",
+          "genes": {
+            "NFKBIZ": {
+              "z": 0.0,
+              "lfc": 0.0008,
+              "res": 0.0
+            },
+            "MT2A": {
+              "z": 0.0,
+              "lfc": 0.0578,
+              "res": 0.0
+            },
+            "DUSP1": {
+              "z": 0.0,
+              "lfc": 0.005,
+              "res": 0.0
+            },
+            "CDKN1A": {
+              "z": 0.0,
+              "lfc": 0.0,
+              "res": 0.0
+            },
+            "FKBP5": {
+              "z": 0.0,
+              "lfc": 0.0071,
+              "res": 0.0
+            },
+            "DUSP6": {
+              "z": 0.0,
+              "lfc": 0.0022,
+              "res": 0.0
+            },
+            "SPRY2": {
+              "z": 0.0,
+              "lfc": 0.0029,
+              "res": 0.0
+            },
+            "FNDC3B": {
+              "z": 0.0,
+              "lfc": -0.0304,
+              "res": 0.0
+            },
+            "VCL": {
+              "z": 0.0,
+              "lfc": -0.0503,
+              "res": 0.0
+            },
+            "ICAM1": {
+              "z": 0.0,
+              "lfc": 0.0049,
+              "res": 0.0
+            }
+          }
+        },
+        {
+          "name": "DMSO",
+          "dose_um": 0.0,
+          "off_target_stress": 0.12,
+          "top_up": "(none)",
+          "top_down": "(none)",
+          "inference_s": "0.0s",
+          "prompt_sha256": null,
+          "genes": {
+            "NFKBIZ": {
+              "z": 0.0,
+              "lfc": 0.0,
+              "res": 0.0
+            },
+            "MT2A": {
+              "z": 0.0,
+              "lfc": 0.0,
+              "res": 0.0
+            },
+            "DUSP1": {
+              "z": 0.0,
+              "lfc": 0.0,
+              "res": 0.0
+            },
+            "CDKN1A": {
+              "z": 0.0,
+              "lfc": 0.0,
+              "res": 0.0
+            },
+            "FKBP5": {
+              "z": 0.0,
+              "lfc": 0.0,
+              "res": 0.0
+            },
+            "DUSP6": {
+              "z": 0.0,
+              "lfc": 0.0,
+              "res": 0.0
+            },
+            "SPRY2": {
+              "z": 0.0,
+              "lfc": 0.0,
+              "res": 0.0
+            },
+            "FNDC3B": {
+              "z": 0.0,
+              "lfc": 0.0,
+              "res": 0.0
+            },
+            "VCL": {
+              "z": 0.0,
+              "lfc": 0.0,
+              "res": 0.0
+            },
+            "ICAM1": {
+              "z": 0.0,
+              "lfc": 0.0,
+              "res": 0.0
+            }
+          }
+        }
+      ],
+      "label": "PartC_HS-578T_1uM_T0_INV01",
+      "elapsed_s": 69.25,
+      "temperature": 0.0,
+      "raw_evidence_file": "raw_evidence/raw-20261207T023638Z-e984f6fa_HS-578T.json"
+    }
+  },
+  "part_d_seed_stability_T07": [
+    {
+      "control_provenance": {
+        "control_resolution_mode": "legacy_tahoe_default",
+        "requested_cell_line": "A549",
+        "consumed_control_id": "95_006_105-lib_1873",
+        "consumed_cell_line": "A549",
+        "consumed_cellosaurus_id": "CVCL_0023",
+        "consumed_assay_modality": "single_cell_rna_seq",
+        "consumed_source_provider": "google/cellgemma-e4b controls_sample.json",
+        "consumed_control_sha256": "88e7f840638538effb5a2aa4b4250b56fe869d15e002a60efc58cb0d890d94c3",
+        "decoder_applied": true,
+        "decoder_name": "tahoe",
+        "hf_snapshot_rev": "6212145e0131d3744171739ea5232afc6aaa7c76",
+        "decoder_weights_sha256": "69715e94f9bb6b8f730ead78c64cd1236086784f7f8572ce6aa0fa6e0f6754a0",
+        "mean_delta_sha256": "a1aede845f37e3273573fcbc54173c479289d1486172c8796ca3c7063fba8407",
+        "decoder_config_sha256": "d424d3f4e6637258a8dc82788c0d508d5cda845ce1c8eb2e77f368205a9714ce",
+        "controls_sample_sha256": "3b8508d709bff931693c7b917a8bee043f42a37cd3e4fe1d0d99ded6516dd935",
+        "max_new_tokens": 200,
+        "temperature": 0.7
+      },
+      "raw_evidence_sha256": "42c18d9cd874c5f4e3629245e7d2e8f3c78e9d36d5ad4e2e0fb457545c7bc625",
+      "predictions": [
+        {
+          "name": "Fluconazole",
+          "dose_um": 1.0,
+          "off_target_stress": 0.12,
+          "top_up": "PTMA, HSPD1, RPS27A, PGK1, SET, NPM1, HSP90AA1, S100A6, RPL17, NCL",
+          "top_down": "GOLGB1, SLC38A2, MT-CO3, P4HB, MT-ND1, ZSWIM6, SETX, FTH1, GAPDH, CDKL5",
+          "inference_s": "8.4s",
+          "prompt_sha256": "7d10088140b02be16dbe6e9978f94d07ef53c27819e03bc5d4797c3144c2eef5",
+          "genes": {
+            "NFKBIZ": {
+              "z": 0.0,
+              "lfc": 0.0008,
+              "res": 0.0
+            },
+            "MT2A": {
+              "z": 0.0,
+              "lfc": 0.0578,
+              "res": 0.0
+            },
+            "DUSP1": {
+              "z": 0.0,
+              "lfc": 0.005,
+              "res": 0.0
+            },
+            "CDKN1A": {
+              "z": 0.0,
+              "lfc": -0.0004,
+              "res": 0.0
+            },
+            "FKBP5": {
+              "z": 0.0,
+              "lfc": 0.0071,
+              "res": 0.0
+            },
+            "DUSP6": {
+              "z": 0.0,
+              "lfc": 0.0022,
+              "res": 0.0
+            },
+            "SPRY2": {
+              "z": 0.0,
+              "lfc": 0.0029,
+              "res": 0.0
+            },
+            "FNDC3B": {
+              "z": 0.0,
+              "lfc": -0.0304,
+              "res": 0.0
+            },
+            "VCL": {
+              "z": 0.0,
+              "lfc": -0.0503,
+              "res": 0.0
+            },
+            "ICAM1": {
+              "z": 0.0,
+              "lfc": 0.0049,
+              "res": 0.0
+            }
+          }
+        },
+        {
+          "name": "Climbazole",
+          "dose_um": 1.0,
+          "off_target_stress": 0.12,
+          "top_up": "FTL, HSP90AA1, RPS17, RPL23, KRT18, RPL26, NCL, RPLP1, RPS6, KRT7",
+          "top_down": "FNDC3B, ETNK1, USP34, TRIP12, TDRD7, NF1, GOLGB1, STRN3, GPATCH2L, FBXL2",
+          "inference_s": "8.3s",
+          "prompt_sha256": "6cc06a29801cbd81f34baec28a07a009907dd1debfc2d3ac2dcf509b8497afeb",
+          "genes": {
+            "NFKBIZ": {
+              "z": 0.0,
+              "lfc": 0.0008,
+              "res": 0.0
+            },
+            "MT2A": {
+              "z": 0.0,
+              "lfc": 0.0578,
+              "res": 0.0
+            },
+            "DUSP1": {
+              "z": 0.0,
+              "lfc": 0.005,
+              "res": 0.0
+            },
+            "CDKN1A": {
+              "z": 0.0,
+              "lfc": -0.0004,
+              "res": 0.0
+            },
+            "FKBP5": {
+              "z": 0.0,
+              "lfc": 0.0071,
+              "res": 0.0
+            },
+            "DUSP6": {
+              "z": 0.0,
+              "lfc": 0.0022,
+              "res": 0.0
+            },
+            "SPRY2": {
+              "z": 0.0,
+              "lfc": 0.0029,
+              "res": 0.0
+            },
+            "FNDC3B": {
+              "z": -1.574,
+              "lfc": -0.2664,
+              "res": -0.2361
+            },
+            "VCL": {
+              "z": 0.0,
+              "lfc": -0.0503,
+              "res": 0.0
+            },
+            "ICAM1": {
+              "z": 0.0,
+              "lfc": 0.0049,
+              "res": 0.0
+            }
+          }
+        },
+        {
+          "name": "Carbazole",
+          "dose_um": 1.0,
+          "off_target_stress": 0.12,
+          "top_up": "RUSC2, FTH1, PFKFB3, GPI, LTBP4, GANAB, RPTOR, BCL2L1, NCOR2, NEK6",
+          "top_down": "ELL2, CLINT1, TM4SF1, KLF6, NCOA7, MT-ATP6, ITGB1, IRAK2, OSMR, ZFP36L1",
+          "inference_s": "8.2s",
+          "prompt_sha256": "d51734ae255b06cbdeb4603e4ef99989ce9d9c3aa873028a9f959128c501ffc1",
+          "genes": {
+            "NFKBIZ": {
+              "z": -0.369,
+              "lfc": -0.0545,
+              "res": -0.0554
+            },
+            "MT2A": {
+              "z": 0.0,
+              "lfc": 0.0578,
+              "res": 0.0
+            },
+            "DUSP1": {
+              "z": 0.0,
+              "lfc": 0.005,
+              "res": 0.0
+            },
+            "CDKN1A": {
+              "z": 0.0,
+              "lfc": -0.0004,
+              "res": 0.0
+            },
+            "FKBP5": {
+              "z": 0.0,
+              "lfc": 0.0071,
+              "res": 0.0
+            },
+            "DUSP6": {
+              "z": 0.0,
+              "lfc": 0.0022,
+              "res": 0.0
+            },
+            "SPRY2": {
+              "z": 0.0,
+              "lfc": 0.0029,
+              "res": 0.0
+            },
+            "FNDC3B": {
+              "z": 0.0,
+              "lfc": -0.0304,
+              "res": 0.0
+            },
+            "VCL": {
+              "z": -0.349,
+              "lfc": -0.1027,
+              "res": -0.0524
+            },
+            "ICAM1": {
+              "z": 0.0,
+              "lfc": 0.0049,
+              "res": 0.0
+            }
+          }
+        },
+        {
+          "name": "Clobetasol propionate",
+          "dose_um": 1.0,
+          "off_target_stress": 0.12,
+          "top_up": "CALD1, MED13L, KRT81, MT2A, KRT7, FGD4, LPP, PLEKHA7, CYRIB, FKBP5",
+          "top_down": "NDRG1, GRB10, STC1, FAM107B, LOXL2, ETNK1, BTG1, P4HB, SEC24A, FNDC3B",
+          "inference_s": "8.2s",
+          "prompt_sha256": "8383aa31458be7667f720cff27b16f075efe37af2c55921521c5136a0f8735f2",
+          "genes": {
+            "NFKBIZ": {
+              "z": 0.0,
+              "lfc": 0.0008,
+              "res": 0.0
+            },
+            "MT2A": {
+              "z": 0.877,
+              "lfc": 0.1894,
+              "res": 0.1316
+            },
+            "DUSP1": {
+              "z": 0.0,
+              "lfc": 0.005,
+              "res": 0.0
+            },
+            "CDKN1A": {
+              "z": 0.0,
+              "lfc": -0.0004,
+              "res": 0.0
+            },
+            "FKBP5": {
+              "z": 0.586,
+              "lfc": 0.095,
+              "res": 0.0879
+            },
+            "DUSP6": {
+              "z": 0.0,
+              "lfc": 0.0022,
+              "res": 0.0
+            },
+            "SPRY2": {
+              "z": 0.0,
+              "lfc": 0.0029,
+              "res": 0.0
+            },
+            "FNDC3B": {
+              "z": -1.261,
+              "lfc": -0.2195,
+              "res": -0.1891
+            },
+            "VCL": {
+              "z": 0.0,
+              "lfc": -0.0503,
+              "res": 0.0
+            },
+            "ICAM1": {
+              "z": 0.0,
+              "lfc": 0.0049,
+              "res": 0.0
+            }
+          }
+        },
+        {
+          "name": "Trametinib",
+          "dose_um": 0.5,
+          "off_target_stress": 0.12,
+          "top_up": "TRIO, SAMD4A, PLCB4, GPI, MAP4, TPD52, TXNRD1, RBMS3, MYOF, ROBO1",
+          "top_down": "ARHGAP26, STC1, MT2A, ITGB1, ARHGAP5, NPC1, APP, ZFAND6, FLNB, GRB10",
+          "inference_s": "8.2s",
+          "prompt_sha256": "295e0c4d48054d6e4fb8ef1bf7aab9e75dc451fcbcf02e65cd93b91beb20525f",
+          "genes": {
+            "NFKBIZ": {
+              "z": 0.0,
+              "lfc": 0.0008,
+              "res": 0.0
+            },
+            "MT2A": {
+              "z": -0.858,
+              "lfc": -0.0709,
+              "res": -0.1287
+            },
+            "DUSP1": {
+              "z": 0.0,
+              "lfc": 0.005,
+              "res": 0.0
+            },
+            "CDKN1A": {
+              "z": 0.0,
+              "lfc": -0.0004,
+              "res": 0.0
+            },
+            "FKBP5": {
+              "z": 0.0,
+              "lfc": 0.0071,
+              "res": 0.0
+            },
+            "DUSP6": {
+              "z": 0.0,
+              "lfc": 0.0022,
+              "res": 0.0
+            },
+            "SPRY2": {
+              "z": 0.0,
+              "lfc": 0.0029,
+              "res": 0.0
+            },
+            "FNDC3B": {
+              "z": 0.0,
+              "lfc": -0.0304,
+              "res": 0.0
+            },
+            "VCL": {
+              "z": 0.0,
+              "lfc": -0.0503,
+              "res": 0.0
+            },
+            "ICAM1": {
+              "z": 0.0,
+              "lfc": 0.0049,
+              "res": 0.0
+            }
+          }
+        },
+        {
+          "name": "Dexamethasone",
+          "dose_um": 1.0,
+          "off_target_stress": 0.12,
+          "top_up": "AHNAK, PFKFB3, PLEC, LTBP4, MYH9, PPP2R2C, PLEKHA7, SHB, FLNA, PABPC1",
+          "top_down": "ETNK1, TDRD7, RICTOR, FTH1, BTG1, ABLIM1, MT-CO3, NCOA7, EXT1, PTGS2",
+          "inference_s": "8.3s",
+          "prompt_sha256": "6b4b57c075f2662e8e0ba68c24d4ed058a820fddd0a07a05f8374e0fd0c4a166",
+          "genes": {
+            "NFKBIZ": {
+              "z": 0.0,
+              "lfc": 0.0008,
+              "res": 0.0
+            },
+            "MT2A": {
+              "z": 0.0,
+              "lfc": 0.0578,
+              "res": 0.0
+            },
+            "DUSP1": {
+              "z": 0.0,
+              "lfc": 0.005,
+              "res": 0.0
+            },
+            "CDKN1A": {
+              "z": 0.0,
+              "lfc": -0.0004,
+              "res": 0.0
+            },
+            "FKBP5": {
+              "z": 0.0,
+              "lfc": 0.0071,
+              "res": 0.0
+            },
+            "DUSP6": {
+              "z": 0.0,
+              "lfc": 0.0022,
+              "res": 0.0
+            },
+            "SPRY2": {
+              "z": 0.0,
+              "lfc": 0.0029,
+              "res": 0.0
+            },
+            "FNDC3B": {
+              "z": -1.205,
+              "lfc": -0.2111,
+              "res": -0.1807
+            },
+            "VCL": {
+              "z": -0.194,
+              "lfc": -0.0793,
+              "res": -0.029
+            },
+            "ICAM1": {
+              "z": 0.0,
+              "lfc": 0.0049,
+              "res": 0.0
+            }
+          }
+        },
+        {
+          "name": "Vaborbactam",
+          "dose_um": 1.0,
+          "off_target_stress": 0.12,
+          "top_up": "HSP90AA1, KRT81, CALM2, MT-ND2, RPS27A, RPS17, NPM1, RPS16, RPL38, HSPD1",
+          "top_down": "SERPINE1, FNDC3B, MDM2, SOD2, DENND4A, SUCO, CLINT1, MYO1E, GRB10, PTPRJ",
+          "inference_s": "8.3s",
+          "prompt_sha256": "26c56706682aae373ca21587f4d688fe764c3e8693b62a8ca30ac24d82fc1a8d",
+          "genes": {
+            "NFKBIZ": {
+              "z": 0.0,
+              "lfc": 0.0008,
+              "res": 0.0
+            },
+            "MT2A": {
+              "z": 0.0,
+              "lfc": 0.0578,
+              "res": 0.0
+            },
+            "DUSP1": {
+              "z": 0.0,
+              "lfc": 0.005,
+              "res": 0.0
+            },
+            "CDKN1A": {
+              "z": 0.0,
+              "lfc": -0.0004,
+              "res": 0.0
+            },
+            "FKBP5": {
+              "z": 0.0,
+              "lfc": 0.0071,
+              "res": 0.0
+            },
+            "DUSP6": {
+              "z": 0.0,
+              "lfc": 0.0022,
+              "res": 0.0
+            },
+            "SPRY2": {
+              "z": 0.0,
+              "lfc": 0.0029,
+              "res": 0.0
+            },
+            "FNDC3B": {
+              "z": -1.551,
+              "lfc": -0.263,
+              "res": -0.2326
+            },
+            "VCL": {
+              "z": 0.0,
+              "lfc": -0.0503,
+              "res": 0.0
+            },
+            "ICAM1": {
+              "z": 0.0,
+              "lfc": 0.0049,
+              "res": 0.0
+            }
+          }
+        }
+      ],
+      "label": "PartD_A549_cell0_T07_rep1",
+      "elapsed_s": 57.94,
+      "temperature": 0.7,
+      "raw_evidence_file": "raw_evidence/raw-20261207T023735Z-5751292b_A549.json"
+    },
+    {
+      "control_provenance": {
+        "control_resolution_mode": "legacy_tahoe_default",
+        "requested_cell_line": "A549",
+        "consumed_control_id": "95_006_105-lib_1873",
+        "consumed_cell_line": "A549",
+        "consumed_cellosaurus_id": "CVCL_0023",
+        "consumed_assay_modality": "single_cell_rna_seq",
+        "consumed_source_provider": "google/cellgemma-e4b controls_sample.json",
+        "consumed_control_sha256": "88e7f840638538effb5a2aa4b4250b56fe869d15e002a60efc58cb0d890d94c3",
+        "decoder_applied": true,
+        "decoder_name": "tahoe",
+        "hf_snapshot_rev": "6212145e0131d3744171739ea5232afc6aaa7c76",
+        "decoder_weights_sha256": "69715e94f9bb6b8f730ead78c64cd1236086784f7f8572ce6aa0fa6e0f6754a0",
+        "mean_delta_sha256": "a1aede845f37e3273573fcbc54173c479289d1486172c8796ca3c7063fba8407",
+        "decoder_config_sha256": "d424d3f4e6637258a8dc82788c0d508d5cda845ce1c8eb2e77f368205a9714ce",
+        "controls_sample_sha256": "3b8508d709bff931693c7b917a8bee043f42a37cd3e4fe1d0d99ded6516dd935",
+        "max_new_tokens": 200,
+        "temperature": 0.7
+      },
+      "raw_evidence_sha256": "3637235f006e0a37d26effb834caf463fdf84a0c6e3a0fb030bfcc9643f48005",
+      "predictions": [
+        {
+          "name": "Fluconazole",
+          "dose_um": 1.0,
+          "off_target_stress": 0.12,
+          "top_up": "RPS27A, TNIP1, UBA2, NPM1, MYH9, HNRNPA3, S100A6, NCL, RPS17, HSPD1",
+          "top_down": "GAPDH, P4HB, GOLGB1, RRBP1, ZSWIM6, SLC38A2, NPC1, CDKL5, OSMR, NABP1",
+          "inference_s": "8.3s",
+          "prompt_sha256": "7d10088140b02be16dbe6e9978f94d07ef53c27819e03bc5d4797c3144c2eef5",
+          "genes": {
+            "NFKBIZ": {
+              "z": 0.0,
+              "lfc": 0.0008,
+              "res": 0.0
+            },
+            "MT2A": {
+              "z": 0.0,
+              "lfc": 0.0578,
+              "res": 0.0
+            },
+            "DUSP1": {
+              "z": 0.0,
+              "lfc": 0.005,
+              "res": 0.0
+            },
+            "CDKN1A": {
+              "z": 0.0,
+              "lfc": -0.0004,
+              "res": 0.0
+            },
+            "FKBP5": {
+              "z": 0.0,
+              "lfc": 0.0071,
+              "res": 0.0
+            },
+            "DUSP6": {
+              "z": 0.0,
+              "lfc": 0.0022,
+              "res": 0.0
+            },
+            "SPRY2": {
+              "z": 0.0,
+              "lfc": 0.0029,
+              "res": 0.0
+            },
+            "FNDC3B": {
+              "z": 0.0,
+              "lfc": -0.0304,
+              "res": 0.0
+            },
+            "VCL": {
+              "z": 0.0,
+              "lfc": -0.0503,
+              "res": 0.0
+            },
+            "ICAM1": {
+              "z": 0.0,
+              "lfc": 0.0049,
+              "res": 0.0
+            }
+          }
+        },
+        {
+          "name": "Climbazole",
+          "dose_um": 1.0,
+          "off_target_stress": 0.12,
+          "top_up": "PLEC, RPS17, MYH9, RPL18, RPL26, PFN1, EIF1, CAVIN1, RPL23, VIM",
+          "top_down": "FNDC3B, ETNK1, TDRD7, TRIP12, GRB10, NCOA7, NF1, ZBTB20, RICTOR, USP34",
+          "inference_s": "8.9s",
+          "prompt_sha256": "6cc06a29801cbd81f34baec28a07a009907dd1debfc2d3ac2dcf509b8497afeb",
+          "genes": {
+            "NFKBIZ": {
+              "z": 0.0,
+              "lfc": 0.0008,
+              "res": 0.0
+            },
+            "MT2A": {
+              "z": 0.0,
+              "lfc": 0.0578,
+              "res": 0.0
+            },
+            "DUSP1": {
+              "z": 0.0,
+              "lfc": 0.005,
+              "res": 0.0
+            },
+            "CDKN1A": {
+              "z": 0.0,
+              "lfc": -0.0004,
+              "res": 0.0
+            },
+            "FKBP5": {
+              "z": 0.0,
+              "lfc": 0.0071,
+              "res": 0.0
+            },
+            "DUSP6": {
+              "z": 0.0,
+              "lfc": 0.0022,
+              "res": 0.0
+            },
+            "SPRY2": {
+              "z": 0.0,
+              "lfc": 0.0029,
+              "res": 0.0
+            },
+            "FNDC3B": {
+              "z": -1.567,
+              "lfc": -0.2655,
+              "res": -0.2351
+            },
+            "VCL": {
+              "z": -0.119,
+              "lfc": -0.0681,
+              "res": -0.0179
+            },
+            "ICAM1": {
+              "z": 0.0,
+              "lfc": 0.0049,
+              "res": 0.0
+            }
+          }
+        },
+        {
+          "name": "Carbazole",
+          "dose_um": 1.0,
+          "off_target_stress": 0.12,
+          "top_up": "PFKFB3, RPTOR, LTBP4, RUSC2, PLEC, NPHS1, GANAB, CCDC88C, GPI, BRD4",
+          "top_down": "TM4SF1, ITGB1, KLF6, KYNU, IRAK2, NCOA7, CLINT1, OSMR, ELL2, ZFP36L1",
+          "inference_s": "9.0s",
+          "prompt_sha256": "d51734ae255b06cbdeb4603e4ef99989ce9d9c3aa873028a9f959128c501ffc1",
+          "genes": {
+            "NFKBIZ": {
+              "z": -0.175,
+              "lfc": -0.0253,
+              "res": -0.0262
+            },
+            "MT2A": {
+              "z": 0.0,
+              "lfc": 0.0578,
+              "res": 0.0
+            },
+            "DUSP1": {
+              "z": 0.0,
+              "lfc": 0.005,
+              "res": 0.0
+            },
+            "CDKN1A": {
+              "z": 0.0,
+              "lfc": -0.0004,
+              "res": 0.0
+            },
+            "FKBP5": {
+              "z": 0.0,
+              "lfc": 0.0071,
+              "res": 0.0
+            },
+            "DUSP6": {
+              "z": 0.0,
+              "lfc": 0.0022,
+              "res": 0.0
+            },
+            "SPRY2": {
+              "z": 0.0,
+              "lfc": 0.0029,
+              "res": 0.0
+            },
+            "FNDC3B": {
+              "z": 0.0,
+              "lfc": -0.0304,
+              "res": 0.0
+            },
+            "VCL": {
+              "z": -0.389,
+              "lfc": -0.1086,
+              "res": -0.0584
+            },
+            "ICAM1": {
+              "z": 0.0,
+              "lfc": 0.0049,
+              "res": 0.0
+            }
+          }
+        },
+        {
+          "name": "Clobetasol propionate",
+          "dose_um": 1.0,
+          "off_target_stress": 0.12,
+          "top_up": "AKAP12, TBC1D8, TANC2, MT2A, MAML3, TMSB10, MT1X, KRT81, AHNAK, ERRFI1",
+          "top_down": "FNDC3B, GRB10, NAV2, FA2H, RAB1A, ETNK1, IGFBP3, RAP1B, SEC24A, ATP1B1",
+          "inference_s": "8.5s",
+          "prompt_sha256": "8383aa31458be7667f720cff27b16f075efe37af2c55921521c5136a0f8735f2",
+          "genes": {
+            "NFKBIZ": {
+              "z": 0.0,
+              "lfc": 0.0008,
+              "res": 0.0
+            },
+            "MT2A": {
+              "z": 0.868,
+              "lfc": 0.1881,
+              "res": 0.1303
+            },
+            "DUSP1": {
+              "z": 0.0,
+              "lfc": 0.005,
+              "res": 0.0
+            },
+            "CDKN1A": {
+              "z": 0.0,
+              "lfc": -0.0004,
+              "res": 0.0
+            },
+            "FKBP5": {
+              "z": 0.561,
+              "lfc": 0.0912,
+              "res": 0.0841
+            },
+            "DUSP6": {
+              "z": 0.0,
+              "lfc": 0.0022,
+              "res": 0.0
+            },
+            "SPRY2": {
+              "z": 0.0,
+              "lfc": 0.0029,
+              "res": 0.0
+            },
+            "FNDC3B": {
+              "z": -1.573,
+              "lfc": -0.2663,
+              "res": -0.2359
+            },
+            "VCL": {
+              "z": 0.0,
+              "lfc": -0.0503,
+              "res": 0.0
+            },
+            "ICAM1": {
+              "z": 0.0,
+              "lfc": 0.0049,
+              "res": 0.0
+            }
+          }
+        },
+        {
+          "name": "Trametinib",
+          "dose_um": 0.5,
+          "off_target_stress": 0.12,
+          "top_up": "TRIO, PTPRJ, PLCB4, AKR1C2, MAP4, TXNRD1, ERO1A, KTN1, MYOF, GPI",
+          "top_down": "STC1, ARHGAP26, ARHGAP5, GPATCH2L, ITGA2, LRP1, IRAK2, NPC1, BTG1, MCTP1",
+          "inference_s": "8.2s",
+          "prompt_sha256": "295e0c4d48054d6e4fb8ef1bf7aab9e75dc451fcbcf02e65cd93b91beb20525f",
+          "genes": {
+            "NFKBIZ": {
+              "z": 0.0,
+              "lfc": 0.0008,
+              "res": 0.0
+            },
+            "MT2A": {
+              "z": -0.608,
+              "lfc": -0.0334,
+              "res": -0.0912
+            },
+            "DUSP1": {
+              "z": 0.0,
+              "lfc": 0.005,
+              "res": 0.0
+            },
+            "CDKN1A": {
+              "z": 0.0,
+              "lfc": -0.0004,
+              "res": 0.0
+            },
+            "FKBP5": {
+              "z": 0.0,
+              "lfc": 0.0071,
+              "res": 0.0
+            },
+            "DUSP6": {
+              "z": 0.0,
+              "lfc": 0.0022,
+              "res": 0.0
+            },
+            "SPRY2": {
+              "z": 0.0,
+              "lfc": 0.0029,
+              "res": 0.0
+            },
+            "FNDC3B": {
+              "z": 0.0,
+              "lfc": -0.0304,
+              "res": 0.0
+            },
+            "VCL": {
+              "z": 0.0,
+              "lfc": -0.0503,
+              "res": 0.0
+            },
+            "ICAM1": {
+              "z": 0.0,
+              "lfc": 0.0049,
+              "res": 0.0
+            }
+          }
+        },
+        {
+          "name": "Dexamethasone",
+          "dose_um": 1.0,
+          "off_target_stress": 0.12,
+          "top_up": "PLEC, PFKFB3, GPI, SUPT5H, PPP2R2C, EHBP1L1, LTBP4, PLEKHA7, CD59, MYH9",
+          "top_down": "ETNK1, GOLGB1, ARIH1, FTH1, ABLIM1, GAPDH, MT-CO3, OSMR, NCOA7, IGFBP4",
+          "inference_s": "7.9s",
+          "prompt_sha256": "6b4b57c075f2662e8e0ba68c24d4ed058a820fddd0a07a05f8374e0fd0c4a166",
+          "genes": {
+            "NFKBIZ": {
+              "z": 0.0,
+              "lfc": 0.0008,
+              "res": 0.0
+            },
+            "MT2A": {
+              "z": 0.0,
+              "lfc": 0.0578,
+              "res": 0.0
+            },
+            "DUSP1": {
+              "z": 0.0,
+              "lfc": 0.005,
+              "res": 0.0
+            },
+            "CDKN1A": {
+              "z": 0.0,
+              "lfc": -0.0004,
+              "res": 0.0
+            },
+            "FKBP5": {
+              "z": 0.0,
+              "lfc": 0.0071,
+              "res": 0.0
+            },
+            "DUSP6": {
+              "z": 0.0,
+              "lfc": 0.0022,
+              "res": 0.0
+            },
+            "SPRY2": {
+              "z": 0.0,
+              "lfc": 0.0029,
+              "res": 0.0
+            },
+            "FNDC3B": {
+              "z": 0.0,
+              "lfc": -0.0304,
+              "res": 0.0
+            },
+            "VCL": {
+              "z": -0.288,
+              "lfc": -0.0935,
+              "res": -0.0432
+            },
+            "ICAM1": {
+              "z": 0.0,
+              "lfc": 0.0049,
+              "res": 0.0
+            }
+          }
+        },
+        {
+          "name": "Vaborbactam",
+          "dose_um": 1.0,
+          "off_target_stress": 0.24,
+          "top_up": "MDM2, HSP90AA1, MT-ND2, PCNA, FBXO22, FDXR, RPS19, RPS27A, EEF2, XPC",
+          "top_down": "FNDC3B, ITGB1, KCTD9, SERPINE1, ALDH1A1, RICTOR, AKT3, PTPRJ, RNF145, UBR5",
+          "inference_s": "8.3s",
+          "prompt_sha256": "26c56706682aae373ca21587f4d688fe764c3e8693b62a8ca30ac24d82fc1a8d",
+          "genes": {
+            "NFKBIZ": {
+              "z": 0.0,
+              "lfc": 0.0008,
+              "res": 0.0
+            },
+            "MT2A": {
+              "z": 0.0,
+              "lfc": 0.0578,
+              "res": 0.0
+            },
+            "DUSP1": {
+              "z": 0.0,
+              "lfc": 0.005,
+              "res": 0.0
+            },
+            "CDKN1A": {
+              "z": 0.0,
+              "lfc": -0.0004,
+              "res": 0.0
+            },
+            "FKBP5": {
+              "z": 0.0,
+              "lfc": 0.0071,
+              "res": 0.0
+            },
+            "DUSP6": {
+              "z": 0.0,
+              "lfc": 0.0022,
+              "res": 0.0
+            },
+            "SPRY2": {
+              "z": 0.0,
+              "lfc": 0.0029,
+              "res": 0.0
+            },
+            "FNDC3B": {
+              "z": -1.566,
+              "lfc": -0.2653,
+              "res": -0.2349
+            },
+            "VCL": {
+              "z": 0.0,
+              "lfc": -0.0503,
+              "res": 0.0
+            },
+            "ICAM1": {
+              "z": 0.0,
+              "lfc": 0.0049,
+              "res": 0.0
+            }
+          }
+        }
+      ],
+      "label": "PartD_A549_cell0_T07_rep2",
+      "elapsed_s": 59.13,
+      "temperature": 0.7,
+      "raw_evidence_file": "raw_evidence/raw-20261207T023835Z-a3d444b4_A549.json"
+    },
+    {
+      "control_provenance": {
+        "control_resolution_mode": "legacy_tahoe_default",
+        "requested_cell_line": "A549",
+        "consumed_control_id": "95_006_105-lib_1873",
+        "consumed_cell_line": "A549",
+        "consumed_cellosaurus_id": "CVCL_0023",
+        "consumed_assay_modality": "single_cell_rna_seq",
+        "consumed_source_provider": "google/cellgemma-e4b controls_sample.json",
+        "consumed_control_sha256": "88e7f840638538effb5a2aa4b4250b56fe869d15e002a60efc58cb0d890d94c3",
+        "decoder_applied": true,
+        "decoder_name": "tahoe",
+        "hf_snapshot_rev": "6212145e0131d3744171739ea5232afc6aaa7c76",
+        "decoder_weights_sha256": "69715e94f9bb6b8f730ead78c64cd1236086784f7f8572ce6aa0fa6e0f6754a0",
+        "mean_delta_sha256": "a1aede845f37e3273573fcbc54173c479289d1486172c8796ca3c7063fba8407",
+        "decoder_config_sha256": "d424d3f4e6637258a8dc82788c0d508d5cda845ce1c8eb2e77f368205a9714ce",
+        "controls_sample_sha256": "3b8508d709bff931693c7b917a8bee043f42a37cd3e4fe1d0d99ded6516dd935",
+        "max_new_tokens": 200,
+        "temperature": 0.7
+      },
+      "raw_evidence_sha256": "48d42fdd0e1a0e8712c43911f8839bb60f7994462c49223915df0fa5f55c9ee1",
+      "predictions": [
+        {
+          "name": "Fluconazole",
+          "dose_um": 1.0,
+          "off_target_stress": 0.12,
+          "top_up": "RPL7, HSP90AB1, ENO1, RPS27A, HSPD1, SET, RPS17, TMSB4X, RPL26, MSN",
+          "top_down": "FTH1, GAPDH, ZSWIM6, MT-CO3, RRBP1, CDKL5, NABP1, IGFBP4, NPC1, SLC38A2",
+          "inference_s": "8.3s",
+          "prompt_sha256": "7d10088140b02be16dbe6e9978f94d07ef53c27819e03bc5d4797c3144c2eef5",
+          "genes": {
+            "NFKBIZ": {
+              "z": 0.0,
+              "lfc": 0.0008,
+              "res": 0.0
+            },
+            "MT2A": {
+              "z": 0.0,
+              "lfc": 0.0578,
+              "res": 0.0
+            },
+            "DUSP1": {
+              "z": 0.0,
+              "lfc": 0.005,
+              "res": 0.0
+            },
+            "CDKN1A": {
+              "z": 0.0,
+              "lfc": -0.0004,
+              "res": 0.0
+            },
+            "FKBP5": {
+              "z": 0.0,
+              "lfc": 0.0071,
+              "res": 0.0
+            },
+            "DUSP6": {
+              "z": 0.0,
+              "lfc": 0.0022,
+              "res": 0.0
+            },
+            "SPRY2": {
+              "z": 0.0,
+              "lfc": 0.0029,
+              "res": 0.0
+            },
+            "FNDC3B": {
+              "z": 0.0,
+              "lfc": -0.0304,
+              "res": 0.0
+            },
+            "VCL": {
+              "z": 0.0,
+              "lfc": -0.0503,
+              "res": 0.0
+            },
+            "ICAM1": {
+              "z": 0.0,
+              "lfc": 0.0049,
+              "res": 0.0
+            }
+          }
+        },
+        {
+          "name": "Climbazole",
+          "dose_um": 1.0,
+          "off_target_stress": 0.12,
+          "top_up": "SAMD4A, AHNAK, HADHA, RPL18, PLEC, RPS17, MYH9, AHNAK2, CALM1, PFKFB3",
+          "top_down": "FNDC3B, ETNK1, RICTOR, CNOT2, IGFBP4, NCOA7, TRIP12, BTG1, STRN3, FTH1",
+          "inference_s": "8.3s",
+          "prompt_sha256": "6cc06a29801cbd81f34baec28a07a009907dd1debfc2d3ac2dcf509b8497afeb",
+          "genes": {
+            "NFKBIZ": {
+              "z": 0.0,
+              "lfc": 0.0008,
+              "res": 0.0
+            },
+            "MT2A": {
+              "z": 0.583,
+              "lfc": 0.1452,
+              "res": 0.0874
+            },
+            "DUSP1": {
+              "z": 0.0,
+              "lfc": 0.005,
+              "res": 0.0
+            },
+            "CDKN1A": {
+              "z": 0.0,
+              "lfc": -0.0004,
+              "res": 0.0
+            },
+            "FKBP5": {
+              "z": 0.0,
+              "lfc": 0.0071,
+              "res": 0.0
+            },
+            "DUSP6": {
+              "z": 0.0,
+              "lfc": 0.0022,
+              "res": 0.0
+            },
+            "SPRY2": {
+              "z": 0.0,
+              "lfc": 0.0029,
+              "res": 0.0
+            },
+            "FNDC3B": {
+              "z": -1.555,
+              "lfc": -0.2636,
+              "res": -0.2332
+            },
+            "VCL": {
+              "z": -0.32,
+              "lfc": -0.0982,
+              "res": -0.048
+            },
+            "ICAM1": {
+              "z": 0.0,
+              "lfc": 0.0049,
+              "res": 0.0
+            }
+          }
+        },
+        {
+          "name": "Carbazole",
+          "dose_um": 1.0,
+          "off_target_stress": 0.12,
+          "top_up": "PLEC, FTH1, GPI, GANAB, PFKFB3, DNHD1, RAB10, ARMH4, MATR3, BCL2L1",
+          "top_down": "CLINT1, TM4SF1, KLF6, IRAK2, OSMR, UBC, ELL2, NCOA7, NFKBIZ, PTGS2",
+          "inference_s": "8.2s",
+          "prompt_sha256": "d51734ae255b06cbdeb4603e4ef99989ce9d9c3aa873028a9f959128c501ffc1",
+          "genes": {
+            "NFKBIZ": {
+              "z": -0.504,
+              "lfc": -0.0748,
+              "res": -0.0756
+            },
+            "MT2A": {
+              "z": 0.0,
+              "lfc": 0.0578,
+              "res": 0.0
+            },
+            "DUSP1": {
+              "z": 0.0,
+              "lfc": 0.005,
+              "res": 0.0
+            },
+            "CDKN1A": {
+              "z": 0.0,
+              "lfc": -0.0004,
+              "res": 0.0
+            },
+            "FKBP5": {
+              "z": 0.0,
+              "lfc": 0.0071,
+              "res": 0.0
+            },
+            "DUSP6": {
+              "z": 0.0,
+              "lfc": 0.0022,
+              "res": 0.0
+            },
+            "SPRY2": {
+              "z": 0.0,
+              "lfc": 0.0029,
+              "res": 0.0
+            },
+            "FNDC3B": {
+              "z": 0.0,
+              "lfc": -0.0304,
+              "res": 0.0
+            },
+            "VCL": {
+              "z": -0.208,
+              "lfc": -0.0815,
+              "res": -0.0313
+            },
+            "ICAM1": {
+              "z": 0.0,
+              "lfc": 0.0049,
+              "res": 0.0
+            }
+          }
+        },
+        {
+          "name": "Clobetasol propionate",
+          "dose_um": 1.0,
+          "off_target_stress": 0.12,
+          "top_up": "AKAP12, TANC2, TBC1D8, MT1X, MT2A, LDHA, LPP, FKBP5, RDX, KRT7",
+          "top_down": "RAB1A, FNDC3B, PARD3, RAP1B, NAV2, GPATCH2L, ATP1B1, GRB10, ARHGAP5, PPP1R15B",
+          "inference_s": "8.2s",
+          "prompt_sha256": "8383aa31458be7667f720cff27b16f075efe37af2c55921521c5136a0f8735f2",
+          "genes": {
+            "NFKBIZ": {
+              "z": 0.0,
+              "lfc": 0.0008,
+              "res": 0.0
+            },
+            "MT2A": {
+              "z": 0.836,
+              "lfc": 0.1832,
+              "res": 0.1255
+            },
+            "DUSP1": {
+              "z": 0.0,
+              "lfc": 0.005,
+              "res": 0.0
+            },
+            "CDKN1A": {
+              "z": 0.0,
+              "lfc": -0.0004,
+              "res": 0.0
+            },
+            "FKBP5": {
+              "z": 0.623,
+              "lfc": 0.1005,
+              "res": 0.0934
+            },
+            "DUSP6": {
+              "z": 0.0,
+              "lfc": 0.0022,
+              "res": 0.0
+            },
+            "SPRY2": {
+              "z": 0.0,
+              "lfc": 0.0029,
+              "res": 0.0
+            },
+            "FNDC3B": {
+              "z": -1.55,
+              "lfc": -0.2628,
+              "res": -0.2324
+            },
+            "VCL": {
+              "z": 0.0,
+              "lfc": -0.0503,
+              "res": 0.0
+            },
+            "ICAM1": {
+              "z": 0.0,
+              "lfc": 0.0049,
+              "res": 0.0
+            }
+          }
+        },
+        {
+          "name": "Trametinib",
+          "dose_um": 0.5,
+          "off_target_stress": 0.12,
+          "top_up": "TRIO, TPD52, SET, RPS27A, EIF4G2, GPI, MYOF, HNRNPA3, NCL, PDK1",
+          "top_down": "STC1, GRB10, ITGB1, ARHGAP5, ARHGAP26, FNDC3B, NPC1, LRP1, TANK, ITGA2",
+          "inference_s": "8.2s",
+          "prompt_sha256": "295e0c4d48054d6e4fb8ef1bf7aab9e75dc451fcbcf02e65cd93b91beb20525f",
+          "genes": {
+            "NFKBIZ": {
+              "z": 0.0,
+              "lfc": 0.0008,
+              "res": 0.0
+            },
+            "MT2A": {
+              "z": 0.0,
+              "lfc": 0.0578,
+              "res": 0.0
+            },
+            "DUSP1": {
+              "z": 0.0,
+              "lfc": 0.005,
+              "res": 0.0
+            },
+            "CDKN1A": {
+              "z": 0.0,
+              "lfc": -0.0004,
+              "res": 0.0
+            },
+            "FKBP5": {
+              "z": 0.0,
+              "lfc": 0.0071,
+              "res": 0.0
+            },
+            "DUSP6": {
+              "z": 0.0,
+              "lfc": 0.0022,
+              "res": 0.0
+            },
+            "SPRY2": {
+              "z": 0.0,
+              "lfc": 0.0029,
+              "res": 0.0
+            },
+            "FNDC3B": {
+              "z": -1.39,
+              "lfc": -0.2389,
+              "res": -0.2085
+            },
+            "VCL": {
+              "z": 0.0,
+              "lfc": -0.0503,
+              "res": 0.0
+            },
+            "ICAM1": {
+              "z": 0.0,
+              "lfc": 0.0049,
+              "res": 0.0
+            }
+          }
+        },
+        {
+          "name": "Dexamethasone",
+          "dose_um": 1.0,
+          "off_target_stress": 0.12,
+          "top_up": "PLEC, AHNAK, MYH9, KRT18, HSP90AA1, AKR1B10, KRT7, KRT8, KRT81, TNIP1",
+          "top_down": "ETNK1, BTG1, TDRD7, ELL2, NF1, NCOA1, USP34, ABLIM1, CAPZA1, SLCO1B3-SLCO1B7",
+          "inference_s": "8.1s",
+          "prompt_sha256": "6b4b57c075f2662e8e0ba68c24d4ed058a820fddd0a07a05f8374e0fd0c4a166",
+          "genes": {
+            "NFKBIZ": {
+              "z": 0.0,
+              "lfc": 0.0008,
+              "res": 0.0
+            },
+            "MT2A": {
+              "z": 0.0,
+              "lfc": 0.0578,
+              "res": 0.0
+            },
+            "DUSP1": {
+              "z": 0.0,
+              "lfc": 0.005,
+              "res": 0.0
+            },
+            "CDKN1A": {
+              "z": 0.0,
+              "lfc": -0.0004,
+              "res": 0.0
+            },
+            "FKBP5": {
+              "z": 0.0,
+              "lfc": 0.0071,
+              "res": 0.0
+            },
+            "DUSP6": {
+              "z": 0.0,
+              "lfc": 0.0022,
+              "res": 0.0
+            },
+            "SPRY2": {
+              "z": 0.0,
+              "lfc": 0.0029,
+              "res": 0.0
+            },
+            "FNDC3B": {
+              "z": -0.418,
+              "lfc": -0.0931,
+              "res": -0.0627
+            },
+            "VCL": {
+              "z": -0.11,
+              "lfc": -0.0668,
+              "res": -0.0165
+            },
+            "ICAM1": {
+              "z": 0.0,
+              "lfc": 0.0049,
+              "res": 0.0
+            }
+          }
+        },
+        {
+          "name": "Vaborbactam",
+          "dose_um": 1.0,
+          "off_target_stress": 0.12,
+          "top_up": "SMYD3, MT-ND2, AHNAK2, RPS27A, MT-ATP8, AHNAK, FLNA, SET, ACTN4, HSP90AB1",
+          "top_down": "SERPINE1, FNDC3B, SOD2, ALDH1A1, ITGB1, IGFBP4, ARL5B, PPP1R15B, BIRC3, ETNK1",
+          "inference_s": "8.2s",
+          "prompt_sha256": "26c56706682aae373ca21587f4d688fe764c3e8693b62a8ca30ac24d82fc1a8d",
+          "genes": {
+            "NFKBIZ": {
+              "z": -0.141,
+              "lfc": -0.0203,
+              "res": -0.0212
+            },
+            "MT2A": {
+              "z": 0.0,
+              "lfc": 0.0578,
+              "res": 0.0
+            },
+            "DUSP1": {
+              "z": 0.0,
+              "lfc": 0.005,
+              "res": 0.0
+            },
+            "CDKN1A": {
+              "z": 0.0,
+              "lfc": -0.0004,
+              "res": 0.0
+            },
+            "FKBP5": {
+              "z": 0.0,
+              "lfc": 0.0071,
+              "res": 0.0
+            },
+            "DUSP6": {
+              "z": 0.0,
+              "lfc": 0.0022,
+              "res": 0.0
+            },
+            "SPRY2": {
+              "z": 0.0,
+              "lfc": 0.0029,
+              "res": 0.0
+            },
+            "FNDC3B": {
+              "z": -1.543,
+              "lfc": -0.2619,
+              "res": -0.2315
+            },
+            "VCL": {
+              "z": 0.0,
+              "lfc": -0.0503,
+              "res": 0.0
+            },
+            "ICAM1": {
+              "z": 0.0,
+              "lfc": 0.0049,
+              "res": 0.0
+            }
+          }
+        }
+      ],
+      "label": "PartD_A549_cell0_T07_rep3",
+      "elapsed_s": 57.53,
+      "temperature": 0.7,
+      "raw_evidence_file": "raw_evidence/raw-20261207T023932Z-1c44cdff_A549.json"
+    }
+  ],
+  "total_elapsed_s": 725.35,
+  "raw_evidence_bound_batches": "9/9 (unique=9)",
+  "version": "1.1-publication-safe",
+  "recounted_totals": {
+    "total_batches": 9,
+    "total_prediction_rows": 97,
+    "non_dmso_rows": 91,
+    "dmso_rows": 6,
+    "dmso_controlled_batches": "6/9 (part_a:1uM, part_a:10uM, part_b:cell_2, part_b:cell_4, part_c:NCI-H460, part_c:HS-578T; part_d T=0.7 excluded DMSO)",
+    "dmso_false_positives": "0/6",
+    "fluconazole_evaluations": 9,
+    "fluconazole_fndc3b_zero_count": "9/9"
+  },
+  "study_sha256": "eabe98fb444af057e33be8d1435b88b8bbb5012d18b7a1b664ecd96ef0b67dfb"
+}

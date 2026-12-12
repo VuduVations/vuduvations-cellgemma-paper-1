@@ -1,0 +1,79 @@
+{
+  "artifact_type": "paper_1_public_case_summary",
+  "case": "LIVE 26",
+  "case_reference": "mcos_audit_20261207T041800Z_f867c31a06",
+  "recorded_utc": "2026-12-07T04:18:00.132243+00:00",
+  "archived_case_file_sha256": "c16cc0264093db8f12625b3b8ff9c5ee9d318eaebb68676aee13c5bc34409135",
+  "archived_receipt_sha256": "eb985aa10828f90c21be8b8e86d6bf9a9f4c86a710fdc1b99bfcd4d25b24c505",
+  "outcome_counts": {
+    "promoted": 2,
+    "assumption_flagged": 0,
+    "hard_vetoed": 0,
+    "below_threshold": 4
+  },
+  "context_reports": [
+    {
+      "cell_line": "HS-578T",
+      "target_gene": "VDAC1",
+      "target_direction": "downregulate",
+      "model_id": "google/cellgemma-e4b (MLX-4bit)",
+      "candidates": [
+        {
+          "candidate_name": "Eliglustat",
+          "target_gene": "VDAC1",
+          "dose_um": 1.0,
+          "predicted_residual_z": -1.045,
+          "predicted_log2fc": -0.1975,
+          "disposition": "promoted",
+          "is_vehicle_control": false
+        },
+        {
+          "candidate_name": "Pentazocine",
+          "target_gene": "VDAC1",
+          "dose_um": 1.0,
+          "predicted_residual_z": -0.89,
+          "predicted_log2fc": -0.1741,
+          "disposition": "promoted",
+          "is_vehicle_control": false
+        },
+        {
+          "candidate_name": "Cephalothin",
+          "target_gene": "VDAC1",
+          "dose_um": 1.0,
+          "predicted_residual_z": -0.359,
+          "predicted_log2fc": -0.0945,
+          "disposition": "below_threshold",
+          "is_vehicle_control": false
+        },
+        {
+          "candidate_name": "Vaborbactam",
+          "target_gene": "VDAC1",
+          "dose_um": 1.0,
+          "predicted_residual_z": 0.0,
+          "predicted_log2fc": -0.0406,
+          "disposition": "below_threshold",
+          "is_vehicle_control": false
+        },
+        {
+          "candidate_name": "Praziquantel",
+          "target_gene": "VDAC1",
+          "dose_um": 1.0,
+          "predicted_residual_z": 0.0,
+          "predicted_log2fc": -0.0406,
+          "disposition": "below_threshold",
+          "is_vehicle_control": false
+        },
+        {
+          "candidate_name": "DMSO",
+          "target_gene": "VDAC1",
+          "dose_um": 0.0,
+          "predicted_residual_z": 0.0,
+          "predicted_log2fc": 0.0,
+          "disposition": "below_threshold",
+          "is_vehicle_control": true
+        }
+      ]
+    }
+  ],
+  "scope_note": "Curated from a saved computational run. Dispositions describe the recorded software screen."
+}

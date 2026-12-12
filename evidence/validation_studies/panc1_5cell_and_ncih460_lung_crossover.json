@@ -1,0 +1,855 @@
+{
+  "study_id": "panc1_5cell_and_ncih460_lung_crossover_v1",
+  "generated_at_utc": "2026-12-06T22:10:58Z",
+  "total_elapsed_s": 198.7,
+  "targets": [
+    "FNDC3B",
+    "FTH1",
+    "SCD",
+    "SOD2",
+    "SERPINE1",
+    "RICTOR"
+  ],
+  "panc1_5cell": [
+    {
+      "cell_line": "PANC-1",
+      "control_file": "data/matched_controls/tahoe_panc1_cell0_cvcl_0480.json",
+      "control_id": "tahoe100m:smp_1878:96_018_061-lib_1105",
+      "control_sha256": "94698ff41986c1d1b692e5a00d62a10dd59cfb64d57e67ad70a723e220587b77",
+      "raw_evidence_sha256": "e0bf759f2961e77c270eb7e600c1a6e621b8f450a2a7387f37e475f0eccfba2b",
+      "elapsed_s": 32.8,
+      "predictions": {
+        "Sorivudine": {
+          "FNDC3B": {
+            "z": -2.124,
+            "log2fc": -0.349
+          },
+          "FTH1": {
+            "z": -1.009,
+            "log2fc": -0.1413
+          },
+          "SCD": {
+            "z": -1.138,
+            "log2fc": -0.2238
+          },
+          "SOD2": {
+            "z": 0.0,
+            "log2fc": 0.0142
+          },
+          "SERPINE1": {
+            "z": 0.0,
+            "log2fc": -0.0033
+          },
+          "RICTOR": {
+            "z": 0.0,
+            "log2fc": 0.0
+          }
+        },
+        "Vaborbactam": {
+          "FNDC3B": {
+            "z": -2.116,
+            "log2fc": -0.3478
+          },
+          "FTH1": {
+            "z": 0.0,
+            "log2fc": 0.01
+          },
+          "SCD": {
+            "z": 0.0,
+            "log2fc": -0.0532
+          },
+          "SOD2": {
+            "z": 0.0,
+            "log2fc": 0.0142
+          },
+          "SERPINE1": {
+            "z": 0.0,
+            "log2fc": -0.0033
+          },
+          "RICTOR": {
+            "z": 0.0,
+            "log2fc": 0.0
+          }
+        },
+        "Ondansetron": {
+          "FNDC3B": {
+            "z": 0.0,
+            "log2fc": -0.0304
+          },
+          "FTH1": {
+            "z": -1.129,
+            "log2fc": -0.1593
+          },
+          "SCD": {
+            "z": -0.998,
+            "log2fc": -0.2029
+          },
+          "SOD2": {
+            "z": 0.0,
+            "log2fc": 0.0142
+          },
+          "SERPINE1": {
+            "z": 0.0,
+            "log2fc": -0.0033
+          },
+          "RICTOR": {
+            "z": 0.0,
+            "log2fc": 0.0
+          }
+        },
+        "Pentazocine": {
+          "FNDC3B": {
+            "z": 0.0,
+            "log2fc": -0.0304
+          },
+          "FTH1": {
+            "z": -1.073,
+            "log2fc": -0.1509
+          },
+          "SCD": {
+            "z": -1.138,
+            "log2fc": -0.2238
+          },
+          "SOD2": {
+            "z": 0.0,
+            "log2fc": 0.0142
+          },
+          "SERPINE1": {
+            "z": 0.0,
+            "log2fc": -0.0033
+          },
+          "RICTOR": {
+            "z": 0.0,
+            "log2fc": 0.0
+          }
+        },
+        "DMSO": {
+          "FNDC3B": {
+            "z": 0.0,
+            "log2fc": 0.0
+          },
+          "FTH1": {
+            "z": 0.0,
+            "log2fc": 0.0
+          },
+          "SCD": {
+            "z": 0.0,
+            "log2fc": 0.0
+          },
+          "SOD2": {
+            "z": 0.0,
+            "log2fc": 0.0
+          },
+          "SERPINE1": {
+            "z": 0.0,
+            "log2fc": 0.0
+          },
+          "RICTOR": {
+            "z": 0.0,
+            "log2fc": 0.0
+          }
+        }
+      }
+    },
+    {
+      "cell_line": "PANC-1",
+      "control_file": "data/matched_controls/tahoe_panc1_cell1_cvcl_0480.json",
+      "control_id": "tahoe100m:smp_1877:95_013_066-lib_1105",
+      "control_sha256": "13f5da4681901bba4fdb5e9e6b4f0b32de9d51a0134ccc4ba618fefb3c9042ce",
+      "raw_evidence_sha256": "1d89e0c6d6148e75e1a88ac0b51ebf6c7eab5ff75ad7795505e9c36de602fe88",
+      "elapsed_s": 31.5,
+      "predictions": {
+        "Sorivudine": {
+          "FNDC3B": {
+            "z": 0.0,
+            "log2fc": -0.0304
+          },
+          "FTH1": {
+            "z": 0.0,
+            "log2fc": 0.01
+          },
+          "SCD": {
+            "z": 0.0,
+            "log2fc": -0.0532
+          },
+          "SOD2": {
+            "z": 0.0,
+            "log2fc": 0.0142
+          },
+          "SERPINE1": {
+            "z": 0.0,
+            "log2fc": -0.0033
+          },
+          "RICTOR": {
+            "z": 0.0,
+            "log2fc": 0.0
+          }
+        },
+        "Vaborbactam": {
+          "FNDC3B": {
+            "z": -1.057,
+            "log2fc": -0.1889
+          },
+          "FTH1": {
+            "z": 0.0,
+            "log2fc": 0.01
+          },
+          "SCD": {
+            "z": 0.0,
+            "log2fc": -0.0532
+          },
+          "SOD2": {
+            "z": 0.0,
+            "log2fc": 0.0142
+          },
+          "SERPINE1": {
+            "z": 0.0,
+            "log2fc": -0.0033
+          },
+          "RICTOR": {
+            "z": 0.0,
+            "log2fc": 0.0
+          }
+        },
+        "Ondansetron": {
+          "FNDC3B": {
+            "z": 0.0,
+            "log2fc": -0.0304
+          },
+          "FTH1": {
+            "z": 0.0,
+            "log2fc": 0.01
+          },
+          "SCD": {
+            "z": 0.0,
+            "log2fc": -0.0532
+          },
+          "SOD2": {
+            "z": 0.0,
+            "log2fc": 0.0142
+          },
+          "SERPINE1": {
+            "z": 0.0,
+            "log2fc": -0.0033
+          },
+          "RICTOR": {
+            "z": 0.0,
+            "log2fc": 0.0
+          }
+        },
+        "Pentazocine": {
+          "FNDC3B": {
+            "z": 0.0,
+            "log2fc": -0.0304
+          },
+          "FTH1": {
+            "z": 0.0,
+            "log2fc": 0.01
+          },
+          "SCD": {
+            "z": 0.0,
+            "log2fc": -0.0532
+          },
+          "SOD2": {
+            "z": 0.0,
+            "log2fc": 0.0142
+          },
+          "SERPINE1": {
+            "z": 0.0,
+            "log2fc": -0.0033
+          },
+          "RICTOR": {
+            "z": 0.0,
+            "log2fc": 0.0
+          }
+        },
+        "DMSO": {
+          "FNDC3B": {
+            "z": 0.0,
+            "log2fc": 0.0
+          },
+          "FTH1": {
+            "z": 0.0,
+            "log2fc": 0.0
+          },
+          "SCD": {
+            "z": 0.0,
+            "log2fc": 0.0
+          },
+          "SOD2": {
+            "z": 0.0,
+            "log2fc": 0.0
+          },
+          "SERPINE1": {
+            "z": 0.0,
+            "log2fc": 0.0
+          },
+          "RICTOR": {
+            "z": 0.0,
+            "log2fc": 0.0
+          }
+        }
+      }
+    },
+    {
+      "cell_line": "PANC-1",
+      "control_file": "data/matched_controls/tahoe_panc1_cell2_cvcl_0480.json",
+      "control_id": "tahoe100m:smp_1877:95_127_104-lib_1105",
+      "control_sha256": "423f03fb9f074361539fa3e944a078c3cad42b72632d860919da8c13cdc3ae14",
+      "raw_evidence_sha256": "27fe5974847a15894fdbf875ab0567fc08fe9b287deef4721204b5522bc9e806",
+      "elapsed_s": 33.6,
+      "predictions": {
+        "Sorivudine": {
+          "FNDC3B": {
+            "z": 0.0,
+            "log2fc": -0.0304
+          },
+          "FTH1": {
+            "z": 0.0,
+            "log2fc": 0.01
+          },
+          "SCD": {
+            "z": 0.0,
+            "log2fc": -0.0532
+          },
+          "SOD2": {
+            "z": 0.0,
+            "log2fc": 0.0142
+          },
+          "SERPINE1": {
+            "z": 0.0,
+            "log2fc": -0.0033
+          },
+          "RICTOR": {
+            "z": 0.0,
+            "log2fc": 0.0
+          }
+        },
+        "Vaborbactam": {
+          "FNDC3B": {
+            "z": -1.443,
+            "log2fc": -0.2468
+          },
+          "FTH1": {
+            "z": 0.0,
+            "log2fc": 0.01
+          },
+          "SCD": {
+            "z": 0.0,
+            "log2fc": -0.0532
+          },
+          "SOD2": {
+            "z": 0.0,
+            "log2fc": 0.0142
+          },
+          "SERPINE1": {
+            "z": 0.0,
+            "log2fc": -0.0033
+          },
+          "RICTOR": {
+            "z": 0.0,
+            "log2fc": 0.0
+          }
+        },
+        "Ondansetron": {
+          "FNDC3B": {
+            "z": 0.0,
+            "log2fc": -0.0304
+          },
+          "FTH1": {
+            "z": 0.0,
+            "log2fc": 0.01
+          },
+          "SCD": {
+            "z": -0.917,
+            "log2fc": -0.1907
+          },
+          "SOD2": {
+            "z": 0.0,
+            "log2fc": 0.0142
+          },
+          "SERPINE1": {
+            "z": 0.0,
+            "log2fc": -0.0033
+          },
+          "RICTOR": {
+            "z": 0.0,
+            "log2fc": 0.0
+          }
+        },
+        "Pentazocine": {
+          "FNDC3B": {
+            "z": 0.0,
+            "log2fc": -0.0304
+          },
+          "FTH1": {
+            "z": 0.0,
+            "log2fc": 0.01
+          },
+          "SCD": {
+            "z": -0.928,
+            "log2fc": -0.1924
+          },
+          "SOD2": {
+            "z": 0.0,
+            "log2fc": 0.0142
+          },
+          "SERPINE1": {
+            "z": 0.0,
+            "log2fc": -0.0033
+          },
+          "RICTOR": {
+            "z": 0.0,
+            "log2fc": 0.0
+          }
+        },
+        "DMSO": {
+          "FNDC3B": {
+            "z": 0.0,
+            "log2fc": 0.0
+          },
+          "FTH1": {
+            "z": 0.0,
+            "log2fc": 0.0
+          },
+          "SCD": {
+            "z": 0.0,
+            "log2fc": 0.0
+          },
+          "SOD2": {
+            "z": 0.0,
+            "log2fc": 0.0
+          },
+          "SERPINE1": {
+            "z": 0.0,
+            "log2fc": 0.0
+          },
+          "RICTOR": {
+            "z": 0.0,
+            "log2fc": 0.0
+          }
+        }
+      }
+    },
+    {
+      "cell_line": "PANC-1",
+      "control_file": "data/matched_controls/tahoe_panc1_cell3_cvcl_0480.json",
+      "control_id": "tahoe100m:smp_1878:96_044_179-lib_1105",
+      "control_sha256": "8171d812f07ff1564822cdc7733a74feb8e1ef612c13e52e671c8e4d70e615cb",
+      "raw_evidence_sha256": "cf843754e2347020e7ce12f78111ca4f9d4cbc3235a71481ab689e13f3a7f2c2",
+      "elapsed_s": 34.4,
+      "predictions": {
+        "Sorivudine": {
+          "FNDC3B": {
+            "z": 0.0,
+            "log2fc": -0.0304
+          },
+          "FTH1": {
+            "z": 0.0,
+            "log2fc": 0.01
+          },
+          "SCD": {
+            "z": 0.0,
+            "log2fc": 0.0
+          },
+          "SOD2": {
+            "z": 0.0,
+            "log2fc": 0.0142
+          },
+          "SERPINE1": {
+            "z": 0.0,
+            "log2fc": -0.0033
+          },
+          "RICTOR": {
+            "z": 0.0,
+            "log2fc": -0.0163
+          }
+        },
+        "Vaborbactam": {
+          "FNDC3B": {
+            "z": 0.0,
+            "log2fc": -0.0304
+          },
+          "FTH1": {
+            "z": 0.0,
+            "log2fc": 0.01
+          },
+          "SCD": {
+            "z": 0.0,
+            "log2fc": 0.0
+          },
+          "SOD2": {
+            "z": 0.0,
+            "log2fc": 0.0142
+          },
+          "SERPINE1": {
+            "z": 0.0,
+            "log2fc": -0.0033
+          },
+          "RICTOR": {
+            "z": 0.0,
+            "log2fc": -0.0163
+          }
+        },
+        "Ondansetron": {
+          "FNDC3B": {
+            "z": 0.0,
+            "log2fc": -0.0304
+          },
+          "FTH1": {
+            "z": -0.221,
+            "log2fc": -0.0231
+          },
+          "SCD": {
+            "z": 0.0,
+            "log2fc": 0.0
+          },
+          "SOD2": {
+            "z": 0.0,
+            "log2fc": 0.0142
+          },
+          "SERPINE1": {
+            "z": 0.0,
+            "log2fc": -0.0033
+          },
+          "RICTOR": {
+            "z": 0.0,
+            "log2fc": -0.0163
+          }
+        },
+        "Pentazocine": {
+          "FNDC3B": {
+            "z": -0.983,
+            "log2fc": -0.1778
+          },
+          "FTH1": {
+            "z": 0.0,
+            "log2fc": 0.01
+          },
+          "SCD": {
+            "z": 0.0,
+            "log2fc": 0.0
+          },
+          "SOD2": {
+            "z": 0.0,
+            "log2fc": 0.0142
+          },
+          "SERPINE1": {
+            "z": 0.0,
+            "log2fc": -0.0033
+          },
+          "RICTOR": {
+            "z": 0.0,
+            "log2fc": -0.0163
+          }
+        },
+        "DMSO": {
+          "FNDC3B": {
+            "z": 0.0,
+            "log2fc": 0.0
+          },
+          "FTH1": {
+            "z": 0.0,
+            "log2fc": 0.0
+          },
+          "SCD": {
+            "z": 0.0,
+            "log2fc": 0.0
+          },
+          "SOD2": {
+            "z": 0.0,
+            "log2fc": 0.0
+          },
+          "SERPINE1": {
+            "z": 0.0,
+            "log2fc": 0.0
+          },
+          "RICTOR": {
+            "z": 0.0,
+            "log2fc": 0.0
+          }
+        }
+      }
+    },
+    {
+      "cell_line": "PANC-1",
+      "control_file": "data/matched_controls/tahoe_panc1_cell4_cvcl_0480.json",
+      "control_id": "tahoe100m:smp_1877:95_123_169-lib_1105",
+      "control_sha256": "32f119015a14977b38834ae689d6407853b24e6ca0657b6aaafe4efee757c183",
+      "raw_evidence_sha256": "9b91134a668a10b43defb9db85a15d3bdf11d4f72e05b565f8d91b7afcafc7c5",
+      "elapsed_s": 33.8,
+      "predictions": {
+        "Sorivudine": {
+          "FNDC3B": {
+            "z": 0.0,
+            "log2fc": -0.0304
+          },
+          "FTH1": {
+            "z": 0.0,
+            "log2fc": 0.01
+          },
+          "SCD": {
+            "z": -1.694,
+            "log2fc": -0.3073
+          },
+          "SOD2": {
+            "z": 0.0,
+            "log2fc": 0.0142
+          },
+          "SERPINE1": {
+            "z": 0.0,
+            "log2fc": -0.0033
+          },
+          "RICTOR": {
+            "z": 0.0,
+            "log2fc": 0.0
+          }
+        },
+        "Vaborbactam": {
+          "FNDC3B": {
+            "z": 0.0,
+            "log2fc": -0.0304
+          },
+          "FTH1": {
+            "z": 0.0,
+            "log2fc": 0.01
+          },
+          "SCD": {
+            "z": -1.685,
+            "log2fc": -0.3059
+          },
+          "SOD2": {
+            "z": 0.0,
+            "log2fc": 0.0142
+          },
+          "SERPINE1": {
+            "z": 0.0,
+            "log2fc": -0.0033
+          },
+          "RICTOR": {
+            "z": 0.0,
+            "log2fc": 0.0
+          }
+        },
+        "Ondansetron": {
+          "FNDC3B": {
+            "z": 0.0,
+            "log2fc": -0.0304
+          },
+          "FTH1": {
+            "z": 0.0,
+            "log2fc": 0.01
+          },
+          "SCD": {
+            "z": 0.0,
+            "log2fc": -0.0532
+          },
+          "SOD2": {
+            "z": 0.0,
+            "log2fc": 0.0142
+          },
+          "SERPINE1": {
+            "z": 0.0,
+            "log2fc": -0.0033
+          },
+          "RICTOR": {
+            "z": 0.0,
+            "log2fc": 0.0
+          }
+        },
+        "Pentazocine": {
+          "FNDC3B": {
+            "z": 0.0,
+            "log2fc": -0.0304
+          },
+          "FTH1": {
+            "z": 0.0,
+            "log2fc": 0.01
+          },
+          "SCD": {
+            "z": 0.0,
+            "log2fc": -0.0532
+          },
+          "SOD2": {
+            "z": 0.0,
+            "log2fc": 0.0142
+          },
+          "SERPINE1": {
+            "z": 0.0,
+            "log2fc": -0.0033
+          },
+          "RICTOR": {
+            "z": 0.0,
+            "log2fc": 0.0
+          }
+        },
+        "DMSO": {
+          "FNDC3B": {
+            "z": 0.0,
+            "log2fc": 0.0
+          },
+          "FTH1": {
+            "z": 0.0,
+            "log2fc": 0.0
+          },
+          "SCD": {
+            "z": 0.0,
+            "log2fc": 0.0
+          },
+          "SOD2": {
+            "z": 0.0,
+            "log2fc": 0.0
+          },
+          "SERPINE1": {
+            "z": 0.0,
+            "log2fc": 0.0
+          },
+          "RICTOR": {
+            "z": 0.0,
+            "log2fc": 0.0
+          }
+        }
+      }
+    }
+  ],
+  "nci_h460_second_lung": {
+    "cell_line": "NCI-H460",
+    "control_file": "data/matched_controls/tahoe_ncih460_cvcl_0459.json",
+    "control_id": "tahoe100m:smp_1877:95_026_091-lib_1105",
+    "control_sha256": "ed525e35530686799ebd85a51b593ff753cd54d1d66d9c2489074a10eca051e0",
+    "raw_evidence_sha256": "970b7c174fd4b6fcf85481366087b69c7210163b8003bc2dcf528c7ef1c3d95a",
+    "elapsed_s": 32.6,
+    "predictions": {
+      "Sorivudine": {
+        "FNDC3B": {
+          "z": 0.0,
+          "log2fc": -0.0304
+        },
+        "FTH1": {
+          "z": 0.0,
+          "log2fc": 0.01
+        },
+        "SCD": {
+          "z": 0.0,
+          "log2fc": -0.0532
+        },
+        "SOD2": {
+          "z": 0.0,
+          "log2fc": 0.0142
+        },
+        "SERPINE1": {
+          "z": 0.0,
+          "log2fc": 0.0
+        },
+        "RICTOR": {
+          "z": 0.0,
+          "log2fc": -0.0163
+        }
+      },
+      "Vaborbactam": {
+        "FNDC3B": {
+          "z": 0.0,
+          "log2fc": -0.0304
+        },
+        "FTH1": {
+          "z": 0.0,
+          "log2fc": 0.01
+        },
+        "SCD": {
+          "z": 0.0,
+          "log2fc": -0.0532
+        },
+        "SOD2": {
+          "z": 0.0,
+          "log2fc": 0.0142
+        },
+        "SERPINE1": {
+          "z": 0.0,
+          "log2fc": 0.0
+        },
+        "RICTOR": {
+          "z": 0.0,
+          "log2fc": -0.0163
+        }
+      },
+      "Ondansetron": {
+        "FNDC3B": {
+          "z": 0.0,
+          "log2fc": -0.0304
+        },
+        "FTH1": {
+          "z": 0.0,
+          "log2fc": 0.01
+        },
+        "SCD": {
+          "z": 0.0,
+          "log2fc": -0.0532
+        },
+        "SOD2": {
+          "z": 0.0,
+          "log2fc": 0.0142
+        },
+        "SERPINE1": {
+          "z": 0.0,
+          "log2fc": 0.0
+        },
+        "RICTOR": {
+          "z": 0.0,
+          "log2fc": -0.0163
+        }
+      },
+      "Pentazocine": {
+        "FNDC3B": {
+          "z": 0.0,
+          "log2fc": -0.0304
+        },
+        "FTH1": {
+          "z": -0.769,
+          "log2fc": -0.1054
+        },
+        "SCD": {
+          "z": 0.0,
+          "log2fc": -0.0532
+        },
+        "SOD2": {
+          "z": 0.0,
+          "log2fc": 0.0142
+        },
+        "SERPINE1": {
+          "z": 0.0,
+          "log2fc": 0.0
+        },
+        "RICTOR": {
+          "z": 0.0,
+          "log2fc": -0.0163
+        }
+      },
+      "DMSO": {
+        "FNDC3B": {
+          "z": 0.0,
+          "log2fc": 0.0
+        },
+        "FTH1": {
+          "z": 0.0,
+          "log2fc": 0.0
+        },
+        "SCD": {
+          "z": 0.0,
+          "log2fc": 0.0
+        },
+        "SOD2": {
+          "z": 0.0,
+          "log2fc": 0.0
+        },
+        "SERPINE1": {
+          "z": 0.0,
+          "log2fc": 0.0
+        },
+        "RICTOR": {
+          "z": 0.0,
+          "log2fc": 0.0
+        }
+      }
+    }
+  }
+}

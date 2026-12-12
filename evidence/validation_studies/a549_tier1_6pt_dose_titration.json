@@ -1,0 +1,1955 @@
+{
+  "study_id": "a549_tier1_6pt_dose_titration_v1",
+  "generated_at_utc": "2026-12-06T22:57:40.027079+00:00",
+  "total_elapsed_s": 239.7,
+  "model_id": "google/cellgemma-e4b (MLX-4bit)",
+  "snapshot_rev": "6212145e0131d3744171739ea5232afc6aaa7c76",
+  "weights_sha256": "cd44d9132c915a9f06944111d4ce0b8f527a74239af8792b1357cd37ef62078c",
+  "reproducibility_mode": "DETERMINISTIC (temp=0.0 greedy)",
+  "cell_line": "A549",
+  "control_cell_id": "95_006_105-lib_1873",
+  "doses_um": [
+    0.05,
+    0.1,
+    0.25,
+    0.5,
+    1.0,
+    2.0
+  ],
+  "targets_active_9": [
+    "FNDC3B",
+    "SERPINE1",
+    "RICTOR",
+    "SOD2",
+    "PDE4D",
+    "KYNU",
+    "IGFBP4",
+    "FTH1",
+    "SCD"
+  ],
+  "negative_selectivity_controls": [
+    "VCL",
+    "ICAM1"
+  ],
+  "curves": {
+    "DMSO": {
+      "drug": "DMSO",
+      "dose_um": 0.0,
+      "off_target_stress": 0.12,
+      "active_target_count": 0,
+      "active_targets": [],
+      "genes": {
+        "FNDC3B": {
+          "z": 0.0,
+          "log2fc": 0.0
+        },
+        "SERPINE1": {
+          "z": 0.0,
+          "log2fc": 0.0
+        },
+        "RICTOR": {
+          "z": 0.0,
+          "log2fc": 0.0
+        },
+        "SOD2": {
+          "z": 0.0,
+          "log2fc": 0.0
+        },
+        "PDE4D": {
+          "z": 0.0,
+          "log2fc": 0.0
+        },
+        "KYNU": {
+          "z": 0.0,
+          "log2fc": 0.0
+        },
+        "IGFBP4": {
+          "z": 0.0,
+          "log2fc": 0.0
+        },
+        "FTH1": {
+          "z": 0.0,
+          "log2fc": 0.0
+        },
+        "SCD": {
+          "z": 0.0,
+          "log2fc": 0.0
+        },
+        "VCL": {
+          "z": 0.0,
+          "log2fc": 0.0
+        },
+        "ICAM1": {
+          "z": 0.0,
+          "log2fc": 0.0
+        }
+      },
+      "negative_controls": {
+        "VCL": 0.0,
+        "ICAM1": 0.0
+      }
+    },
+    "Vaborbactam": {
+      "smiles": "O=C(O)C[C@@H]1CC[C@H](NC(=O)Cc2cccs2)B(O)O1",
+      "elapsed_s": 49.3,
+      "run_receipt_id": null,
+      "doses": [
+        {
+          "drug": "Vaborbactam",
+          "dose_um": 0.05,
+          "off_target_stress": 0.24,
+          "active_target_count": 0,
+          "active_targets": [],
+          "genes": {
+            "FNDC3B": {
+              "z": 0.0,
+              "log2fc": -0.0304
+            },
+            "SERPINE1": {
+              "z": 0.0,
+              "log2fc": -0.0033
+            },
+            "RICTOR": {
+              "z": 0.0,
+              "log2fc": -0.0163
+            },
+            "SOD2": {
+              "z": 0.0,
+              "log2fc": 0.0142
+            },
+            "PDE4D": {
+              "z": 0.0,
+              "log2fc": -0.043
+            },
+            "KYNU": {
+              "z": 0.0,
+              "log2fc": 0.0013
+            },
+            "IGFBP4": {
+              "z": 0.0,
+              "log2fc": -0.0229
+            },
+            "FTH1": {
+              "z": 0.0,
+              "log2fc": 0.01
+            },
+            "SCD": {
+              "z": 0.0,
+              "log2fc": -0.0532
+            },
+            "VCL": {
+              "z": 0.0,
+              "log2fc": -0.0503
+            },
+            "ICAM1": {
+              "z": 0.0,
+              "log2fc": 0.0049
+            }
+          },
+          "negative_controls": {
+            "VCL": 0.0,
+            "ICAM1": 0.0
+          }
+        },
+        {
+          "drug": "Vaborbactam",
+          "dose_um": 0.1,
+          "off_target_stress": 0.12,
+          "active_target_count": 3,
+          "active_targets": [
+            "SERPINE1",
+            "SOD2",
+            "FTH1"
+          ],
+          "genes": {
+            "FNDC3B": {
+              "z": 0.0,
+              "log2fc": -0.0304
+            },
+            "SERPINE1": {
+              "z": -1.89,
+              "log2fc": -0.2869
+            },
+            "RICTOR": {
+              "z": 0.0,
+              "log2fc": -0.0163
+            },
+            "SOD2": {
+              "z": -1.173,
+              "log2fc": -0.1617
+            },
+            "PDE4D": {
+              "z": 0.0,
+              "log2fc": -0.043
+            },
+            "KYNU": {
+              "z": 0.0,
+              "log2fc": 0.0013
+            },
+            "IGFBP4": {
+              "z": 0.0,
+              "log2fc": -0.0229
+            },
+            "FTH1": {
+              "z": -1.073,
+              "log2fc": -0.1509
+            },
+            "SCD": {
+              "z": 0.0,
+              "log2fc": -0.0532
+            },
+            "VCL": {
+              "z": 0.0,
+              "log2fc": -0.0503
+            },
+            "ICAM1": {
+              "z": 0.0,
+              "log2fc": 0.0049
+            }
+          },
+          "negative_controls": {
+            "VCL": 0.0,
+            "ICAM1": 0.0
+          }
+        },
+        {
+          "drug": "Vaborbactam",
+          "dose_um": 0.25,
+          "off_target_stress": 0.12,
+          "active_target_count": 4,
+          "active_targets": [
+            "FNDC3B",
+            "SERPINE1",
+            "SOD2",
+            "FTH1"
+          ],
+          "genes": {
+            "FNDC3B": {
+              "z": -1.447,
+              "log2fc": -0.2474
+            },
+            "SERPINE1": {
+              "z": -1.898,
+              "log2fc": -0.2881
+            },
+            "RICTOR": {
+              "z": 0.0,
+              "log2fc": -0.0163
+            },
+            "SOD2": {
+              "z": -1.18,
+              "log2fc": -0.1628
+            },
+            "PDE4D": {
+              "z": 0.0,
+              "log2fc": -0.043
+            },
+            "KYNU": {
+              "z": 0.0,
+              "log2fc": 0.0013
+            },
+            "IGFBP4": {
+              "z": 0.0,
+              "log2fc": -0.0229
+            },
+            "FTH1": {
+              "z": -1.113,
+              "log2fc": -0.1569
+            },
+            "SCD": {
+              "z": 0.0,
+              "log2fc": -0.0532
+            },
+            "VCL": {
+              "z": 0.0,
+              "log2fc": -0.0503
+            },
+            "ICAM1": {
+              "z": 0.0,
+              "log2fc": 0.0049
+            }
+          },
+          "negative_controls": {
+            "VCL": 0.0,
+            "ICAM1": 0.0
+          }
+        },
+        {
+          "drug": "Vaborbactam",
+          "dose_um": 0.5,
+          "off_target_stress": 0.12,
+          "active_target_count": 3,
+          "active_targets": [
+            "FNDC3B",
+            "SOD2",
+            "FTH1"
+          ],
+          "genes": {
+            "FNDC3B": {
+              "z": -1.539,
+              "log2fc": -0.2612
+            },
+            "SERPINE1": {
+              "z": 0.0,
+              "log2fc": -0.0033
+            },
+            "RICTOR": {
+              "z": 0.0,
+              "log2fc": -0.0163
+            },
+            "SOD2": {
+              "z": -1.229,
+              "log2fc": -0.1702
+            },
+            "PDE4D": {
+              "z": 0.0,
+              "log2fc": -0.043
+            },
+            "KYNU": {
+              "z": 0.0,
+              "log2fc": 0.0013
+            },
+            "IGFBP4": {
+              "z": 0.0,
+              "log2fc": -0.0229
+            },
+            "FTH1": {
+              "z": -1.098,
+              "log2fc": -0.1546
+            },
+            "SCD": {
+              "z": 0.0,
+              "log2fc": -0.0532
+            },
+            "VCL": {
+              "z": 0.0,
+              "log2fc": -0.0503
+            },
+            "ICAM1": {
+              "z": 0.0,
+              "log2fc": 0.0049
+            }
+          },
+          "negative_controls": {
+            "VCL": 0.0,
+            "ICAM1": 0.0
+          }
+        },
+        {
+          "drug": "Vaborbactam",
+          "dose_um": 1.0,
+          "off_target_stress": 0.12,
+          "active_target_count": 4,
+          "active_targets": [
+            "FNDC3B",
+            "SERPINE1",
+            "RICTOR",
+            "SOD2"
+          ],
+          "genes": {
+            "FNDC3B": {
+              "z": -1.545,
+              "log2fc": -0.2622
+            },
+            "SERPINE1": {
+              "z": -1.89,
+              "log2fc": -0.2869
+            },
+            "RICTOR": {
+              "z": -0.949,
+              "log2fc": -0.1586
+            },
+            "SOD2": {
+              "z": -1.108,
+              "log2fc": -0.152
+            },
+            "PDE4D": {
+              "z": 0.0,
+              "log2fc": -0.043
+            },
+            "KYNU": {
+              "z": 0.0,
+              "log2fc": 0.0013
+            },
+            "IGFBP4": {
+              "z": 0.0,
+              "log2fc": -0.0229
+            },
+            "FTH1": {
+              "z": 0.0,
+              "log2fc": 0.01
+            },
+            "SCD": {
+              "z": 0.0,
+              "log2fc": -0.0532
+            },
+            "VCL": {
+              "z": 0.0,
+              "log2fc": -0.0503
+            },
+            "ICAM1": {
+              "z": 0.0,
+              "log2fc": 0.0049
+            }
+          },
+          "negative_controls": {
+            "VCL": 0.0,
+            "ICAM1": 0.0
+          }
+        },
+        {
+          "drug": "Vaborbactam",
+          "dose_um": 2.0,
+          "off_target_stress": 0.12,
+          "active_target_count": 3,
+          "active_targets": [
+            "FNDC3B",
+            "SERPINE1",
+            "SOD2"
+          ],
+          "genes": {
+            "FNDC3B": {
+              "z": -1.509,
+              "log2fc": -0.2568
+            },
+            "SERPINE1": {
+              "z": -1.889,
+              "log2fc": -0.2867
+            },
+            "RICTOR": {
+              "z": -0.469,
+              "log2fc": -0.0866
+            },
+            "SOD2": {
+              "z": -1.204,
+              "log2fc": -0.1664
+            },
+            "PDE4D": {
+              "z": 0.0,
+              "log2fc": -0.043
+            },
+            "KYNU": {
+              "z": 0.0,
+              "log2fc": 0.0013
+            },
+            "IGFBP4": {
+              "z": 0.0,
+              "log2fc": -0.0229
+            },
+            "FTH1": {
+              "z": -0.384,
+              "log2fc": -0.0476
+            },
+            "SCD": {
+              "z": 0.0,
+              "log2fc": -0.0532
+            },
+            "VCL": {
+              "z": 0.0,
+              "log2fc": -0.0503
+            },
+            "ICAM1": {
+              "z": 0.0,
+              "log2fc": 0.0049
+            }
+          },
+          "negative_controls": {
+            "VCL": 0.0,
+            "ICAM1": 0.0
+          }
+        }
+      ]
+    },
+    "Cephalothin": {
+      "smiles": "CC(=O)OCC1=C(C(=O)O)N2C(=O)[C@@H](NC(=O)Cc3cccs3)[C@H]2SC1",
+      "elapsed_s": 49.3,
+      "run_receipt_id": null,
+      "doses": [
+        {
+          "drug": "Cephalothin",
+          "dose_um": 0.05,
+          "off_target_stress": 0.12,
+          "active_target_count": 0,
+          "active_targets": [],
+          "genes": {
+            "FNDC3B": {
+              "z": 0.0,
+              "log2fc": -0.0304
+            },
+            "SERPINE1": {
+              "z": 0.0,
+              "log2fc": -0.0033
+            },
+            "RICTOR": {
+              "z": 0.0,
+              "log2fc": -0.0163
+            },
+            "SOD2": {
+              "z": 0.0,
+              "log2fc": 0.0142
+            },
+            "PDE4D": {
+              "z": 0.0,
+              "log2fc": -0.043
+            },
+            "KYNU": {
+              "z": 0.0,
+              "log2fc": 0.0013
+            },
+            "IGFBP4": {
+              "z": 0.0,
+              "log2fc": -0.0229
+            },
+            "FTH1": {
+              "z": 0.0,
+              "log2fc": 0.01
+            },
+            "SCD": {
+              "z": 0.0,
+              "log2fc": -0.0532
+            },
+            "VCL": {
+              "z": 0.0,
+              "log2fc": -0.0503
+            },
+            "ICAM1": {
+              "z": 0.0,
+              "log2fc": 0.0049
+            }
+          },
+          "negative_controls": {
+            "VCL": 0.0,
+            "ICAM1": 0.0
+          }
+        },
+        {
+          "drug": "Cephalothin",
+          "dose_um": 0.1,
+          "off_target_stress": 0.12,
+          "active_target_count": 2,
+          "active_targets": [
+            "SOD2",
+            "FTH1"
+          ],
+          "genes": {
+            "FNDC3B": {
+              "z": 0.0,
+              "log2fc": -0.0304
+            },
+            "SERPINE1": {
+              "z": 0.0,
+              "log2fc": -0.0033
+            },
+            "RICTOR": {
+              "z": 0.0,
+              "log2fc": -0.0163
+            },
+            "SOD2": {
+              "z": -1.18,
+              "log2fc": -0.1628
+            },
+            "PDE4D": {
+              "z": 0.0,
+              "log2fc": -0.043
+            },
+            "KYNU": {
+              "z": 0.0,
+              "log2fc": 0.0013
+            },
+            "IGFBP4": {
+              "z": 0.0,
+              "log2fc": -0.0229
+            },
+            "FTH1": {
+              "z": -1.113,
+              "log2fc": -0.1569
+            },
+            "SCD": {
+              "z": 0.0,
+              "log2fc": -0.0532
+            },
+            "VCL": {
+              "z": 0.0,
+              "log2fc": -0.0503
+            },
+            "ICAM1": {
+              "z": 0.0,
+              "log2fc": 0.0049
+            }
+          },
+          "negative_controls": {
+            "VCL": 0.0,
+            "ICAM1": 0.0
+          }
+        },
+        {
+          "drug": "Cephalothin",
+          "dose_um": 0.25,
+          "off_target_stress": 0.12,
+          "active_target_count": 1,
+          "active_targets": [
+            "SOD2"
+          ],
+          "genes": {
+            "FNDC3B": {
+              "z": 0.0,
+              "log2fc": -0.0304
+            },
+            "SERPINE1": {
+              "z": 0.0,
+              "log2fc": -0.0033
+            },
+            "RICTOR": {
+              "z": 0.0,
+              "log2fc": -0.0163
+            },
+            "SOD2": {
+              "z": -1.212,
+              "log2fc": -0.1676
+            },
+            "PDE4D": {
+              "z": 0.0,
+              "log2fc": -0.043
+            },
+            "KYNU": {
+              "z": 0.0,
+              "log2fc": 0.0013
+            },
+            "IGFBP4": {
+              "z": 0.0,
+              "log2fc": -0.0229
+            },
+            "FTH1": {
+              "z": -0.316,
+              "log2fc": -0.0374
+            },
+            "SCD": {
+              "z": 0.0,
+              "log2fc": -0.0532
+            },
+            "VCL": {
+              "z": 0.0,
+              "log2fc": -0.0503
+            },
+            "ICAM1": {
+              "z": 0.0,
+              "log2fc": 0.0049
+            }
+          },
+          "negative_controls": {
+            "VCL": 0.0,
+            "ICAM1": 0.0
+          }
+        },
+        {
+          "drug": "Cephalothin",
+          "dose_um": 0.5,
+          "off_target_stress": 0.12,
+          "active_target_count": 3,
+          "active_targets": [
+            "FNDC3B",
+            "SOD2",
+            "FTH1"
+          ],
+          "genes": {
+            "FNDC3B": {
+              "z": -1.447,
+              "log2fc": -0.2474
+            },
+            "SERPINE1": {
+              "z": 0.0,
+              "log2fc": -0.0033
+            },
+            "RICTOR": {
+              "z": 0.0,
+              "log2fc": -0.0163
+            },
+            "SOD2": {
+              "z": -1.244,
+              "log2fc": -0.1724
+            },
+            "PDE4D": {
+              "z": 0.0,
+              "log2fc": -0.043
+            },
+            "KYNU": {
+              "z": 0.0,
+              "log2fc": 0.0013
+            },
+            "IGFBP4": {
+              "z": 0.0,
+              "log2fc": -0.0229
+            },
+            "FTH1": {
+              "z": -1.176,
+              "log2fc": -0.1664
+            },
+            "SCD": {
+              "z": 0.0,
+              "log2fc": -0.0532
+            },
+            "VCL": {
+              "z": 0.0,
+              "log2fc": -0.0503
+            },
+            "ICAM1": {
+              "z": 0.0,
+              "log2fc": 0.0049
+            }
+          },
+          "negative_controls": {
+            "VCL": 0.0,
+            "ICAM1": 0.0
+          }
+        },
+        {
+          "drug": "Cephalothin",
+          "dose_um": 1.0,
+          "off_target_stress": 0.12,
+          "active_target_count": 4,
+          "active_targets": [
+            "FNDC3B",
+            "RICTOR",
+            "IGFBP4",
+            "FTH1"
+          ],
+          "genes": {
+            "FNDC3B": {
+              "z": -1.586,
+              "log2fc": -0.2683
+            },
+            "SERPINE1": {
+              "z": 0.0,
+              "log2fc": -0.0033
+            },
+            "RICTOR": {
+              "z": -0.956,
+              "log2fc": -0.1597
+            },
+            "SOD2": {
+              "z": 0.0,
+              "log2fc": 0.0142
+            },
+            "PDE4D": {
+              "z": 0.0,
+              "log2fc": -0.043
+            },
+            "KYNU": {
+              "z": 0.0,
+              "log2fc": 0.0013
+            },
+            "IGFBP4": {
+              "z": -0.866,
+              "log2fc": -0.1528
+            },
+            "FTH1": {
+              "z": -1.08,
+              "log2fc": -0.152
+            },
+            "SCD": {
+              "z": 0.0,
+              "log2fc": -0.0532
+            },
+            "VCL": {
+              "z": 0.0,
+              "log2fc": -0.0503
+            },
+            "ICAM1": {
+              "z": 0.0,
+              "log2fc": 0.0049
+            }
+          },
+          "negative_controls": {
+            "VCL": 0.0,
+            "ICAM1": 0.0
+          }
+        },
+        {
+          "drug": "Cephalothin",
+          "dose_um": 2.0,
+          "off_target_stress": 0.12,
+          "active_target_count": 3,
+          "active_targets": [
+            "FNDC3B",
+            "SOD2",
+            "FTH1"
+          ],
+          "genes": {
+            "FNDC3B": {
+              "z": -1.58,
+              "log2fc": -0.2674
+            },
+            "SERPINE1": {
+              "z": 0.0,
+              "log2fc": -0.0033
+            },
+            "RICTOR": {
+              "z": 0.0,
+              "log2fc": -0.0163
+            },
+            "SOD2": {
+              "z": -0.943,
+              "log2fc": -0.1272
+            },
+            "PDE4D": {
+              "z": 0.0,
+              "log2fc": -0.043
+            },
+            "KYNU": {
+              "z": 0.0,
+              "log2fc": 0.0013
+            },
+            "IGFBP4": {
+              "z": 0.0,
+              "log2fc": -0.0229
+            },
+            "FTH1": {
+              "z": -0.975,
+              "log2fc": -0.1362
+            },
+            "SCD": {
+              "z": 0.0,
+              "log2fc": -0.0532
+            },
+            "VCL": {
+              "z": -0.267,
+              "log2fc": -0.0904
+            },
+            "ICAM1": {
+              "z": 0.0,
+              "log2fc": 0.0049
+            }
+          },
+          "negative_controls": {
+            "VCL": -0.267,
+            "ICAM1": 0.0
+          }
+        }
+      ]
+    },
+    "Pentazocine": {
+      "smiles": "CC(C)=CCN1CCC2(C)c3cc(O)ccc3CC1C2C",
+      "elapsed_s": 46.8,
+      "run_receipt_id": null,
+      "doses": [
+        {
+          "drug": "Pentazocine",
+          "dose_um": 0.05,
+          "off_target_stress": 0.12,
+          "active_target_count": 2,
+          "active_targets": [
+            "IGFBP4",
+            "FTH1"
+          ],
+          "genes": {
+            "FNDC3B": {
+              "z": 0.0,
+              "log2fc": -0.0304
+            },
+            "SERPINE1": {
+              "z": 0.0,
+              "log2fc": -0.0033
+            },
+            "RICTOR": {
+              "z": 0.0,
+              "log2fc": -0.0163
+            },
+            "SOD2": {
+              "z": 0.0,
+              "log2fc": 0.0142
+            },
+            "PDE4D": {
+              "z": 0.0,
+              "log2fc": -0.043
+            },
+            "KYNU": {
+              "z": 0.0,
+              "log2fc": 0.0013
+            },
+            "IGFBP4": {
+              "z": -0.796,
+              "log2fc": -0.1422
+            },
+            "FTH1": {
+              "z": -1.2,
+              "log2fc": -0.1699
+            },
+            "SCD": {
+              "z": -0.308,
+              "log2fc": -0.0994
+            },
+            "VCL": {
+              "z": -0.329,
+              "log2fc": -0.0996
+            },
+            "ICAM1": {
+              "z": 0.0,
+              "log2fc": 0.0049
+            }
+          },
+          "negative_controls": {
+            "VCL": -0.329,
+            "ICAM1": 0.0
+          }
+        },
+        {
+          "drug": "Pentazocine",
+          "dose_um": 0.1,
+          "off_target_stress": 0.12,
+          "active_target_count": 4,
+          "active_targets": [
+            "FNDC3B",
+            "PDE4D",
+            "IGFBP4",
+            "SCD"
+          ],
+          "genes": {
+            "FNDC3B": {
+              "z": -1.573,
+              "log2fc": -0.2663
+            },
+            "SERPINE1": {
+              "z": 0.0,
+              "log2fc": -0.0033
+            },
+            "RICTOR": {
+              "z": 0.0,
+              "log2fc": -0.0163
+            },
+            "SOD2": {
+              "z": 0.0,
+              "log2fc": 0.0142
+            },
+            "PDE4D": {
+              "z": -1.098,
+              "log2fc": -0.2077
+            },
+            "KYNU": {
+              "z": 0.0,
+              "log2fc": 0.0013
+            },
+            "IGFBP4": {
+              "z": -0.527,
+              "log2fc": -0.102
+            },
+            "FTH1": {
+              "z": -0.082,
+              "log2fc": -0.0023
+            },
+            "SCD": {
+              "z": -0.896,
+              "log2fc": -0.1875
+            },
+            "VCL": {
+              "z": -0.085,
+              "log2fc": -0.063
+            },
+            "ICAM1": {
+              "z": 0.0,
+              "log2fc": 0.0049
+            }
+          },
+          "negative_controls": {
+            "VCL": -0.085,
+            "ICAM1": 0.0
+          }
+        },
+        {
+          "drug": "Pentazocine",
+          "dose_um": 0.25,
+          "off_target_stress": 0.12,
+          "active_target_count": 4,
+          "active_targets": [
+            "FNDC3B",
+            "KYNU",
+            "IGFBP4",
+            "SCD"
+          ],
+          "genes": {
+            "FNDC3B": {
+              "z": -1.482,
+              "log2fc": -0.2526
+            },
+            "SERPINE1": {
+              "z": 0.0,
+              "log2fc": -0.0033
+            },
+            "RICTOR": {
+              "z": 0.0,
+              "log2fc": -0.0163
+            },
+            "SOD2": {
+              "z": 0.0,
+              "log2fc": 0.0142
+            },
+            "PDE4D": {
+              "z": 0.0,
+              "log2fc": -0.043
+            },
+            "KYNU": {
+              "z": -1.056,
+              "log2fc": -0.1571
+            },
+            "IGFBP4": {
+              "z": -0.804,
+              "log2fc": -0.1434
+            },
+            "FTH1": {
+              "z": -0.084,
+              "log2fc": -0.0026
+            },
+            "SCD": {
+              "z": -0.88,
+              "log2fc": -0.1851
+            },
+            "VCL": {
+              "z": -0.275,
+              "log2fc": -0.0915
+            },
+            "ICAM1": {
+              "z": 0.0,
+              "log2fc": 0.0049
+            }
+          },
+          "negative_controls": {
+            "VCL": -0.275,
+            "ICAM1": 0.0
+          }
+        },
+        {
+          "drug": "Pentazocine",
+          "dose_um": 0.5,
+          "off_target_stress": 0.12,
+          "active_target_count": 3,
+          "active_targets": [
+            "FNDC3B",
+            "IGFBP4",
+            "SCD"
+          ],
+          "genes": {
+            "FNDC3B": {
+              "z": -1.586,
+              "log2fc": -0.2683
+            },
+            "SERPINE1": {
+              "z": 0.0,
+              "log2fc": -0.0033
+            },
+            "RICTOR": {
+              "z": 0.0,
+              "log2fc": -0.0163
+            },
+            "SOD2": {
+              "z": 0.0,
+              "log2fc": 0.0142
+            },
+            "PDE4D": {
+              "z": 0.0,
+              "log2fc": -0.043
+            },
+            "KYNU": {
+              "z": 0.0,
+              "log2fc": 0.0013
+            },
+            "IGFBP4": {
+              "z": -0.611,
+              "log2fc": -0.1145
+            },
+            "FTH1": {
+              "z": -0.053,
+              "log2fc": 0.0021
+            },
+            "SCD": {
+              "z": -0.911,
+              "log2fc": -0.1898
+            },
+            "VCL": {
+              "z": 0.0,
+              "log2fc": -0.0503
+            },
+            "ICAM1": {
+              "z": 0.0,
+              "log2fc": 0.0049
+            }
+          },
+          "negative_controls": {
+            "VCL": 0.0,
+            "ICAM1": 0.0
+          }
+        },
+        {
+          "drug": "Pentazocine",
+          "dose_um": 1.0,
+          "off_target_stress": 0.12,
+          "active_target_count": 4,
+          "active_targets": [
+            "FNDC3B",
+            "RICTOR",
+            "FTH1",
+            "SCD"
+          ],
+          "genes": {
+            "FNDC3B": {
+              "z": -1.566,
+              "log2fc": -0.2653
+            },
+            "SERPINE1": {
+              "z": 0.0,
+              "log2fc": -0.0033
+            },
+            "RICTOR": {
+              "z": -1.03,
+              "log2fc": -0.1708
+            },
+            "SOD2": {
+              "z": 0.0,
+              "log2fc": 0.0142
+            },
+            "PDE4D": {
+              "z": 0.0,
+              "log2fc": -0.043
+            },
+            "KYNU": {
+              "z": -0.396,
+              "log2fc": -0.0581
+            },
+            "IGFBP4": {
+              "z": -0.416,
+              "log2fc": -0.0853
+            },
+            "FTH1": {
+              "z": -0.757,
+              "log2fc": -0.1036
+            },
+            "SCD": {
+              "z": -0.826,
+              "log2fc": -0.177
+            },
+            "VCL": {
+              "z": 0.0,
+              "log2fc": -0.0503
+            },
+            "ICAM1": {
+              "z": 0.0,
+              "log2fc": 0.0049
+            }
+          },
+          "negative_controls": {
+            "VCL": 0.0,
+            "ICAM1": 0.0
+          }
+        },
+        {
+          "drug": "Pentazocine",
+          "dose_um": 2.0,
+          "off_target_stress": 0.12,
+          "active_target_count": 6,
+          "active_targets": [
+            "FNDC3B",
+            "RICTOR",
+            "PDE4D",
+            "KYNU",
+            "IGFBP4",
+            "FTH1"
+          ],
+          "genes": {
+            "FNDC3B": {
+              "z": -1.58,
+              "log2fc": -0.2674
+            },
+            "SERPINE1": {
+              "z": 0.0,
+              "log2fc": -0.0033
+            },
+            "RICTOR": {
+              "z": -0.576,
+              "log2fc": -0.1026
+            },
+            "SOD2": {
+              "z": 0.0,
+              "log2fc": 0.0142
+            },
+            "PDE4D": {
+              "z": -1.173,
+              "log2fc": -0.2189
+            },
+            "KYNU": {
+              "z": -0.985,
+              "log2fc": -0.1465
+            },
+            "IGFBP4": {
+              "z": -0.733,
+              "log2fc": -0.1328
+            },
+            "FTH1": {
+              "z": -0.942,
+              "log2fc": -0.1313
+            },
+            "SCD": {
+              "z": 0.0,
+              "log2fc": -0.0532
+            },
+            "VCL": {
+              "z": 0.0,
+              "log2fc": -0.0503
+            },
+            "ICAM1": {
+              "z": 0.0,
+              "log2fc": 0.0049
+            }
+          },
+          "negative_controls": {
+            "VCL": 0.0,
+            "ICAM1": 0.0
+          }
+        }
+      ]
+    },
+    "Sorivudine": {
+      "smiles": "O=c1[nH]c(=O)n([C@@H]2O[C@H](CO)[C@@H](O)[C@@H]2O)cc1/C=C/Br",
+      "elapsed_s": 47.1,
+      "run_receipt_id": null,
+      "doses": [
+        {
+          "drug": "Sorivudine",
+          "dose_um": 0.05,
+          "off_target_stress": 0.12,
+          "active_target_count": 1,
+          "active_targets": [
+            "FTH1"
+          ],
+          "genes": {
+            "FNDC3B": {
+              "z": 0.0,
+              "log2fc": -0.0304
+            },
+            "SERPINE1": {
+              "z": 0.0,
+              "log2fc": -0.0033
+            },
+            "RICTOR": {
+              "z": 0.0,
+              "log2fc": -0.0163
+            },
+            "SOD2": {
+              "z": 0.0,
+              "log2fc": 0.0142
+            },
+            "PDE4D": {
+              "z": 0.0,
+              "log2fc": -0.043
+            },
+            "KYNU": {
+              "z": 0.0,
+              "log2fc": 0.0013
+            },
+            "IGFBP4": {
+              "z": 0.0,
+              "log2fc": -0.0229
+            },
+            "FTH1": {
+              "z": -1.144,
+              "log2fc": -0.1616
+            },
+            "SCD": {
+              "z": 0.0,
+              "log2fc": -0.0532
+            },
+            "VCL": {
+              "z": 0.0,
+              "log2fc": -0.0503
+            },
+            "ICAM1": {
+              "z": 0.0,
+              "log2fc": 0.0049
+            }
+          },
+          "negative_controls": {
+            "VCL": 0.0,
+            "ICAM1": 0.0
+          }
+        },
+        {
+          "drug": "Sorivudine",
+          "dose_um": 0.1,
+          "off_target_stress": 0.12,
+          "active_target_count": 2,
+          "active_targets": [
+            "SOD2",
+            "FTH1"
+          ],
+          "genes": {
+            "FNDC3B": {
+              "z": 0.0,
+              "log2fc": -0.0304
+            },
+            "SERPINE1": {
+              "z": 0.0,
+              "log2fc": -0.0033
+            },
+            "RICTOR": {
+              "z": 0.0,
+              "log2fc": -0.0163
+            },
+            "SOD2": {
+              "z": -1.042,
+              "log2fc": -0.1421
+            },
+            "PDE4D": {
+              "z": 0.0,
+              "log2fc": -0.043
+            },
+            "KYNU": {
+              "z": 0.0,
+              "log2fc": 0.0013
+            },
+            "IGFBP4": {
+              "z": 0.0,
+              "log2fc": -0.0229
+            },
+            "FTH1": {
+              "z": -1.137,
+              "log2fc": -0.1606
+            },
+            "SCD": {
+              "z": 0.0,
+              "log2fc": -0.0532
+            },
+            "VCL": {
+              "z": 0.0,
+              "log2fc": -0.0503
+            },
+            "ICAM1": {
+              "z": 0.0,
+              "log2fc": 0.0049
+            }
+          },
+          "negative_controls": {
+            "VCL": 0.0,
+            "ICAM1": 0.0
+          }
+        },
+        {
+          "drug": "Sorivudine",
+          "dose_um": 0.25,
+          "off_target_stress": 0.12,
+          "active_target_count": 2,
+          "active_targets": [
+            "FNDC3B",
+            "FTH1"
+          ],
+          "genes": {
+            "FNDC3B": {
+              "z": -1.41,
+              "log2fc": -0.2419
+            },
+            "SERPINE1": {
+              "z": 0.0,
+              "log2fc": -0.0033
+            },
+            "RICTOR": {
+              "z": 0.0,
+              "log2fc": -0.0163
+            },
+            "SOD2": {
+              "z": 0.0,
+              "log2fc": 0.0142
+            },
+            "PDE4D": {
+              "z": 0.0,
+              "log2fc": -0.043
+            },
+            "KYNU": {
+              "z": 0.0,
+              "log2fc": 0.0013
+            },
+            "IGFBP4": {
+              "z": 0.0,
+              "log2fc": -0.0229
+            },
+            "FTH1": {
+              "z": -1.144,
+              "log2fc": -0.1616
+            },
+            "SCD": {
+              "z": 0.0,
+              "log2fc": -0.0532
+            },
+            "VCL": {
+              "z": 0.0,
+              "log2fc": -0.0503
+            },
+            "ICAM1": {
+              "z": 0.0,
+              "log2fc": 0.0049
+            }
+          },
+          "negative_controls": {
+            "VCL": 0.0,
+            "ICAM1": 0.0
+          }
+        },
+        {
+          "drug": "Sorivudine",
+          "dose_um": 0.5,
+          "off_target_stress": 0.12,
+          "active_target_count": 3,
+          "active_targets": [
+            "FNDC3B",
+            "SOD2",
+            "FTH1"
+          ],
+          "genes": {
+            "FNDC3B": {
+              "z": -1.586,
+              "log2fc": -0.2683
+            },
+            "SERPINE1": {
+              "z": 0.0,
+              "log2fc": -0.0033
+            },
+            "RICTOR": {
+              "z": 0.0,
+              "log2fc": -0.0163
+            },
+            "SOD2": {
+              "z": -1.115,
+              "log2fc": -0.1531
+            },
+            "PDE4D": {
+              "z": 0.0,
+              "log2fc": -0.043
+            },
+            "KYNU": {
+              "z": 0.0,
+              "log2fc": 0.0013
+            },
+            "IGFBP4": {
+              "z": 0.0,
+              "log2fc": -0.0229
+            },
+            "FTH1": {
+              "z": -1.113,
+              "log2fc": -0.1569
+            },
+            "SCD": {
+              "z": 0.0,
+              "log2fc": -0.0532
+            },
+            "VCL": {
+              "z": 0.0,
+              "log2fc": -0.0503
+            },
+            "ICAM1": {
+              "z": 0.0,
+              "log2fc": 0.0049
+            }
+          },
+          "negative_controls": {
+            "VCL": 0.0,
+            "ICAM1": 0.0
+          }
+        },
+        {
+          "drug": "Sorivudine",
+          "dose_um": 1.0,
+          "off_target_stress": 0.12,
+          "active_target_count": 4,
+          "active_targets": [
+            "FNDC3B",
+            "RICTOR",
+            "SOD2",
+            "FTH1"
+          ],
+          "genes": {
+            "FNDC3B": {
+              "z": -1.545,
+              "log2fc": -0.2622
+            },
+            "SERPINE1": {
+              "z": 0.0,
+              "log2fc": -0.0033
+            },
+            "RICTOR": {
+              "z": -0.576,
+              "log2fc": -0.1026
+            },
+            "SOD2": {
+              "z": -1.042,
+              "log2fc": -0.1421
+            },
+            "PDE4D": {
+              "z": 0.0,
+              "log2fc": -0.043
+            },
+            "KYNU": {
+              "z": 0.0,
+              "log2fc": 0.0013
+            },
+            "IGFBP4": {
+              "z": 0.0,
+              "log2fc": -0.0229
+            },
+            "FTH1": {
+              "z": -0.975,
+              "log2fc": -0.1362
+            },
+            "SCD": {
+              "z": 0.0,
+              "log2fc": -0.0532
+            },
+            "VCL": {
+              "z": 0.0,
+              "log2fc": -0.0503
+            },
+            "ICAM1": {
+              "z": 0.0,
+              "log2fc": 0.0049
+            }
+          },
+          "negative_controls": {
+            "VCL": 0.0,
+            "ICAM1": 0.0
+          }
+        },
+        {
+          "drug": "Sorivudine",
+          "dose_um": 2.0,
+          "off_target_stress": 0.12,
+          "active_target_count": 4,
+          "active_targets": [
+            "FNDC3B",
+            "RICTOR",
+            "SOD2",
+            "FTH1"
+          ],
+          "genes": {
+            "FNDC3B": {
+              "z": -1.516,
+              "log2fc": -0.2577
+            },
+            "SERPINE1": {
+              "z": 0.0,
+              "log2fc": -0.0033
+            },
+            "RICTOR": {
+              "z": -0.583,
+              "log2fc": -0.1037
+            },
+            "SOD2": {
+              "z": -0.848,
+              "log2fc": -0.113
+            },
+            "PDE4D": {
+              "z": 0.0,
+              "log2fc": -0.043
+            },
+            "KYNU": {
+              "z": 0.0,
+              "log2fc": 0.0013
+            },
+            "IGFBP4": {
+              "z": 0.0,
+              "log2fc": -0.0229
+            },
+            "FTH1": {
+              "z": -0.849,
+              "log2fc": -0.1173
+            },
+            "SCD": {
+              "z": 0.0,
+              "log2fc": -0.0532
+            },
+            "VCL": {
+              "z": 0.0,
+              "log2fc": -0.0503
+            },
+            "ICAM1": {
+              "z": 0.0,
+              "log2fc": 0.0049
+            }
+          },
+          "negative_controls": {
+            "VCL": 0.0,
+            "ICAM1": 0.0
+          }
+        }
+      ]
+    },
+    "Praziquantel": {
+      "smiles": "O=C(C1CCCCC1)N1CC(=O)N2CCc3ccccc3C2C1",
+      "elapsed_s": 47.1,
+      "run_receipt_id": null,
+      "doses": [
+        {
+          "drug": "Praziquantel",
+          "dose_um": 0.05,
+          "off_target_stress": 0.12,
+          "active_target_count": 3,
+          "active_targets": [
+            "FNDC3B",
+            "PDE4D",
+            "FTH1"
+          ],
+          "genes": {
+            "FNDC3B": {
+              "z": -1.503,
+              "log2fc": -0.2558
+            },
+            "SERPINE1": {
+              "z": 0.0,
+              "log2fc": -0.0033
+            },
+            "RICTOR": {
+              "z": 0.0,
+              "log2fc": -0.0163
+            },
+            "SOD2": {
+              "z": 0.0,
+              "log2fc": 0.0142
+            },
+            "PDE4D": {
+              "z": -1.231,
+              "log2fc": -0.2276
+            },
+            "KYNU": {
+              "z": 0.0,
+              "log2fc": 0.0013
+            },
+            "IGFBP4": {
+              "z": -0.361,
+              "log2fc": -0.077
+            },
+            "FTH1": {
+              "z": -1.065,
+              "log2fc": -0.1497
+            },
+            "SCD": {
+              "z": -0.382,
+              "log2fc": -0.1104
+            },
+            "VCL": {
+              "z": -0.085,
+              "log2fc": -0.063
+            },
+            "ICAM1": {
+              "z": 0.0,
+              "log2fc": 0.0049
+            }
+          },
+          "negative_controls": {
+            "VCL": -0.085,
+            "ICAM1": 0.0
+          }
+        },
+        {
+          "drug": "Praziquantel",
+          "dose_um": 0.1,
+          "off_target_stress": 0.12,
+          "active_target_count": 2,
+          "active_targets": [
+            "FNDC3B",
+            "FTH1"
+          ],
+          "genes": {
+            "FNDC3B": {
+              "z": -1.585,
+              "log2fc": -0.2682
+            },
+            "SERPINE1": {
+              "z": 0.0,
+              "log2fc": -0.0033
+            },
+            "RICTOR": {
+              "z": 0.0,
+              "log2fc": -0.0163
+            },
+            "SOD2": {
+              "z": 0.0,
+              "log2fc": 0.0142
+            },
+            "PDE4D": {
+              "z": 0.0,
+              "log2fc": -0.043
+            },
+            "KYNU": {
+              "z": 0.0,
+              "log2fc": 0.0013
+            },
+            "IGFBP4": {
+              "z": 0.0,
+              "log2fc": -0.0229
+            },
+            "FTH1": {
+              "z": -1.112,
+              "log2fc": -0.1567
+            },
+            "SCD": {
+              "z": 0.0,
+              "log2fc": -0.0532
+            },
+            "VCL": {
+              "z": 0.0,
+              "log2fc": -0.0503
+            },
+            "ICAM1": {
+              "z": 0.0,
+              "log2fc": 0.0049
+            }
+          },
+          "negative_controls": {
+            "VCL": 0.0,
+            "ICAM1": 0.0
+          }
+        },
+        {
+          "drug": "Praziquantel",
+          "dose_um": 0.25,
+          "off_target_stress": 0.12,
+          "active_target_count": 4,
+          "active_targets": [
+            "FNDC3B",
+            "PDE4D",
+            "IGFBP4",
+            "FTH1"
+          ],
+          "genes": {
+            "FNDC3B": {
+              "z": -1.585,
+              "log2fc": -0.2682
+            },
+            "SERPINE1": {
+              "z": 0.0,
+              "log2fc": -0.0033
+            },
+            "RICTOR": {
+              "z": 0.0,
+              "log2fc": -0.0163
+            },
+            "SOD2": {
+              "z": 0.0,
+              "log2fc": 0.0142
+            },
+            "PDE4D": {
+              "z": -0.978,
+              "log2fc": -0.1896
+            },
+            "KYNU": {
+              "z": 0.0,
+              "log2fc": 0.0013
+            },
+            "IGFBP4": {
+              "z": -0.772,
+              "log2fc": -0.1387
+            },
+            "FTH1": {
+              "z": -1.176,
+              "log2fc": -0.1663
+            },
+            "SCD": {
+              "z": 0.0,
+              "log2fc": -0.0532
+            },
+            "VCL": {
+              "z": 0.0,
+              "log2fc": -0.0503
+            },
+            "ICAM1": {
+              "z": 0.0,
+              "log2fc": 0.0049
+            }
+          },
+          "negative_controls": {
+            "VCL": 0.0,
+            "ICAM1": 0.0
+          }
+        },
+        {
+          "drug": "Praziquantel",
+          "dose_um": 0.5,
+          "off_target_stress": 0.12,
+          "active_target_count": 3,
+          "active_targets": [
+            "FNDC3B",
+            "IGFBP4",
+            "FTH1"
+          ],
+          "genes": {
+            "FNDC3B": {
+              "z": -1.579,
+              "log2fc": -0.2672
+            },
+            "SERPINE1": {
+              "z": 0.0,
+              "log2fc": -0.0033
+            },
+            "RICTOR": {
+              "z": 0.0,
+              "log2fc": -0.0163
+            },
+            "SOD2": {
+              "z": 0.0,
+              "log2fc": 0.0142
+            },
+            "PDE4D": {
+              "z": 0.0,
+              "log2fc": -0.043
+            },
+            "KYNU": {
+              "z": 0.0,
+              "log2fc": 0.0013
+            },
+            "IGFBP4": {
+              "z": -0.764,
+              "log2fc": -0.1375
+            },
+            "FTH1": {
+              "z": -1.137,
+              "log2fc": -0.1605
+            },
+            "SCD": {
+              "z": 0.0,
+              "log2fc": -0.0532
+            },
+            "VCL": {
+              "z": -0.369,
+              "log2fc": -0.1056
+            },
+            "ICAM1": {
+              "z": 0.0,
+              "log2fc": 0.0049
+            }
+          },
+          "negative_controls": {
+            "VCL": -0.369,
+            "ICAM1": 0.0
+          }
+        },
+        {
+          "drug": "Praziquantel",
+          "dose_um": 1.0,
+          "off_target_stress": 0.12,
+          "active_target_count": 5,
+          "active_targets": [
+            "FNDC3B",
+            "PDE4D",
+            "KYNU",
+            "IGFBP4",
+            "FTH1"
+          ],
+          "genes": {
+            "FNDC3B": {
+              "z": -1.586,
+              "log2fc": -0.2683
+            },
+            "SERPINE1": {
+              "z": 0.0,
+              "log2fc": -0.0033
+            },
+            "RICTOR": {
+              "z": 0.0,
+              "log2fc": -0.0163
+            },
+            "SOD2": {
+              "z": 0.0,
+              "log2fc": 0.0142
+            },
+            "PDE4D": {
+              "z": -1.114,
+              "log2fc": -0.2101
+            },
+            "KYNU": {
+              "z": -1.024,
+              "log2fc": -0.1524
+            },
+            "IGFBP4": {
+              "z": -0.611,
+              "log2fc": -0.1145
+            },
+            "FTH1": {
+              "z": -1.08,
+              "log2fc": -0.152
+            },
+            "SCD": {
+              "z": 0.0,
+              "log2fc": -0.0532
+            },
+            "VCL": {
+              "z": 0.0,
+              "log2fc": -0.0503
+            },
+            "ICAM1": {
+              "z": 0.0,
+              "log2fc": 0.0049
+            }
+          },
+          "negative_controls": {
+            "VCL": 0.0,
+            "ICAM1": 0.0
+          }
+        },
+        {
+          "drug": "Praziquantel",
+          "dose_um": 2.0,
+          "off_target_stress": 0.12,
+          "active_target_count": 3,
+          "active_targets": [
+            "FNDC3B",
+            "KYNU",
+            "FTH1"
+          ],
+          "genes": {
+            "FNDC3B": {
+              "z": -1.577,
+              "log2fc": -0.2669
+            },
+            "SERPINE1": {
+              "z": 0.0,
+              "log2fc": -0.0033
+            },
+            "RICTOR": {
+              "z": 0.0,
+              "log2fc": -0.0163
+            },
+            "SOD2": {
+              "z": 0.0,
+              "log2fc": 0.0142
+            },
+            "PDE4D": {
+              "z": 0.0,
+              "log2fc": -0.043
+            },
+            "KYNU": {
+              "z": -1.016,
+              "log2fc": -0.1511
+            },
+            "IGFBP4": {
+              "z": 0.0,
+              "log2fc": -0.0229
+            },
+            "FTH1": {
+              "z": -1.071,
+              "log2fc": -0.1506
+            },
+            "SCD": {
+              "z": 0.0,
+              "log2fc": -0.0532
+            },
+            "VCL": {
+              "z": 0.0,
+              "log2fc": -0.0503
+            },
+            "ICAM1": {
+              "z": 0.0,
+              "log2fc": 0.0049
+            }
+          },
+          "negative_controls": {
+            "VCL": 0.0,
+            "ICAM1": 0.0
+          }
+        }
+      ]
+    }
+  }
+}

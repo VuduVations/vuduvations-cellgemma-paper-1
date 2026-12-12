@@ -1,0 +1,727 @@
+{
+  "study_id": "k562_heterogeneity_5cell_and_live_dose_curve_v1",
+  "generated_at_utc": "2026-12-06T22:03:33Z",
+  "total_elapsed_s": 190.1,
+  "model_id": "google/cellgemma-e4b (MLX-4bit)",
+  "weights_sha256": "cd44d9132c915a9f06944111d4ce0b8f527a74239af8792b1357cd37ef62078c",
+  "targets": [
+    "HSPD1",
+    "HSP90AB1",
+    "NPM1",
+    "MYC",
+    "HBG2"
+  ],
+  "heterogeneity_5cell": [
+    {
+      "cell_idx": 0,
+      "control_cell_id": "GGGACCTGTCATGGCC-1",
+      "elapsed_s": 24.8,
+      "predictions": {
+        "Eliglustat": {
+          "HSPD1": {
+            "z": -0.734,
+            "log2fc": -0.3299
+          },
+          "HSP90AB1": {
+            "z": 0.036,
+            "log2fc": -0.1308
+          },
+          "NPM1": {
+            "z": -0.391,
+            "log2fc": -0.2443
+          },
+          "MYC": {
+            "z": 0.0,
+            "log2fc": -0.1382
+          },
+          "HBG2": {
+            "z": -0.366,
+            "log2fc": -0.1005
+          }
+        },
+        "Cephalothin": {
+          "HSPD1": {
+            "z": -0.179,
+            "log2fc": -0.2466
+          },
+          "HSP90AB1": {
+            "z": 0.516,
+            "log2fc": -0.0588
+          },
+          "NPM1": {
+            "z": 0.047,
+            "log2fc": -0.1786
+          },
+          "MYC": {
+            "z": 0.0,
+            "log2fc": -0.1382
+          },
+          "HBG2": {
+            "z": -0.32,
+            "log2fc": -0.0936
+          }
+        },
+        "Vorinostat": {
+          "HSPD1": {
+            "z": -0.362,
+            "log2fc": -0.2741
+          },
+          "HSP90AB1": {
+            "z": 0.626,
+            "log2fc": -0.0424
+          },
+          "NPM1": {
+            "z": 0.05,
+            "log2fc": -0.1782
+          },
+          "MYC": {
+            "z": 0.0,
+            "log2fc": -0.1382
+          },
+          "HBG2": {
+            "z": -0.67,
+            "log2fc": -0.146
+          }
+        },
+        "DMSO": {
+          "HSPD1": {
+            "z": 0.0,
+            "log2fc": 0.0
+          },
+          "HSP90AB1": {
+            "z": 0.0,
+            "log2fc": 0.0
+          },
+          "NPM1": {
+            "z": 0.0,
+            "log2fc": 0.0
+          },
+          "MYC": {
+            "z": 0.0,
+            "log2fc": 0.0
+          },
+          "HBG2": {
+            "z": 0.0,
+            "log2fc": 0.0
+          }
+        }
+      }
+    },
+    {
+      "cell_idx": 1,
+      "control_cell_id": "GCCAACGTCGCAGAGA-1",
+      "elapsed_s": 23.7,
+      "predictions": {
+        "Eliglustat": {
+          "HSPD1": {
+            "z": 0.0,
+            "log2fc": -0.2197
+          },
+          "HSP90AB1": {
+            "z": 0.0,
+            "log2fc": -0.1362
+          },
+          "NPM1": {
+            "z": 0.0,
+            "log2fc": -0.1856
+          },
+          "MYC": {
+            "z": 0.0,
+            "log2fc": -0.1382
+          },
+          "HBG2": {
+            "z": -0.055,
+            "log2fc": -0.0539
+          }
+        },
+        "Cephalothin": {
+          "HSPD1": {
+            "z": 0.768,
+            "log2fc": -0.1046
+          },
+          "HSP90AB1": {
+            "z": 0.0,
+            "log2fc": -0.1362
+          },
+          "NPM1": {
+            "z": -0.014,
+            "log2fc": -0.1877
+          },
+          "MYC": {
+            "z": 0.0,
+            "log2fc": -0.1382
+          },
+          "HBG2": {
+            "z": -0.051,
+            "log2fc": -0.0532
+          }
+        },
+        "Vorinostat": {
+          "HSPD1": {
+            "z": 0.253,
+            "log2fc": -0.1818
+          },
+          "HSP90AB1": {
+            "z": 0.0,
+            "log2fc": -0.1362
+          },
+          "NPM1": {
+            "z": 0.83,
+            "log2fc": -0.0611
+          },
+          "MYC": {
+            "z": 0.0,
+            "log2fc": -0.1382
+          },
+          "HBG2": {
+            "z": -0.04,
+            "log2fc": -0.0516
+          }
+        },
+        "DMSO": {
+          "HSPD1": {
+            "z": 0.0,
+            "log2fc": 0.0
+          },
+          "HSP90AB1": {
+            "z": 0.0,
+            "log2fc": 0.0
+          },
+          "NPM1": {
+            "z": 0.0,
+            "log2fc": 0.0
+          },
+          "MYC": {
+            "z": 0.0,
+            "log2fc": 0.0
+          },
+          "HBG2": {
+            "z": 0.0,
+            "log2fc": 0.0
+          }
+        }
+      }
+    },
+    {
+      "cell_idx": 2,
+      "control_cell_id": "GTATTTCAGGTGCATG-1",
+      "elapsed_s": 23.4,
+      "predictions": {
+        "Eliglustat": {
+          "HSPD1": {
+            "z": 0.0,
+            "log2fc": -0.2197
+          },
+          "HSP90AB1": {
+            "z": 0.147,
+            "log2fc": -0.1142
+          },
+          "NPM1": {
+            "z": 0.054,
+            "log2fc": -0.1776
+          },
+          "MYC": {
+            "z": -0.626,
+            "log2fc": -0.2322
+          },
+          "HBG2": {
+            "z": -0.177,
+            "log2fc": -0.0722
+          }
+        },
+        "Cephalothin": {
+          "HSPD1": {
+            "z": 0.273,
+            "log2fc": -0.1787
+          },
+          "HSP90AB1": {
+            "z": 0.052,
+            "log2fc": -0.1285
+          },
+          "NPM1": {
+            "z": -0.033,
+            "log2fc": -0.1906
+          },
+          "MYC": {
+            "z": 0.0,
+            "log2fc": -0.1382
+          },
+          "HBG2": {
+            "z": -0.21,
+            "log2fc": -0.0772
+          }
+        },
+        "Vorinostat": {
+          "HSPD1": {
+            "z": -0.078,
+            "log2fc": -0.2315
+          },
+          "HSP90AB1": {
+            "z": 0.0,
+            "log2fc": -0.1362
+          },
+          "NPM1": {
+            "z": 0.193,
+            "log2fc": -0.1568
+          },
+          "MYC": {
+            "z": 0.0,
+            "log2fc": -0.1382
+          },
+          "HBG2": {
+            "z": 0.0,
+            "log2fc": -0.0456
+          }
+        },
+        "DMSO": {
+          "HSPD1": {
+            "z": 0.0,
+            "log2fc": 0.0
+          },
+          "HSP90AB1": {
+            "z": 0.0,
+            "log2fc": 0.0
+          },
+          "NPM1": {
+            "z": 0.0,
+            "log2fc": 0.0
+          },
+          "MYC": {
+            "z": 0.0,
+            "log2fc": 0.0
+          },
+          "HBG2": {
+            "z": 0.0,
+            "log2fc": 0.0
+          }
+        }
+      }
+    },
+    {
+      "cell_idx": 3,
+      "control_cell_id": "TTCGCTGGTAACTTCG-1",
+      "elapsed_s": 23.6,
+      "predictions": {
+        "Eliglustat": {
+          "HSPD1": {
+            "z": 0.115,
+            "log2fc": -0.2025
+          },
+          "HSP90AB1": {
+            "z": -0.014,
+            "log2fc": -0.1382
+          },
+          "NPM1": {
+            "z": 0.022,
+            "log2fc": -0.1824
+          },
+          "MYC": {
+            "z": 0.161,
+            "log2fc": -0.1141
+          },
+          "HBG2": {
+            "z": -0.463,
+            "log2fc": -0.1151
+          }
+        },
+        "Cephalothin": {
+          "HSPD1": {
+            "z": -0.414,
+            "log2fc": -0.2819
+          },
+          "HSP90AB1": {
+            "z": 0.394,
+            "log2fc": -0.0772
+          },
+          "NPM1": {
+            "z": -0.617,
+            "log2fc": -0.2782
+          },
+          "MYC": {
+            "z": 0.367,
+            "log2fc": -0.0831
+          },
+          "HBG2": {
+            "z": 0.0,
+            "log2fc": -0.0456
+          }
+        },
+        "Vorinostat": {
+          "HSPD1": {
+            "z": -0.216,
+            "log2fc": -0.2521
+          },
+          "HSP90AB1": {
+            "z": 0.042,
+            "log2fc": -0.13
+          },
+          "NPM1": {
+            "z": 0.025,
+            "log2fc": -0.1819
+          },
+          "MYC": {
+            "z": 0.0,
+            "log2fc": -0.1382
+          },
+          "HBG2": {
+            "z": 0.0,
+            "log2fc": -0.0456
+          }
+        },
+        "DMSO": {
+          "HSPD1": {
+            "z": 0.0,
+            "log2fc": 0.0
+          },
+          "HSP90AB1": {
+            "z": 0.0,
+            "log2fc": 0.0
+          },
+          "NPM1": {
+            "z": 0.0,
+            "log2fc": 0.0
+          },
+          "MYC": {
+            "z": 0.0,
+            "log2fc": 0.0
+          },
+          "HBG2": {
+            "z": 0.0,
+            "log2fc": 0.0
+          }
+        }
+      }
+    },
+    {
+      "cell_idx": 4,
+      "control_cell_id": "GTGATGTGTAACTAAG-1",
+      "elapsed_s": 23.7,
+      "predictions": {
+        "Eliglustat": {
+          "HSPD1": {
+            "z": 0.05,
+            "log2fc": -0.2122
+          },
+          "HSP90AB1": {
+            "z": 0.271,
+            "log2fc": -0.0955
+          },
+          "NPM1": {
+            "z": -0.031,
+            "log2fc": -0.1904
+          },
+          "MYC": {
+            "z": 0.0,
+            "log2fc": -0.1382
+          },
+          "HBG2": {
+            "z": -0.335,
+            "log2fc": -0.0958
+          }
+        },
+        "Cephalothin": {
+          "HSPD1": {
+            "z": 0.0,
+            "log2fc": -0.2197
+          },
+          "HSP90AB1": {
+            "z": 0.0,
+            "log2fc": -0.1362
+          },
+          "NPM1": {
+            "z": 0.028,
+            "log2fc": -0.1815
+          },
+          "MYC": {
+            "z": 0.0,
+            "log2fc": -0.1382
+          },
+          "HBG2": {
+            "z": 0.0,
+            "log2fc": -0.0456
+          }
+        },
+        "Vorinostat": {
+          "HSPD1": {
+            "z": -0.689,
+            "log2fc": -0.3231
+          },
+          "HSP90AB1": {
+            "z": 0.0,
+            "log2fc": -0.1362
+          },
+          "NPM1": {
+            "z": -0.374,
+            "log2fc": -0.2417
+          },
+          "MYC": {
+            "z": 0.0,
+            "log2fc": -0.1382
+          },
+          "HBG2": {
+            "z": 0.0,
+            "log2fc": -0.0456
+          }
+        },
+        "DMSO": {
+          "HSPD1": {
+            "z": 0.0,
+            "log2fc": 0.0
+          },
+          "HSP90AB1": {
+            "z": 0.0,
+            "log2fc": 0.0
+          },
+          "NPM1": {
+            "z": 0.0,
+            "log2fc": 0.0
+          },
+          "MYC": {
+            "z": 0.0,
+            "log2fc": 0.0
+          },
+          "HBG2": {
+            "z": 0.0,
+            "log2fc": 0.0
+          }
+        }
+      }
+    }
+  ],
+  "live_dose_response": [
+    {
+      "drug": "Eliglustat",
+      "dose_um": 0.05,
+      "genes": {
+        "HSPD1": {
+          "z": 0.0,
+          "log2fc": -0.2197
+        },
+        "HSP90AB1": {
+          "z": 0.523,
+          "log2fc": -0.0578
+        },
+        "NPM1": {
+          "z": 0.483,
+          "log2fc": -0.1132
+        },
+        "MYC": {
+          "z": 0.0,
+          "log2fc": -0.1382
+        },
+        "HBG2": {
+          "z": 0.0,
+          "log2fc": -0.0456
+        }
+      }
+    },
+    {
+      "drug": "Eliglustat",
+      "dose_um": 0.1,
+      "genes": {
+        "HSPD1": {
+          "z": 0.071,
+          "log2fc": -0.2091
+        },
+        "HSP90AB1": {
+          "z": 0.208,
+          "log2fc": -0.1051
+        },
+        "NPM1": {
+          "z": 0.476,
+          "log2fc": -0.1142
+        },
+        "MYC": {
+          "z": 0.0,
+          "log2fc": -0.1382
+        },
+        "HBG2": {
+          "z": 0.0,
+          "log2fc": -0.0456
+        }
+      }
+    },
+    {
+      "drug": "Eliglustat",
+      "dose_um": 0.25,
+      "genes": {
+        "HSPD1": {
+          "z": -0.039,
+          "log2fc": -0.2256
+        },
+        "HSP90AB1": {
+          "z": 0.0,
+          "log2fc": -0.1361
+        },
+        "NPM1": {
+          "z": 0.081,
+          "log2fc": -0.1735
+        },
+        "MYC": {
+          "z": 0.0,
+          "log2fc": -0.1382
+        },
+        "HBG2": {
+          "z": 0.0,
+          "log2fc": -0.0456
+        }
+      }
+    },
+    {
+      "drug": "Eliglustat",
+      "dose_um": 1.0,
+      "genes": {
+        "HSPD1": {
+          "z": -0.734,
+          "log2fc": -0.3299
+        },
+        "HSP90AB1": {
+          "z": 0.036,
+          "log2fc": -0.1308
+        },
+        "NPM1": {
+          "z": -0.391,
+          "log2fc": -0.2443
+        },
+        "MYC": {
+          "z": 0.0,
+          "log2fc": -0.1382
+        },
+        "HBG2": {
+          "z": -0.366,
+          "log2fc": -0.1005
+        }
+      }
+    },
+    {
+      "drug": "Eliglustat",
+      "dose_um": 2.0,
+      "genes": {
+        "HSPD1": {
+          "z": 0.0,
+          "log2fc": -0.2197
+        },
+        "HSP90AB1": {
+          "z": 0.051,
+          "log2fc": -0.1286
+        },
+        "NPM1": {
+          "z": 0.717,
+          "log2fc": -0.078
+        },
+        "MYC": {
+          "z": 0.0,
+          "log2fc": -0.1382
+        },
+        "HBG2": {
+          "z": -0.045,
+          "log2fc": -0.0523
+        }
+      }
+    },
+    {
+      "drug": "Cephalothin",
+      "dose_um": 0.1,
+      "genes": {
+        "HSPD1": {
+          "z": 0.078,
+          "log2fc": -0.208
+        },
+        "HSP90AB1": {
+          "z": 0.0,
+          "log2fc": -0.1362
+        },
+        "NPM1": {
+          "z": 0.048,
+          "log2fc": -0.1785
+        },
+        "MYC": {
+          "z": 0.0,
+          "log2fc": -0.1382
+        },
+        "HBG2": {
+          "z": 0.0,
+          "log2fc": -0.0456
+        }
+      }
+    },
+    {
+      "drug": "Cephalothin",
+      "dose_um": 0.25,
+      "genes": {
+        "HSPD1": {
+          "z": 0.145,
+          "log2fc": -0.1981
+        },
+        "HSP90AB1": {
+          "z": 0.0,
+          "log2fc": -0.1362
+        },
+        "NPM1": {
+          "z": 0.122,
+          "log2fc": -0.1673
+        },
+        "MYC": {
+          "z": 0.0,
+          "log2fc": -0.1382
+        },
+        "HBG2": {
+          "z": 0.0,
+          "log2fc": -0.0456
+        }
+      }
+    },
+    {
+      "drug": "Cephalothin",
+      "dose_um": 1.0,
+      "genes": {
+        "HSPD1": {
+          "z": -0.179,
+          "log2fc": -0.2466
+        },
+        "HSP90AB1": {
+          "z": 0.516,
+          "log2fc": -0.0588
+        },
+        "NPM1": {
+          "z": 0.047,
+          "log2fc": -0.1786
+        },
+        "MYC": {
+          "z": 0.0,
+          "log2fc": -0.1382
+        },
+        "HBG2": {
+          "z": -0.32,
+          "log2fc": -0.0936
+        }
+      }
+    },
+    {
+      "drug": "Cephalothin",
+      "dose_um": 2.0,
+      "genes": {
+        "HSPD1": {
+          "z": -0.277,
+          "log2fc": -0.2613
+        },
+        "HSP90AB1": {
+          "z": -0.03,
+          "log2fc": -0.1408
+        },
+        "NPM1": {
+          "z": 0.191,
+          "log2fc": -0.157
+        },
+        "MYC": {
+          "z": 0.0,
+          "log2fc": -0.1382
+        },
+        "HBG2": {
+          "z": -0.312,
+          "log2fc": -0.0924
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,484 @@
+{
+  "schema": "paper-1-public-case-index",
+  "total_cases": 28,
+  "bundles": [
+    {
+      "case": "LIVE 1",
+      "case_reference": "mcos_audit_20261206T081915Z_22179e207e",
+      "cell_lines": [
+        "TAHOE_TUMOR_A"
+      ],
+      "target_genes": [
+        "FNDC3B"
+      ],
+      "total_candidates": 5,
+      "promoted_count": 0,
+      "archive_held_count": 1,
+      "archived_receipt_sha256": "948d8f44a3aaddcdc4d4a1579ebf2a6a6a4e392b2542bbc1e45f09ae45f327d9",
+      "archived_case_file_sha256": "cc565320b3eb5ef43c7752cd04bd5a7034487bfe90204a9edf5de919c1456d6a",
+      "file": "bundles/mcos_audit_20261206T081915Z_22179e207e.json",
+      "public_case_summary_sha256": "1540a7da2ea1af696582801b772667383a676d0f8afc94ed5f00f9deb66b19fe"
+    },
+    {
+      "case": "LIVE 2",
+      "case_reference": "mcos_audit_20261206T081940Z_8e6059877f",
+      "cell_lines": [
+        "TAHOE_CELL_1"
+      ],
+      "target_genes": [
+        "FNDC3B"
+      ],
+      "total_candidates": 4,
+      "promoted_count": 0,
+      "archive_held_count": 0,
+      "archived_receipt_sha256": "8ec167051ae0336c6e553bb6c6bd2f8660ef5eadfc1cd49f215334b7ea8a6c13",
+      "archived_case_file_sha256": "e12ff17f8814f6e9470b28f50c296107a50c21d86ff9e2d53f2ee1332d99f0a8",
+      "file": "bundles/mcos_audit_20261206T081940Z_8e6059877f.json",
+      "public_case_summary_sha256": "e09ab010c5fffcb6c2191f0bb9d4287363808a741946834f0a612966069a091f"
+    },
+    {
+      "case": "LIVE 3",
+      "case_reference": "mcos_audit_20261206T082049Z_2512c2c8de",
+      "cell_lines": [
+        "K562",
+        "TAHOE_CELL_0"
+      ],
+      "target_genes": [
+        "HSP90AB1"
+      ],
+      "total_candidates": 10,
+      "promoted_count": 2,
+      "archive_held_count": 0,
+      "archived_receipt_sha256": "4dacea6cd9ffc73475cc3cded20d156a4dc8575ab0baf46826a05c0c50124a06",
+      "archived_case_file_sha256": "fb0a12a6d89370816f70bed691aee3d177b341c1d9cf03a213f0be88a7f4d417",
+      "file": "bundles/mcos_audit_20261206T082049Z_2512c2c8de.json",
+      "public_case_summary_sha256": "e8bde37e5706da6b0b228fdfc105d42f814d7d17341fdbdad5a3869e262eb652"
+    },
+    {
+      "case": "LIVE 4",
+      "case_reference": "mcos_audit_20261206T082409Z_7134d714df",
+      "cell_lines": [
+        "K562",
+        "TAHOE_TUMOR_A"
+      ],
+      "target_genes": [
+        "FNDC3B"
+      ],
+      "total_candidates": 24,
+      "promoted_count": 10,
+      "archive_held_count": 0,
+      "archived_receipt_sha256": "09076b7f2c9cfdfe6ba321923790071f94dc7fab53f72578c4f8d52fbaacb65c",
+      "archived_case_file_sha256": "81d710d8bcf944169dc383827fbb2367253e3819c75d0b72f9a0bc5f9f800a91",
+      "file": "bundles/mcos_audit_20261206T082409Z_7134d714df.json",
+      "public_case_summary_sha256": "dbc1e3d9c317621cdc9d40e4c21a9dbe9b6a2df275dfe320f56517330a5c37b8"
+    },
+    {
+      "case": "LIVE 5",
+      "case_reference": "mcos_audit_20261206T021552Z_58ec0a988b",
+      "cell_lines": [
+        "A549"
+      ],
+      "target_genes": [
+        "FNDC3B"
+      ],
+      "total_candidates": 13,
+      "promoted_count": 9,
+      "archive_held_count": 0,
+      "archived_receipt_sha256": "a858ab85044003ca24a9e93a9484beaec5cf9adaad2cba63074abff9ee55fb95",
+      "archived_case_file_sha256": "2d7bb7af62119515532040a4465efb349e52839dc610c239d80294b50e2bc6ea",
+      "file": "bundles/mcos_audit_20261206T021552Z_58ec0a988b.json",
+      "public_case_summary_sha256": "e919ccb9418cae9cc7999a53c4313c1e5e237dfee5b7bb477046d961e8fada58"
+    },
+    {
+      "case": "LIVE 6",
+      "case_reference": "mcos_audit_20261206T054545Z_b02418e079",
+      "cell_lines": [
+        "A549"
+      ],
+      "target_genes": [
+        "SERPINE1"
+      ],
+      "total_candidates": 13,
+      "promoted_count": 1,
+      "archive_held_count": 0,
+      "archived_receipt_sha256": "624a2db6e67fddd2726aaad92ee0ff2686dc0fae169b8e0449d2f2b68d620e16",
+      "archived_case_file_sha256": "b7bb4142d5fb98324454ba05916266619831b595543f6463759824f3a52d7a0f",
+      "file": "bundles/mcos_audit_20261206T054545Z_b02418e079.json",
+      "public_case_summary_sha256": "8fbfed8598d5eef3b972b05295300abe940a6c62bfd16a9f9a0f65e2a50e644f"
+    },
+    {
+      "case": "LIVE 7",
+      "case_reference": "mcos_audit_20261206T054718Z_e6aa061f3e",
+      "cell_lines": [
+        "A549"
+      ],
+      "target_genes": [
+        "PDE4D"
+      ],
+      "total_candidates": 13,
+      "promoted_count": 3,
+      "archive_held_count": 0,
+      "archived_receipt_sha256": "0fb61af8413f8402ecb4874885310303e1e687ad0998e9471efabf68596b4464",
+      "archived_case_file_sha256": "197801e394f62dd1e67fe8e79944bcfd3e23529c41627a1033ed88afa6306b20",
+      "file": "bundles/mcos_audit_20261206T054718Z_e6aa061f3e.json",
+      "public_case_summary_sha256": "fef1adb9fdbb8b1f70a638310d7fde10b24577bc2d5ee96211981b9c69e1800d"
+    },
+    {
+      "case": "LIVE 8",
+      "case_reference": "mcos_audit_20261206T044147Z_67ccd7ed60",
+      "cell_lines": [
+        "A549"
+      ],
+      "target_genes": [
+        "KYNU"
+      ],
+      "total_candidates": 13,
+      "promoted_count": 4,
+      "archive_held_count": 0,
+      "archived_receipt_sha256": "4f1f5c5f18157917c64031f66ad3e74efb20eb9257972105a1334606fadb7534",
+      "archived_case_file_sha256": "764eca391cd8834219c910c19be7ec94ffaeefc8a085b486809672a7a2878777",
+      "file": "bundles/mcos_audit_20261206T044147Z_67ccd7ed60.json",
+      "public_case_summary_sha256": "eb387753e602befadc0cedf2fd47683fb00b69f0ef5411752494010d4260a03f"
+    },
+    {
+      "case": "LIVE 9",
+      "case_reference": "mcos_audit_20261206T054851Z_6b2df2b172",
+      "cell_lines": [
+        "A549"
+      ],
+      "target_genes": [
+        "IGFBP4"
+      ],
+      "total_candidates": 13,
+      "promoted_count": 5,
+      "archive_held_count": 0,
+      "archived_receipt_sha256": "851421780f4654e3a19edc52f988149cd7de8a7a1abecad27e3c207e12d53a20",
+      "archived_case_file_sha256": "231a23599cc41ddcb95ad90793924dfaf2830b545efe3b2dc16081f1f1084194",
+      "file": "bundles/mcos_audit_20261206T054851Z_6b2df2b172.json",
+      "public_case_summary_sha256": "4162c6d49d419ce1c4f779f4704cf29114a6dd85e7e1ac715742edb71d132f90"
+    },
+    {
+      "case": "LIVE 10",
+      "case_reference": "mcos_audit_20261206T195927Z_0ac95b952a",
+      "cell_lines": [
+        "K562"
+      ],
+      "target_genes": [
+        "HSP90AB1"
+      ],
+      "total_candidates": 13,
+      "promoted_count": 1,
+      "archive_held_count": 0,
+      "archived_receipt_sha256": "c351c67ede716a925072cde75c29b25a9d193c0f73d546eaa1fc4609162ed41d",
+      "archived_case_file_sha256": "34d405d3fc39c729a19b8f10fb3be6d39bfee36714ee002743d56a753ab9cb73",
+      "file": "bundles/mcos_audit_20261206T195927Z_0ac95b952a.json",
+      "public_case_summary_sha256": "861bd8ae5b80843f303b1e28cc2f9f515a81f591eed0821d7e70b7eba521e8c9"
+    },
+    {
+      "case": "LIVE 11",
+      "case_reference": "mcos_audit_20261206T201210Z_6f9ddcb8d0",
+      "cell_lines": [
+        "A549"
+      ],
+      "target_genes": [
+        "VCL"
+      ],
+      "total_candidates": 13,
+      "promoted_count": 0,
+      "archive_held_count": 0,
+      "archived_receipt_sha256": "210c30a226bbc565c71b93483628f047b5ef91314de097f5f6c4b60371eab1f9",
+      "archived_case_file_sha256": "31dd8d0b0965f770a3d042d4cd6aebfd4879ef80bec3bc1f423b00d0b187cf8a",
+      "file": "bundles/mcos_audit_20261206T201210Z_6f9ddcb8d0.json",
+      "public_case_summary_sha256": "41dd12715117dd7169bc514526fbb4703140cd385d4f095cb86b4c2eb6b28acc"
+    },
+    {
+      "case": "LIVE 12",
+      "case_reference": "mcos_audit_20261206T201941Z_480a6889b9",
+      "cell_lines": [
+        "A549"
+      ],
+      "target_genes": [
+        "ICAM1"
+      ],
+      "total_candidates": 13,
+      "promoted_count": 0,
+      "archive_held_count": 0,
+      "archived_receipt_sha256": "a5ec4d0f9570bb7ee229fc9b5020a8e70cce69733a249c11536517cbe44e32a4",
+      "archived_case_file_sha256": "1bdefaa244675a4060ea4c20935d6a5a92604f23a574aaadc6283fae8dbe4b0e",
+      "file": "bundles/mcos_audit_20261206T201941Z_480a6889b9.json",
+      "public_case_summary_sha256": "bb927c0b8ce2a957934da9c556c209ac50e196a5bde2dbc1e81ff4f0d0fffa68"
+    },
+    {
+      "case": "LIVE 13",
+      "case_reference": "mcos_audit_20261206T204703Z_85930b4480",
+      "cell_lines": [
+        "K562"
+      ],
+      "target_genes": [
+        "MYC"
+      ],
+      "total_candidates": 13,
+      "promoted_count": 0,
+      "archive_held_count": 0,
+      "archived_receipt_sha256": "53cab728b3cbb5928257782639b3458cb131808ca41ffe0e26b1b9d16c48b1d7",
+      "archived_case_file_sha256": "2d9d579bc9ba95ed179b9fcfa6a820939617c0278f44a7cfe065ecade791e419",
+      "file": "bundles/mcos_audit_20261206T204703Z_85930b4480.json",
+      "public_case_summary_sha256": "5928fb753a370d7d19d2d9767814e14b835aae5b49a1173e96ac021c43e77dd0"
+    },
+    {
+      "case": "LIVE 14",
+      "case_reference": "mcos_audit_20261206T210124Z_ba405de42b",
+      "cell_lines": [
+        "A549"
+      ],
+      "target_genes": [
+        "RICTOR"
+      ],
+      "total_candidates": 13,
+      "promoted_count": 3,
+      "archive_held_count": 0,
+      "archived_receipt_sha256": "f06d39c75e0dea030c1ec26bfc4bc7a8ac8c52b8ee723541723079194ef4add7",
+      "archived_case_file_sha256": "db7ba25b0dac953fb6ebb09b897aed45c02e770b9ba0b9ce626acdbb6a996c60",
+      "file": "bundles/mcos_audit_20261206T210124Z_ba405de42b.json",
+      "public_case_summary_sha256": "7aa50627d93b4d7ba72cae0ca24f99e38710db37de19e8d015943041dfea7a84"
+    },
+    {
+      "case": "LIVE 15",
+      "case_reference": "mcos_audit_20261206T210757Z_ac77a983bb",
+      "cell_lines": [
+        "A549"
+      ],
+      "target_genes": [
+        "FTH1"
+      ],
+      "total_candidates": 13,
+      "promoted_count": 8,
+      "archive_held_count": 0,
+      "archived_receipt_sha256": "aeee4604065bae2e1a2d98ee4ad2e015e4761b026a1b0fadf762efc06ebada65",
+      "archived_case_file_sha256": "57b91175b3ef19244a1feec9addc9e17f178eab8c601b1783fc2c725daa08498",
+      "file": "bundles/mcos_audit_20261206T210757Z_ac77a983bb.json",
+      "public_case_summary_sha256": "8c0fa1081b17e4bed7f0643a2f103575664e43598b2b18ef22a20e8e7b698604"
+    },
+    {
+      "case": "LIVE 16",
+      "case_reference": "mcos_audit_20261206T211259Z_4b35ad55e5",
+      "cell_lines": [
+        "A549"
+      ],
+      "target_genes": [
+        "SCD"
+      ],
+      "total_candidates": 13,
+      "promoted_count": 3,
+      "archive_held_count": 0,
+      "archived_receipt_sha256": "9b2e2c17d4c1aeb1413500aa3fb98acdfc3cd9999ef353e4e06dcfeade5e8388",
+      "archived_case_file_sha256": "362eb6a27db9474bd57415d1f36eddb1b0906d5b2bc31ad61effffae3ca90d27",
+      "file": "bundles/mcos_audit_20261206T211259Z_4b35ad55e5.json",
+      "public_case_summary_sha256": "361e33d420f0bc44e61dc74c9715be799443f79765d0a5795a003128250944c5"
+    },
+    {
+      "case": "LIVE 17",
+      "case_reference": "mcos_audit_20261206T211432Z_7438c28891",
+      "cell_lines": [
+        "A549"
+      ],
+      "target_genes": [
+        "SOD2"
+      ],
+      "total_candidates": 13,
+      "promoted_count": 2,
+      "archive_held_count": 0,
+      "archived_receipt_sha256": "acbe373599b19c118e75111d1b0ad184f5f5491cffcf69b58fe62f1ee7711bfe",
+      "archived_case_file_sha256": "fe7e24ac78a7031d3b8668c98944fbb13e95be18811cd718219ce73f2d097b62",
+      "file": "bundles/mcos_audit_20261206T211432Z_7438c28891.json",
+      "public_case_summary_sha256": "9c7516bc0ff5f5aa13c2ab511c0ada5eb54db7359e7a8813c3492185902f376a"
+    },
+    {
+      "case": "LIVE 18",
+      "case_reference": "mcos_audit_20261206T212142Z_a89cc924d2",
+      "cell_lines": [
+        "K562"
+      ],
+      "target_genes": [
+        "NPM1"
+      ],
+      "total_candidates": 13,
+      "promoted_count": 0,
+      "archive_held_count": 0,
+      "archived_receipt_sha256": "8861a7c21e6258184d6feffbd3abc77b9771dd966132c72184620e133f1794cc",
+      "archived_case_file_sha256": "7035a46e97db02d9d8653c559f29fb62ca4323d73e8ae8335506a250a8eaf5ac",
+      "file": "bundles/mcos_audit_20261206T212142Z_a89cc924d2.json",
+      "public_case_summary_sha256": "fce098f2bd8b363c20802e75cfcc3ccf10ae519aad8c9688fd26749dbba91a7e"
+    },
+    {
+      "case": "LIVE 19",
+      "case_reference": "mcos_audit_20261206T212320Z_2fd65e967d",
+      "cell_lines": [
+        "K562"
+      ],
+      "target_genes": [
+        "HSPD1"
+      ],
+      "total_candidates": 13,
+      "promoted_count": 1,
+      "archive_held_count": 0,
+      "archived_receipt_sha256": "687699de0ce998457be1fcad17b500c18ded050237c56b4c8d9a80dd5d2c5b4a",
+      "archived_case_file_sha256": "56c28d88203c2cf9f39ea3ba4d4cfce2251bd797b1577b63ba7d7947da542243",
+      "file": "bundles/mcos_audit_20261206T212320Z_2fd65e967d.json",
+      "public_case_summary_sha256": "705ab6f5810f01c6856acecb637bc1b9a9e602b553a295f3785848505489bc35"
+    },
+    {
+      "case": "LIVE 20",
+      "case_reference": "mcos_audit_20261206T212458Z_a5afe24a45",
+      "cell_lines": [
+        "K562"
+      ],
+      "target_genes": [
+        "HBG2"
+      ],
+      "total_candidates": 13,
+      "promoted_count": 0,
+      "archive_held_count": 0,
+      "archived_receipt_sha256": "afc2a5c71ae6b5eea64453c20fcef5937f5224843d371b93ffd927759dd135fc",
+      "archived_case_file_sha256": "c9cd6f4694066463734f3acd42fa0c9bc726666ee6a5ffb54a972ae1c9435e7e",
+      "file": "bundles/mcos_audit_20261206T212458Z_a5afe24a45.json",
+      "public_case_summary_sha256": "566fb2e7b7a9848cfdf67510b260b425b486c1bd5121abde29fac5e3f1d20c1c"
+    },
+    {
+      "case": "LIVE 21",
+      "case_reference": "mcos_audit_20261207T021736Z_04832f64bd",
+      "cell_lines": [
+        "NCI-H460"
+      ],
+      "target_genes": [
+        "PDE4D"
+      ],
+      "total_candidates": 6,
+      "promoted_count": 5,
+      "archive_held_count": 0,
+      "archived_receipt_sha256": "285fe5c4ee448e211e4cf69dbab7a13377a186c8329c47854b5f6be4a2cd724c",
+      "archived_case_file_sha256": "83571aac32e22773d2054ecde89f3ff04e4a41032ec51dd14ca5c8c79033df1e",
+      "file": "bundles/mcos_audit_20261207T021736Z_04832f64bd.json",
+      "public_case_summary_sha256": "441a4f839e3d56222c7c13d2529bf9ee28303e60b59958aa55c65fca51b41dd7"
+    },
+    {
+      "case": "LIVE 22",
+      "case_reference": "mcos_audit_20261207T021816Z_4cd7c28b41",
+      "cell_lines": [
+        "HS-578T"
+      ],
+      "target_genes": [
+        "PFKFB4"
+      ],
+      "total_candidates": 6,
+      "promoted_count": 2,
+      "archive_held_count": 0,
+      "archived_receipt_sha256": "99a6a4facd89ef28c66659f15499e67ef26be86ee5c8e988b2011a116ca3052c",
+      "archived_case_file_sha256": "4542cd800e4d99fab6b786d5376b744b4ec02dabb50cd7a1be1234ebfef2f54a",
+      "file": "bundles/mcos_audit_20261207T021816Z_4cd7c28b41.json",
+      "public_case_summary_sha256": "244a7f64ae2c3e57475e7fb94794d95605f01ac8c5accaac60bad42e12bd7c72"
+    },
+    {
+      "case": "LIVE 23",
+      "case_reference": "mcos_audit_20261207T021856Z_4a70f20f1e",
+      "cell_lines": [
+        "HepG2"
+      ],
+      "target_genes": [
+        "SLC38A2"
+      ],
+      "total_candidates": 6,
+      "promoted_count": 5,
+      "archive_held_count": 0,
+      "archived_receipt_sha256": "8e66dcd094b6b051390e30262a1bf257acb59d5ec7ce3976ac13433148fcf60b",
+      "archived_case_file_sha256": "50f48b3c8a9e63891d1629d097e62c754d9b8825d4b4607013c8e5523240b531",
+      "file": "bundles/mcos_audit_20261207T021856Z_4a70f20f1e.json",
+      "public_case_summary_sha256": "9afcf3037d9f0c63c60836ef36e472276ab4322c09db397ed52afda5fcaf6222"
+    },
+    {
+      "case": "LIVE 24",
+      "case_reference": "mcos_audit_20261207T021937Z_32f9c1f989",
+      "cell_lines": [
+        "HT-29"
+      ],
+      "target_genes": [
+        "MMP7"
+      ],
+      "total_candidates": 6,
+      "promoted_count": 1,
+      "archive_held_count": 0,
+      "archived_receipt_sha256": "b1947a4fbc3cc2602ffebe5c897ebb236a5d1a5856bfa899071dc154c2e61cd9",
+      "archived_case_file_sha256": "f29e03e049d0913a8f6f5823df31f794d82bd2598cd2ec3702bec42a17c537f0",
+      "file": "bundles/mcos_audit_20261207T021937Z_32f9c1f989.json",
+      "public_case_summary_sha256": "78d15c06da435813228d505599dfff07df9eb2fa8bbf852da056a3df7a2ccebd"
+    },
+    {
+      "case": "LIVE 25",
+      "case_reference": "mcos_audit_20261207T041721Z_b50e0e99fa",
+      "cell_lines": [
+        "HS-578T"
+      ],
+      "target_genes": [
+        "MARCKS"
+      ],
+      "total_candidates": 6,
+      "promoted_count": 4,
+      "archive_held_count": 0,
+      "archived_receipt_sha256": "33d4c670de4243ec2acb3eebf63fe7ffc54574506d3b28ff6f02fd638c35938a",
+      "archived_case_file_sha256": "36ffa4848e52d5b641efc008cd6d12ae95a981c0adfe42e7470d6bb22bdc45ed",
+      "file": "bundles/mcos_audit_20261207T041721Z_b50e0e99fa.json",
+      "public_case_summary_sha256": "7fa7f445578ad4b08697a1d7c150ea4a07ac3e1daf0888228c8a615dc8f4293f"
+    },
+    {
+      "case": "LIVE 26",
+      "case_reference": "mcos_audit_20261207T041800Z_f867c31a06",
+      "cell_lines": [
+        "HS-578T"
+      ],
+      "target_genes": [
+        "VDAC1"
+      ],
+      "total_candidates": 6,
+      "promoted_count": 2,
+      "archive_held_count": 0,
+      "archived_receipt_sha256": "eb985aa10828f90c21be8b8e86d6bf9a9f4c86a710fdc1b99bfcd4d25b24c505",
+      "archived_case_file_sha256": "c16cc0264093db8f12625b3b8ff9c5ee9d318eaebb68676aee13c5bc34409135",
+      "file": "bundles/mcos_audit_20261207T041800Z_f867c31a06.json",
+      "public_case_summary_sha256": "2ae3e9e1eea4f7fb9bcdfe9246d96e033f45c0f1d0cad3b11828898053f8622f"
+    },
+    {
+      "case": "LIVE 27",
+      "case_reference": "mcos_audit_20261207T045705Z_7b5c8bea8e",
+      "cell_lines": [
+        "A549"
+      ],
+      "target_genes": [
+        "FNDC3B"
+      ],
+      "total_candidates": 6,
+      "promoted_count": 4,
+      "archive_held_count": 0,
+      "archived_receipt_sha256": "6452c3f274a87a0ec574ae1931feb13cef11d268157e3933a430069721bfab70",
+      "archived_case_file_sha256": "4d8de80c957105643531704a14c2f541129d5222358e230a4dda06728c81b4dd",
+      "file": "bundles/mcos_audit_20261207T045705Z_7b5c8bea8e.json",
+      "public_case_summary_sha256": "f029c5642ca23174eca7b09bb1a68cd98a0acef84b0a85fe84e51427750fab62"
+    },
+    {
+      "case": "Rescue",
+      "case_reference": "mcos_audit_20261206T201802Z_accb9bb64f",
+      "cell_lines": [
+        "A549"
+      ],
+      "target_genes": [
+        "FNDC3B"
+      ],
+      "total_candidates": 2,
+      "promoted_count": 1,
+      "archive_held_count": 0,
+      "archived_receipt_sha256": "6f29bd983605494fa0de9331cb93ed3eff11479d2cb2ffd4d754c3909a15e898",
+      "archived_case_file_sha256": "b40fad8025e58a367afc754b1759b42a8061a0ac9264cf1ec5407a6b2b28ff1e",
+      "file": "bundles/mcos_audit_20261206T201802Z_accb9bb64f.json",
+      "public_case_summary_sha256": "ff5afea53a4dbd1a45d2badb7f8d0365ae2052b53d79238a0b93ca91fbc9ab57"
+    }
+  ]
+}

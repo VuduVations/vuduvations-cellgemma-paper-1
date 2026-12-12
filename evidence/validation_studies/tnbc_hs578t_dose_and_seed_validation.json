@@ -1,0 +1,2475 @@
+{
+  "study_id": "tnbc_hs578t_dose_titration_and_seed_stability_v1",
+  "generated_at_utc": "2026-12-07T04:05:58Z",
+  "cell_line": "HS-578T",
+  "cellosaurus_id": "CVCL_0332",
+  "cancer_type": "Triple-Negative Breast Cancer (TNBC)",
+  "model_id": "google/cellgemma-e4b (MLX-4bit)",
+  "weights_sha256": "cd44d9132c915a9f06944111d4ce0b8f527a74239af8792b1357cd37ef62078c",
+  "watch_genes": [
+    "VDAC1",
+    "MARCKS",
+    "SERPINE1",
+    "PFKFB4",
+    "SLC38A2",
+    "IER3",
+    "FNDC3B",
+    "VCL",
+    "ICAM1"
+  ],
+  "part_a_6pt_dose_cell1": [
+    {
+      "label": "PartA_cell1_0.05uM_T0",
+      "control_file": "data/matched_controls/tahoe_hs578t_cell1_cvcl_0332.json",
+      "control_id": "tahoe100m:smp_1877:95_001_092-lib_1106",
+      "dose_um": 0.05,
+      "temperature": 0.0,
+      "elapsed_s": 26.82,
+      "raw_evidence_file": "docs/raw_evidence/raw-20261207T040624Z-afb13628_HS-578T.json",
+      "raw_evidence_sha256": "e7138ca93a385c035798fd8bbdccc8e775e8ceb221f6aea11f3b4c674f13fa2d",
+      "predictions": [
+        {
+          "name": "Eliglustat",
+          "dose_um": 0.05,
+          "off_target_stress": 0.12,
+          "top_down": "SCD, MT-ND1, SYVN1, CITED2, PDIA3, PHLDA1, CCDC80, PLBD2, MT-ATP6, VDAC1",
+          "top_up": "MT2A, SMAD3, PLEC, APP, TNS1, MYH9, COL4A1, YWHAQ, FAM107B, TNIP1",
+          "genes": {
+            "VDAC1": {
+              "z": -0.635,
+              "lfc": -0.136
+            },
+            "MARCKS": {
+              "z": 0.0,
+              "lfc": -0.0218
+            },
+            "SERPINE1": {
+              "z": 0.0,
+              "lfc": -0.0033
+            },
+            "PFKFB4": {
+              "z": 0.0,
+              "lfc": -0.0146
+            },
+            "SLC38A2": {
+              "z": -0.544,
+              "lfc": -0.1209
+            },
+            "IER3": {
+              "z": 0.0,
+              "lfc": -0.0321
+            },
+            "FNDC3B": {
+              "z": 0.0,
+              "lfc": -0.0304
+            },
+            "VCL": {
+              "z": 0.0,
+              "lfc": -0.0503
+            },
+            "ICAM1": {
+              "z": 0.0,
+              "lfc": 0.0049
+            }
+          }
+        },
+        {
+          "name": "Cephalothin",
+          "dose_um": 0.05,
+          "off_target_stress": 0.12,
+          "top_down": "SSR3, MARCKS, S100A6, EGR1, MT-ND1, TMSB10, PFN1, VDAC1, LMAN1, MIF",
+          "top_up": "SMAD3, PLEC, FLNA, APP, NPM1, CTNNB1, MYH9, FAT1, YWHAQ, SPTBN1",
+          "genes": {
+            "VDAC1": {
+              "z": -0.695,
+              "lfc": -0.1449
+            },
+            "MARCKS": {
+              "z": -1.063,
+              "lfc": -0.1812
+            },
+            "SERPINE1": {
+              "z": 0.0,
+              "lfc": -0.0033
+            },
+            "PFKFB4": {
+              "z": -0.102,
+              "lfc": -0.0298
+            },
+            "SLC38A2": {
+              "z": 0.0,
+              "lfc": -0.0393
+            },
+            "IER3": {
+              "z": 0.0,
+              "lfc": -0.0321
+            },
+            "FNDC3B": {
+              "z": 0.0,
+              "lfc": -0.0304
+            },
+            "VCL": {
+              "z": 0.0,
+              "lfc": -0.0503
+            },
+            "ICAM1": {
+              "z": 0.191,
+              "lfc": 0.0336
+            }
+          }
+        },
+        {
+          "name": "Vaborbactam",
+          "dose_um": 0.05,
+          "off_target_stress": 0.12,
+          "top_down": "PDIA3, EGR1, MARCKS, S100A6, SLC33A1, LMAN1, KDM4C, MT-ND1, LRIG1, PFKFB4",
+          "top_up": "NPM1, FLNA, APP, PLEC, EEF2, MYH9, TPM3, YWHAQ, KPNA4, CTNNB1",
+          "genes": {
+            "VDAC1": {
+              "z": -0.116,
+              "lfc": -0.058
+            },
+            "MARCKS": {
+              "z": -1.032,
+              "lfc": -0.1766
+            },
+            "SERPINE1": {
+              "z": 0.0,
+              "lfc": -0.0033
+            },
+            "PFKFB4": {
+              "z": -0.649,
+              "lfc": -0.1119
+            },
+            "SLC38A2": {
+              "z": 0.0,
+              "lfc": -0.0393
+            },
+            "IER3": {
+              "z": 0.0,
+              "lfc": -0.0321
+            },
+            "FNDC3B": {
+              "z": 0.0,
+              "lfc": -0.0304
+            },
+            "VCL": {
+              "z": 0.0,
+              "lfc": -0.0503
+            },
+            "ICAM1": {
+              "z": 0.0,
+              "lfc": 0.0049
+            }
+          }
+        }
+      ]
+    },
+    {
+      "label": "PartA_cell1_0.1uM_T0",
+      "control_file": "data/matched_controls/tahoe_hs578t_cell1_cvcl_0332.json",
+      "control_id": "tahoe100m:smp_1877:95_001_092-lib_1106",
+      "dose_um": 0.1,
+      "temperature": 0.0,
+      "elapsed_s": 25.04,
+      "raw_evidence_file": "docs/raw_evidence/raw-20261207T040650Z-fd706c0c_HS-578T.json",
+      "raw_evidence_sha256": "7db1b2294eec0bb637498000933eb806101621fdfae15dda03dcf287e13f8bb0",
+      "predictions": [
+        {
+          "name": "Eliglustat",
+          "dose_um": 0.1,
+          "off_target_stress": 0.12,
+          "top_down": "MT-ND1, PHLDA1, SLC7A5, EGR1, DTNA, SEC24D, DPP9, AGRN, SLC33A1, SUPT3H",
+          "top_up": "CADM1, SMAD3, TNS1, FAM107B, MT2A, OPTN, B2M, TNIP1, SLC25A37, APP",
+          "genes": {
+            "VDAC1": {
+              "z": 0.0,
+              "lfc": -0.0406
+            },
+            "MARCKS": {
+              "z": 0.0,
+              "lfc": -0.0218
+            },
+            "SERPINE1": {
+              "z": 0.0,
+              "lfc": -0.0033
+            },
+            "PFKFB4": {
+              "z": -0.588,
+              "lfc": -0.1028
+            },
+            "SLC38A2": {
+              "z": -0.606,
+              "lfc": -0.1302
+            },
+            "IER3": {
+              "z": 0.0,
+              "lfc": -0.0321
+            },
+            "FNDC3B": {
+              "z": 0.0,
+              "lfc": -0.0304
+            },
+            "VCL": {
+              "z": 0.0,
+              "lfc": -0.0503
+            },
+            "ICAM1": {
+              "z": 0.0,
+              "lfc": 0.0049
+            }
+          }
+        },
+        {
+          "name": "Cephalothin",
+          "dose_um": 0.1,
+          "off_target_stress": 0.12,
+          "top_down": "GPR173, PHLDA1, DTNA, JAZF1, EHD2, EGR1, HDLBP, COL7A1, PFKFB4, AGRN",
+          "top_up": "NPM1, HNRNPH1, PRRC2C, NAP1L1, EEF2, PABPC1, HES1, CTNNB1, KIF5B, BRD2",
+          "genes": {
+            "VDAC1": {
+              "z": 0.0,
+              "lfc": -0.0406
+            },
+            "MARCKS": {
+              "z": 0.0,
+              "lfc": -0.0218
+            },
+            "SERPINE1": {
+              "z": 0.0,
+              "lfc": -0.0033
+            },
+            "PFKFB4": {
+              "z": -0.666,
+              "lfc": -0.1144
+            },
+            "SLC38A2": {
+              "z": 0.0,
+              "lfc": -0.0393
+            },
+            "IER3": {
+              "z": 0.0,
+              "lfc": -0.0321
+            },
+            "FNDC3B": {
+              "z": 0.0,
+              "lfc": -0.0304
+            },
+            "VCL": {
+              "z": 0.0,
+              "lfc": -0.0503
+            },
+            "ICAM1": {
+              "z": 0.0,
+              "lfc": 0.0049
+            }
+          }
+        },
+        {
+          "name": "Vaborbactam",
+          "dose_um": 0.1,
+          "off_target_stress": 0.12,
+          "top_down": "GPR173, LRIG1, HBP1, NCK1, UBR5, COL7A1, JAZF1, DTNA, HDLBP, NBEAL1",
+          "top_up": "MT2A, NPM1, PABPC1, EEF2, IGFBP7, MT-ND2, MT-ND5, RPL12, RPL30, MT-ND4",
+          "genes": {
+            "VDAC1": {
+              "z": 0.0,
+              "lfc": -0.0406
+            },
+            "MARCKS": {
+              "z": 0.0,
+              "lfc": -0.0218
+            },
+            "SERPINE1": {
+              "z": 0.0,
+              "lfc": -0.0033
+            },
+            "PFKFB4": {
+              "z": -0.404,
+              "lfc": -0.0752
+            },
+            "SLC38A2": {
+              "z": 0.0,
+              "lfc": -0.0393
+            },
+            "IER3": {
+              "z": 0.0,
+              "lfc": -0.0321
+            },
+            "FNDC3B": {
+              "z": 0.0,
+              "lfc": -0.0304
+            },
+            "VCL": {
+              "z": 0.0,
+              "lfc": -0.0503
+            },
+            "ICAM1": {
+              "z": 0.0,
+              "lfc": 0.0049
+            }
+          }
+        }
+      ]
+    },
+    {
+      "label": "PartA_cell1_0.25uM_T0",
+      "control_file": "data/matched_controls/tahoe_hs578t_cell1_cvcl_0332.json",
+      "control_id": "tahoe100m:smp_1877:95_001_092-lib_1106",
+      "dose_um": 0.25,
+      "temperature": 0.0,
+      "elapsed_s": 23.81,
+      "raw_evidence_file": "docs/raw_evidence/raw-20261207T040713Z-031ad333_HS-578T.json",
+      "raw_evidence_sha256": "64fa4b04e0d1226a53482cc496328249e4b4616baa557fd9f2e7a5adc266ac64",
+      "predictions": [
+        {
+          "name": "Eliglustat",
+          "dose_um": 0.25,
+          "off_target_stress": 0.12,
+          "top_down": "MT-ND1, SLC7A5, PHLDA1, TMEM131, DPP9, AGRN, PXDN, LAMA5, FASN, EGR1",
+          "top_up": "SMAD3, TNS1, APP, MT2A, TNIP1, OPTN, B2M, NPM1, FAM107B, MLF1",
+          "genes": {
+            "VDAC1": {
+              "z": -0.458,
+              "lfc": -0.1094
+            },
+            "MARCKS": {
+              "z": 0.0,
+              "lfc": -0.0218
+            },
+            "SERPINE1": {
+              "z": 0.0,
+              "lfc": -0.0033
+            },
+            "PFKFB4": {
+              "z": -0.423,
+              "lfc": -0.078
+            },
+            "SLC38A2": {
+              "z": 0.0,
+              "lfc": -0.0393
+            },
+            "IER3": {
+              "z": 0.0,
+              "lfc": -0.0321
+            },
+            "FNDC3B": {
+              "z": 0.0,
+              "lfc": -0.0304
+            },
+            "VCL": {
+              "z": 0.0,
+              "lfc": -0.0503
+            },
+            "ICAM1": {
+              "z": 0.0,
+              "lfc": 0.0049
+            }
+          }
+        },
+        {
+          "name": "Cephalothin",
+          "dose_um": 0.25,
+          "off_target_stress": 0.12,
+          "top_down": "SCD, PHLDA1, SLC17A9, HBP1, HDLBP, EGR1, COL7A1, SLC7A5, EHD2, AGRN",
+          "top_up": "MT-ND2, NPM1, PRRC2C, MT-ND5, HNRNPH1, CTNNB1, NAP1L1, RBM25, SON, KIF5B",
+          "genes": {
+            "VDAC1": {
+              "z": 0.0,
+              "lfc": -0.0406
+            },
+            "MARCKS": {
+              "z": -0.711,
+              "lfc": -0.1284
+            },
+            "SERPINE1": {
+              "z": 0.0,
+              "lfc": -0.0033
+            },
+            "PFKFB4": {
+              "z": -0.524,
+              "lfc": -0.0932
+            },
+            "SLC38A2": {
+              "z": 0.0,
+              "lfc": -0.0393
+            },
+            "IER3": {
+              "z": 0.0,
+              "lfc": -0.0321
+            },
+            "FNDC3B": {
+              "z": 0.0,
+              "lfc": -0.0304
+            },
+            "VCL": {
+              "z": 0.0,
+              "lfc": -0.0503
+            },
+            "ICAM1": {
+              "z": 0.0,
+              "lfc": 0.0049
+            }
+          }
+        },
+        {
+          "name": "Vaborbactam",
+          "dose_um": 0.25,
+          "off_target_stress": 0.12,
+          "top_down": "TMEM263, HBP1, LRIG1, SLC7A5, HDLBP, PHLDA1, COL7A1, EGR1, SEC61A1, SLC33A1",
+          "top_up": "MT-ND2, MT-ND5, MAP4K4, MT2A, PRRC2C, NPM1, IGFBP7, RBM25, SP100, PLAUR",
+          "genes": {
+            "VDAC1": {
+              "z": 0.0,
+              "lfc": -0.0406
+            },
+            "MARCKS": {
+              "z": 0.0,
+              "lfc": -0.0218
+            },
+            "SERPINE1": {
+              "z": 0.0,
+              "lfc": -0.0033
+            },
+            "PFKFB4": {
+              "z": -0.442,
+              "lfc": -0.0809
+            },
+            "SLC38A2": {
+              "z": 0.0,
+              "lfc": -0.0393
+            },
+            "IER3": {
+              "z": 0.0,
+              "lfc": -0.0321
+            },
+            "FNDC3B": {
+              "z": 0.0,
+              "lfc": -0.0304
+            },
+            "VCL": {
+              "z": 0.0,
+              "lfc": -0.0503
+            },
+            "ICAM1": {
+              "z": 0.0,
+              "lfc": 0.0049
+            }
+          }
+        }
+      ]
+    },
+    {
+      "label": "PartA_cell1_0.5uM_T0",
+      "control_file": "data/matched_controls/tahoe_hs578t_cell1_cvcl_0332.json",
+      "control_id": "tahoe100m:smp_1877:95_001_092-lib_1106",
+      "dose_um": 0.5,
+      "temperature": 0.0,
+      "elapsed_s": 24.08,
+      "raw_evidence_file": "docs/raw_evidence/raw-20261207T040737Z-008673b1_HS-578T.json",
+      "raw_evidence_sha256": "dcccbcc08c70d45e7264bccdd971d467aae27671a91786393e7c5efe0911100f",
+      "predictions": [
+        {
+          "name": "Eliglustat",
+          "dose_um": 0.5,
+          "off_target_stress": 0.12,
+          "top_down": "TRRAP, MT-ND1, NCK1, PRELID2, DPP9, SLC33A1, PRRC1, CLTC, FNIP1, SLC7A5",
+          "top_up": "MT2A, TMSB10, B2M, VIM, PABPC1, LGALS1, IGFBP7, FTL, RPL11, RPS19",
+          "genes": {
+            "VDAC1": {
+              "z": 0.0,
+              "lfc": -0.0406
+            },
+            "MARCKS": {
+              "z": 0.0,
+              "lfc": -0.0218
+            },
+            "SERPINE1": {
+              "z": 0.0,
+              "lfc": -0.0033
+            },
+            "PFKFB4": {
+              "z": -0.498,
+              "lfc": -0.0892
+            },
+            "SLC38A2": {
+              "z": 0.0,
+              "lfc": -0.0393
+            },
+            "IER3": {
+              "z": 0.0,
+              "lfc": -0.0321
+            },
+            "FNDC3B": {
+              "z": -0.709,
+              "lfc": -0.1367
+            },
+            "VCL": {
+              "z": 0.0,
+              "lfc": -0.0503
+            },
+            "ICAM1": {
+              "z": 0.0,
+              "lfc": 0.0049
+            }
+          }
+        },
+        {
+          "name": "Cephalothin",
+          "dose_um": 0.5,
+          "off_target_stress": 0.12,
+          "top_down": "SCD, PHLDA1, HBP1, SLC7A5, JAZF1, HDLBP, BHLHE40, DTNA, NCOA2, EGR1",
+          "top_up": "MT2A, IGFBP7, PLAUR, MT-ND2, IFI6, VIM, LGALS1, MT-ND5, NPM1, SP100",
+          "genes": {
+            "VDAC1": {
+              "z": 0.0,
+              "lfc": -0.0406
+            },
+            "MARCKS": {
+              "z": 0.0,
+              "lfc": -0.0218
+            },
+            "SERPINE1": {
+              "z": 0.0,
+              "lfc": -0.0033
+            },
+            "PFKFB4": {
+              "z": -0.404,
+              "lfc": -0.0752
+            },
+            "SLC38A2": {
+              "z": 0.0,
+              "lfc": -0.0393
+            },
+            "IER3": {
+              "z": 0.0,
+              "lfc": -0.0321
+            },
+            "FNDC3B": {
+              "z": 0.0,
+              "lfc": -0.0304
+            },
+            "VCL": {
+              "z": 0.0,
+              "lfc": -0.0503
+            },
+            "ICAM1": {
+              "z": 0.0,
+              "lfc": 0.0049
+            }
+          }
+        },
+        {
+          "name": "Vaborbactam",
+          "dose_um": 0.5,
+          "off_target_stress": 0.12,
+          "top_down": "TARS1, GPNMB, HDLBP, HBP1, SLC33A1, JAZF1, NCOA2, LRIG1, SLC7A5, NCK1",
+          "top_up": "MT2A, TMSB10, VIM, GAPDH, MT-ND2, MT-ND5, ACTG1, LGALS1, IGFBP7, PLAUR",
+          "genes": {
+            "VDAC1": {
+              "z": 0.0,
+              "lfc": -0.0406
+            },
+            "MARCKS": {
+              "z": 0.0,
+              "lfc": -0.0218
+            },
+            "SERPINE1": {
+              "z": 0.0,
+              "lfc": -0.0033
+            },
+            "PFKFB4": {
+              "z": -0.07,
+              "lfc": -0.0251
+            },
+            "SLC38A2": {
+              "z": 0.0,
+              "lfc": -0.0393
+            },
+            "IER3": {
+              "z": 0.0,
+              "lfc": -0.0321
+            },
+            "FNDC3B": {
+              "z": 0.0,
+              "lfc": -0.0304
+            },
+            "VCL": {
+              "z": 0.0,
+              "lfc": -0.0503
+            },
+            "ICAM1": {
+              "z": 0.0,
+              "lfc": 0.0049
+            }
+          }
+        }
+      ]
+    },
+    {
+      "label": "PartA_cell1_1uM_T0",
+      "control_file": "data/matched_controls/tahoe_hs578t_cell1_cvcl_0332.json",
+      "control_id": "tahoe100m:smp_1877:95_001_092-lib_1106",
+      "dose_um": 1.0,
+      "temperature": 0.0,
+      "elapsed_s": 25.0,
+      "raw_evidence_file": "docs/raw_evidence/raw-20261207T040802Z-4fd94c8d_HS-578T.json",
+      "raw_evidence_sha256": "dbcb32fd0629e7d609f2dcc1df37d05f7c3c5f69eb2fb0e77a7205059ee60ded",
+      "predictions": [
+        {
+          "name": "Eliglustat",
+          "dose_um": 1.0,
+          "off_target_stress": 0.12,
+          "top_down": "IER3, TMEM263, PHLDA1, EGR1, DPYSL3, GLIPR1, MT-ND1, SEMA3C, KLF6, UGDH",
+          "top_up": "PLEC, TNS1, BNIP3L, FAM219A, TNIP1, MYH9, ITPR3, MRTFA, FLNB, ESYT2",
+          "genes": {
+            "VDAC1": {
+              "z": -0.543,
+              "lfc": -0.1221
+            },
+            "MARCKS": {
+              "z": -0.34,
+              "lfc": -0.0728
+            },
+            "SERPINE1": {
+              "z": 0.0,
+              "lfc": -0.0033
+            },
+            "PFKFB4": {
+              "z": -0.588,
+              "lfc": -0.1028
+            },
+            "SLC38A2": {
+              "z": 0.0,
+              "lfc": -0.0393
+            },
+            "IER3": {
+              "z": -1.56,
+              "lfc": -0.266
+            },
+            "FNDC3B": {
+              "z": 0.0,
+              "lfc": -0.0304
+            },
+            "VCL": {
+              "z": -0.388,
+              "lfc": -0.1085
+            },
+            "ICAM1": {
+              "z": 0.0,
+              "lfc": 0.0049
+            }
+          }
+        },
+        {
+          "name": "Cephalothin",
+          "dose_um": 1.0,
+          "off_target_stress": 0.12,
+          "top_down": "IER3, DPYSL3, TMEM263, LRIG1, SLC39A14, UGDH, MARCKS, EGR1, S100A10, MT-ND1",
+          "top_up": "BNIP3L, PLEC, MYH9, FLNA, EEF2, ALDOA, NPM1, APP, PABPC1, DYNC1H1",
+          "genes": {
+            "VDAC1": {
+              "z": -0.143,
+              "lfc": -0.0621
+            },
+            "MARCKS": {
+              "z": -0.899,
+              "lfc": -0.1566
+            },
+            "SERPINE1": {
+              "z": -0.559,
+              "lfc": -0.0872
+            },
+            "PFKFB4": {
+              "z": -0.58,
+              "lfc": -0.1016
+            },
+            "SLC38A2": {
+              "z": 0.0,
+              "lfc": -0.0393
+            },
+            "IER3": {
+              "z": -1.552,
+              "lfc": -0.2649
+            },
+            "FNDC3B": {
+              "z": 0.0,
+              "lfc": -0.0304
+            },
+            "VCL": {
+              "z": 0.0,
+              "lfc": -0.0503
+            },
+            "ICAM1": {
+              "z": 0.0,
+              "lfc": 0.0049
+            }
+          }
+        },
+        {
+          "name": "Vaborbactam",
+          "dose_um": 1.0,
+          "off_target_stress": 0.12,
+          "top_down": "TMEM263, GPR173, DPYSL3, LRIG1, UBR5, TRRAP, DTNA, UGDH, NCOA2, TMEM165",
+          "top_up": "GADD45B, BRD2, SQSTM1, PPP1R15A, PABPC1, PLK2, EEF2, NPM1, FLNA, ACTG1",
+          "genes": {
+            "VDAC1": {
+              "z": 0.0,
+              "lfc": -0.0406
+            },
+            "MARCKS": {
+              "z": -0.255,
+              "lfc": -0.0601
+            },
+            "SERPINE1": {
+              "z": -0.415,
+              "lfc": -0.0656
+            },
+            "PFKFB4": {
+              "z": -0.327,
+              "lfc": -0.0636
+            },
+            "SLC38A2": {
+              "z": 0.0,
+              "lfc": -0.0393
+            },
+            "IER3": {
+              "z": -0.093,
+              "lfc": -0.046
+            },
+            "FNDC3B": {
+              "z": 0.0,
+              "lfc": -0.0304
+            },
+            "VCL": {
+              "z": 0.0,
+              "lfc": -0.0503
+            },
+            "ICAM1": {
+              "z": 0.0,
+              "lfc": 0.0049
+            }
+          }
+        },
+        {
+          "name": "DMSO",
+          "dose_um": 0.0,
+          "off_target_stress": 0.12,
+          "top_down": "(none)",
+          "top_up": "(none)",
+          "genes": {
+            "VDAC1": {
+              "z": 0.0,
+              "lfc": 0.0
+            },
+            "MARCKS": {
+              "z": 0.0,
+              "lfc": 0.0
+            },
+            "SERPINE1": {
+              "z": 0.0,
+              "lfc": 0.0
+            },
+            "PFKFB4": {
+              "z": 0.0,
+              "lfc": 0.0
+            },
+            "SLC38A2": {
+              "z": 0.0,
+              "lfc": 0.0
+            },
+            "IER3": {
+              "z": 0.0,
+              "lfc": 0.0
+            },
+            "FNDC3B": {
+              "z": 0.0,
+              "lfc": 0.0
+            },
+            "VCL": {
+              "z": 0.0,
+              "lfc": 0.0
+            },
+            "ICAM1": {
+              "z": 0.0,
+              "lfc": 0.0
+            }
+          }
+        }
+      ]
+    },
+    {
+      "label": "PartA_cell1_2uM_T0",
+      "control_file": "data/matched_controls/tahoe_hs578t_cell1_cvcl_0332.json",
+      "control_id": "tahoe100m:smp_1877:95_001_092-lib_1106",
+      "dose_um": 2.0,
+      "temperature": 0.0,
+      "elapsed_s": 25.06,
+      "raw_evidence_file": "docs/raw_evidence/raw-20261207T040827Z-95ed867d_HS-578T.json",
+      "raw_evidence_sha256": "675957eae3d4b9454c8696368749d8e1a9748642f90b6276f18f1568a4ee53f1",
+      "predictions": [
+        {
+          "name": "Eliglustat",
+          "dose_um": 2.0,
+          "off_target_stress": 0.12,
+          "top_down": "MT-ND1, EGR1, PHLDA1, RPL38, ACTB, GLIPR1, ADAM12, TMEM263, DPYSL3, BACH1",
+          "top_up": "CADM1, SMAD3, TNS1, PLEC, TNIP1, BACE2, ESYT2, SLC6A6, NAV2, ADAM17",
+          "genes": {
+            "VDAC1": {
+              "z": -0.267,
+              "lfc": -0.0806
+            },
+            "MARCKS": {
+              "z": 0.0,
+              "lfc": -0.0218
+            },
+            "SERPINE1": {
+              "z": 0.0,
+              "lfc": -0.0033
+            },
+            "PFKFB4": {
+              "z": -0.498,
+              "lfc": -0.0892
+            },
+            "SLC38A2": {
+              "z": -0.364,
+              "lfc": -0.094
+            },
+            "IER3": {
+              "z": 0.0,
+              "lfc": -0.0321
+            },
+            "FNDC3B": {
+              "z": 0.0,
+              "lfc": -0.0304
+            },
+            "VCL": {
+              "z": -0.298,
+              "lfc": -0.0949
+            },
+            "ICAM1": {
+              "z": 0.0,
+              "lfc": 0.0049
+            }
+          }
+        },
+        {
+          "name": "Cephalothin",
+          "dose_um": 2.0,
+          "off_target_stress": 0.12,
+          "top_down": "IER3, SLC39A14, DPYSL3, GPR173, TMEM263, DTNA, UGDH, MARCKS, MT-ND1, EGR1",
+          "top_up": "BNIP3L, ESYT2, APP, PLEC, PABPC1, EEF2, NPM1, FLNA, ALDOA, MYH9",
+          "genes": {
+            "VDAC1": {
+              "z": 0.0,
+              "lfc": -0.0406
+            },
+            "MARCKS": {
+              "z": -0.874,
+              "lfc": -0.153
+            },
+            "SERPINE1": {
+              "z": -0.047,
+              "lfc": -0.0103
+            },
+            "PFKFB4": {
+              "z": -0.588,
+              "lfc": -0.1027
+            },
+            "SLC38A2": {
+              "z": 0.0,
+              "lfc": -0.0393
+            },
+            "IER3": {
+              "z": -1.559,
+              "lfc": -0.2659
+            },
+            "FNDC3B": {
+              "z": 0.0,
+              "lfc": -0.0304
+            },
+            "VCL": {
+              "z": 0.0,
+              "lfc": -0.0503
+            },
+            "ICAM1": {
+              "z": 0.0,
+              "lfc": 0.0049
+            }
+          }
+        },
+        {
+          "name": "Vaborbactam",
+          "dose_um": 2.0,
+          "off_target_stress": 0.12,
+          "top_down": "SLC39A14, UBR5, GPR173, DTNA, LRIG1, HBP1, DMXL1, UGDH, DPYSL3, ECE1",
+          "top_up": "SQSTM1, MT-ND2, PABPC1, EEF2, ALDOA, FLNA, ACTG1, FTL, GAPDH, MT2A",
+          "genes": {
+            "VDAC1": {
+              "z": 0.0,
+              "lfc": -0.0406
+            },
+            "MARCKS": {
+              "z": -0.319,
+              "lfc": -0.0697
+            },
+            "SERPINE1": {
+              "z": 0.0,
+              "lfc": -0.0033
+            },
+            "PFKFB4": {
+              "z": -0.479,
+              "lfc": -0.0865
+            },
+            "SLC38A2": {
+              "z": 0.0,
+              "lfc": -0.0393
+            },
+            "IER3": {
+              "z": -1.098,
+              "lfc": -0.1968
+            },
+            "FNDC3B": {
+              "z": 0.0,
+              "lfc": -0.0304
+            },
+            "VCL": {
+              "z": 0.0,
+              "lfc": -0.0503
+            },
+            "ICAM1": {
+              "z": 0.0,
+              "lfc": 0.0049
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "part_b_4pt_dose_cell0": [
+    {
+      "label": "PartB_cell0_0.1uM_T0",
+      "control_file": "data/matched_controls/tahoe_hs578t_cvcl_0332.json",
+      "control_id": "tahoe100m:smp_1878:96_172_100-lib_1105",
+      "dose_um": 0.1,
+      "temperature": 0.0,
+      "elapsed_s": 25.1,
+      "raw_evidence_file": "docs/raw_evidence/raw-20261207T040853Z-9bbf6a57_HS-578T.json",
+      "raw_evidence_sha256": "c7fbe5414ffea79793580915c4d0506fa0bd7cde6f580239a6bcc2c6d75744c9",
+      "predictions": [
+        {
+          "name": "Eliglustat",
+          "dose_um": 0.1,
+          "off_target_stress": 0.12,
+          "top_down": "PFKFB4, SUPT3H, DPYD, MT-CO3, MT-ATP6, GTF2IRD1, ZBTB20, ABCA1, CMIP, FLNC",
+          "top_up": "MT2A, CADM1, SPAG9, NPM1, MYH9, DSTN, PABPC1, MT1X, CSF1, CTNNB1",
+          "genes": {
+            "VDAC1": {
+              "z": 0.0,
+              "lfc": -0.0406
+            },
+            "MARCKS": {
+              "z": 0.0,
+              "lfc": -0.0218
+            },
+            "SERPINE1": {
+              "z": 0.0,
+              "lfc": 0.0
+            },
+            "PFKFB4": {
+              "z": -1.206,
+              "lfc": -0.1955
+            },
+            "SLC38A2": {
+              "z": -0.612,
+              "lfc": -0.1311
+            },
+            "IER3": {
+              "z": 0.0,
+              "lfc": -0.0321
+            },
+            "FNDC3B": {
+              "z": 0.0,
+              "lfc": -0.0304
+            },
+            "VCL": {
+              "z": 0.0,
+              "lfc": -0.0503
+            },
+            "ICAM1": {
+              "z": 0.0,
+              "lfc": 0.0049
+            }
+          }
+        },
+        {
+          "name": "Cephalothin",
+          "dose_um": 0.1,
+          "off_target_stress": 0.12,
+          "top_down": "PFKFB4, SUPT3H, FZD8, MT-CO3, GNB1, ABCA1, HSPG2, LAMA5, IL1RAP, PRRC1",
+          "top_up": "PTMA, EEF2, NPM1, NCL, EIF1, DSTN, RPL5, HSP90AB1, RPS6, RPL12",
+          "genes": {
+            "VDAC1": {
+              "z": 0.0,
+              "lfc": -0.0406
+            },
+            "MARCKS": {
+              "z": 0.0,
+              "lfc": -0.0218
+            },
+            "SERPINE1": {
+              "z": 0.0,
+              "lfc": 0.0
+            },
+            "PFKFB4": {
+              "z": -1.208,
+              "lfc": -0.1957
+            },
+            "SLC38A2": {
+              "z": 0.0,
+              "lfc": -0.0393
+            },
+            "IER3": {
+              "z": 0.0,
+              "lfc": -0.0321
+            },
+            "FNDC3B": {
+              "z": 0.0,
+              "lfc": -0.0304
+            },
+            "VCL": {
+              "z": 0.0,
+              "lfc": -0.0503
+            },
+            "ICAM1": {
+              "z": 0.0,
+              "lfc": 0.0049
+            }
+          }
+        },
+        {
+          "name": "Vaborbactam",
+          "dose_um": 0.1,
+          "off_target_stress": 0.12,
+          "top_down": "PSD3, JAZF1, GRB10, GNB1, DPYD, PFKFB4, RUNX1, SUPT3H, EGFR, BNC2",
+          "top_up": "EEF2, PTMA, NPM1, NCL, RPL5, EIF1, HSP90AB1, YBX1, RPL12, RPS6",
+          "genes": {
+            "VDAC1": {
+              "z": 0.0,
+              "lfc": -0.0406
+            },
+            "MARCKS": {
+              "z": 0.0,
+              "lfc": -0.0218
+            },
+            "SERPINE1": {
+              "z": 0.0,
+              "lfc": 0.0
+            },
+            "PFKFB4": {
+              "z": -1.054,
+              "lfc": -0.1727
+            },
+            "SLC38A2": {
+              "z": 0.0,
+              "lfc": -0.0393
+            },
+            "IER3": {
+              "z": 0.0,
+              "lfc": -0.0321
+            },
+            "FNDC3B": {
+              "z": 0.0,
+              "lfc": -0.0304
+            },
+            "VCL": {
+              "z": 0.0,
+              "lfc": -0.0503
+            },
+            "ICAM1": {
+              "z": 0.0,
+              "lfc": 0.0049
+            }
+          }
+        }
+      ]
+    },
+    {
+      "label": "PartB_cell0_0.25uM_T0",
+      "control_file": "data/matched_controls/tahoe_hs578t_cvcl_0332.json",
+      "control_id": "tahoe100m:smp_1878:96_172_100-lib_1105",
+      "dose_um": 0.25,
+      "temperature": 0.0,
+      "elapsed_s": 24.69,
+      "raw_evidence_file": "docs/raw_evidence/raw-20261207T040917Z-51888f2d_HS-578T.json",
+      "raw_evidence_sha256": "73175cfdfe50440a3daa6a059a511d4e719490018e76018808265bc0a7715312",
+      "predictions": [
+        {
+          "name": "Eliglustat",
+          "dose_um": 0.25,
+          "off_target_stress": 0.12,
+          "top_down": "PFKFB4, SUPT3H, DPYD, GTF2IRD1, MT-ATP6, MT-CO3, VDAC1, ZBTB20, FLNC, FZD8",
+          "top_up": "MYH9, MT2A, SPAG9, NPM1, NCL, CTNNB1, SFPQ, CSF1, MLF1, PPP2R2A",
+          "genes": {
+            "VDAC1": {
+              "z": -0.889,
+              "lfc": -0.174
+            },
+            "MARCKS": {
+              "z": 0.0,
+              "lfc": -0.0218
+            },
+            "SERPINE1": {
+              "z": 0.0,
+              "lfc": 0.0
+            },
+            "PFKFB4": {
+              "z": -1.213,
+              "lfc": -0.1966
+            },
+            "SLC38A2": {
+              "z": 0.0,
+              "lfc": -0.0393
+            },
+            "IER3": {
+              "z": 0.0,
+              "lfc": -0.0321
+            },
+            "FNDC3B": {
+              "z": 0.0,
+              "lfc": -0.0304
+            },
+            "VCL": {
+              "z": 0.0,
+              "lfc": -0.0503
+            },
+            "ICAM1": {
+              "z": 0.0,
+              "lfc": 0.0049
+            }
+          }
+        },
+        {
+          "name": "Cephalothin",
+          "dose_um": 0.25,
+          "off_target_stress": 0.12,
+          "top_down": "GNB1, PFKFB4, GRB10, SUPT3H, LPIN2, CMIP, DPYD, ABCA1, ABI3BP, COPB2",
+          "top_up": "PRRC2C, NCL, NPM1, PTMA, TPT1, CTNNB1, EEF2, EIF3A, KTN1, LAMA3",
+          "genes": {
+            "VDAC1": {
+              "z": 0.0,
+              "lfc": -0.0406
+            },
+            "MARCKS": {
+              "z": 0.0,
+              "lfc": -0.0218
+            },
+            "SERPINE1": {
+              "z": 0.0,
+              "lfc": 0.0
+            },
+            "PFKFB4": {
+              "z": -1.175,
+              "lfc": -0.1908
+            },
+            "SLC38A2": {
+              "z": 0.0,
+              "lfc": -0.0393
+            },
+            "IER3": {
+              "z": 0.0,
+              "lfc": -0.0321
+            },
+            "FNDC3B": {
+              "z": 0.0,
+              "lfc": -0.0304
+            },
+            "VCL": {
+              "z": 0.0,
+              "lfc": -0.0503
+            },
+            "ICAM1": {
+              "z": 0.0,
+              "lfc": 0.0049
+            }
+          }
+        },
+        {
+          "name": "Vaborbactam",
+          "dose_um": 0.25,
+          "off_target_stress": 0.12,
+          "top_down": "JAZF1, GRB10, GNB1, LPIN2, PFKFB4, SLC41A2, DPYD, SUPT3H, PSD3, RUNX1",
+          "top_up": "MT2A, TMSB10, PTMA, NPM1, EEF2, NCL, MT-ND4, RPL5, RPS6, EIF1",
+          "genes": {
+            "VDAC1": {
+              "z": 0.0,
+              "lfc": -0.0406
+            },
+            "MARCKS": {
+              "z": 0.0,
+              "lfc": -0.0218
+            },
+            "SERPINE1": {
+              "z": 0.0,
+              "lfc": 0.0
+            },
+            "PFKFB4": {
+              "z": -1.087,
+              "lfc": -0.1776
+            },
+            "SLC38A2": {
+              "z": 0.0,
+              "lfc": -0.0393
+            },
+            "IER3": {
+              "z": 0.0,
+              "lfc": -0.0321
+            },
+            "FNDC3B": {
+              "z": 0.0,
+              "lfc": -0.0304
+            },
+            "VCL": {
+              "z": 0.0,
+              "lfc": -0.0503
+            },
+            "ICAM1": {
+              "z": 0.0,
+              "lfc": 0.0049
+            }
+          }
+        }
+      ]
+    },
+    {
+      "label": "PartB_cell0_0.5uM_T0",
+      "control_file": "data/matched_controls/tahoe_hs578t_cvcl_0332.json",
+      "control_id": "tahoe100m:smp_1878:96_172_100-lib_1105",
+      "dose_um": 0.5,
+      "temperature": 0.0,
+      "elapsed_s": 25.04,
+      "raw_evidence_file": "docs/raw_evidence/raw-20261207T040942Z-a80a4698_HS-578T.json",
+      "raw_evidence_sha256": "aa0c1f3ef6469a145e6396c8d083d9c71cd437970e1dd5e9449f6ea64d570406",
+      "predictions": [
+        {
+          "name": "Eliglustat",
+          "dose_um": 0.5,
+          "off_target_stress": 0.12,
+          "top_down": "PFKFB4, SUPT3H, GNB1, ARCN1, GORASP2, CRK, MT-CO3, PRRC1, COPB2, PICALM",
+          "top_up": "MT2A, TMSB10, EIF1, RPL5, PTMA, RPL8, RPL28, PABPC1, RPS6, NPM1",
+          "genes": {
+            "VDAC1": {
+              "z": 0.0,
+              "lfc": -0.0406
+            },
+            "MARCKS": {
+              "z": 0.0,
+              "lfc": -0.0218
+            },
+            "SERPINE1": {
+              "z": 0.0,
+              "lfc": 0.0
+            },
+            "PFKFB4": {
+              "z": -1.208,
+              "lfc": -0.1957
+            },
+            "SLC38A2": {
+              "z": 0.0,
+              "lfc": -0.0393
+            },
+            "IER3": {
+              "z": 0.0,
+              "lfc": -0.0321
+            },
+            "FNDC3B": {
+              "z": -0.797,
+              "lfc": -0.1499
+            },
+            "VCL": {
+              "z": 0.0,
+              "lfc": -0.0503
+            },
+            "ICAM1": {
+              "z": 0.0,
+              "lfc": 0.0049
+            }
+          }
+        },
+        {
+          "name": "Cephalothin",
+          "dose_um": 0.5,
+          "off_target_stress": 0.12,
+          "top_down": "JAZF1, GRB10, LPIN2, PFKFB4, GNB1, GDAP2, DPYD, ARCN1, AKT3, SUPT3H",
+          "top_up": "MT2A, TMSB10, EIF1, PTMA, NPM1, EEF2, RPL5, TPT1, RPL8, RPS13",
+          "genes": {
+            "VDAC1": {
+              "z": 0.0,
+              "lfc": -0.0406
+            },
+            "MARCKS": {
+              "z": 0.0,
+              "lfc": -0.0218
+            },
+            "SERPINE1": {
+              "z": 0.0,
+              "lfc": 0.0
+            },
+            "PFKFB4": {
+              "z": -1.119,
+              "lfc": -0.1824
+            },
+            "SLC38A2": {
+              "z": 0.0,
+              "lfc": -0.0393
+            },
+            "IER3": {
+              "z": 0.0,
+              "lfc": -0.0321
+            },
+            "FNDC3B": {
+              "z": 0.0,
+              "lfc": -0.0304
+            },
+            "VCL": {
+              "z": 0.0,
+              "lfc": -0.0503
+            },
+            "ICAM1": {
+              "z": 0.0,
+              "lfc": 0.0049
+            }
+          }
+        },
+        {
+          "name": "Vaborbactam",
+          "dose_um": 0.5,
+          "off_target_stress": 0.12,
+          "top_down": "JAZF1, GRB10, LPIN2, GNB1, SLC41A2, DPYD, PFKFB4, RUNX1, ATXN1, PTPRG",
+          "top_up": "MT2A, TMSB10, PTMA, GAPDH, EIF1, TPT1, EEF2, NPM1, RPL5, MT-ND4",
+          "genes": {
+            "VDAC1": {
+              "z": 0.0,
+              "lfc": -0.0406
+            },
+            "MARCKS": {
+              "z": 0.0,
+              "lfc": -0.0218
+            },
+            "SERPINE1": {
+              "z": 0.0,
+              "lfc": 0.0
+            },
+            "PFKFB4": {
+              "z": -1.022,
+              "lfc": -0.1678
+            },
+            "SLC38A2": {
+              "z": 0.0,
+              "lfc": -0.0393
+            },
+            "IER3": {
+              "z": 0.0,
+              "lfc": -0.0321
+            },
+            "FNDC3B": {
+              "z": 0.0,
+              "lfc": -0.0304
+            },
+            "VCL": {
+              "z": 0.0,
+              "lfc": -0.0503
+            },
+            "ICAM1": {
+              "z": 0.0,
+              "lfc": 0.0049
+            }
+          }
+        }
+      ]
+    },
+    {
+      "label": "PartB_cell0_1uM_T0",
+      "control_file": "data/matched_controls/tahoe_hs578t_cvcl_0332.json",
+      "control_id": "tahoe100m:smp_1878:96_172_100-lib_1105",
+      "dose_um": 1.0,
+      "temperature": 0.0,
+      "elapsed_s": 25.26,
+      "raw_evidence_file": "docs/raw_evidence/raw-20261207T041008Z-0f0fe9a8_HS-578T.json",
+      "raw_evidence_sha256": "546009cbfb964a672cf1dbda6294f5463be67de9df3d146a5d0dc2d3e635c0f4",
+      "predictions": [
+        {
+          "name": "Eliglustat",
+          "dose_um": 1.0,
+          "off_target_stress": 0.12,
+          "top_down": "PFKFB4, VDAC1, MT-CO3, BACH1, PICALM, VIM, MT-ATP6, KLF6, FAM168A, LHFPL2",
+          "top_up": "MYH9, CADM1, PLEC, VEGFA, NCOR2, FAM219A, TNS1, SPTBN1, MRTFA, CABIN1",
+          "genes": {
+            "VDAC1": {
+              "z": -1.045,
+              "lfc": -0.1975
+            },
+            "MARCKS": {
+              "z": -0.784,
+              "lfc": -0.1395
+            },
+            "SERPINE1": {
+              "z": 0.0,
+              "lfc": 0.0
+            },
+            "PFKFB4": {
+              "z": -1.215,
+              "lfc": -0.1968
+            },
+            "SLC38A2": {
+              "z": -0.832,
+              "lfc": -0.1641
+            },
+            "IER3": {
+              "z": 0.0,
+              "lfc": -0.0321
+            },
+            "FNDC3B": {
+              "z": 0.0,
+              "lfc": -0.0304
+            },
+            "VCL": {
+              "z": 0.0,
+              "lfc": -0.0503
+            },
+            "ICAM1": {
+              "z": 0.0,
+              "lfc": 0.0049
+            }
+          }
+        },
+        {
+          "name": "Cephalothin",
+          "dose_um": 1.0,
+          "off_target_stress": 0.12,
+          "top_down": "RPS21, PFKFB4, MBD5, GNB1, SOCS5, SUPT3H, LPP, BNC2, SHISA5, ABI3BP",
+          "top_up": "MYH9, EEF2, SPTBN1, NCL, NPM1, UBR4, PLEC, EIF3A, DSTN, HSP90AB1",
+          "genes": {
+            "VDAC1": {
+              "z": -0.359,
+              "lfc": -0.0945
+            },
+            "MARCKS": {
+              "z": -0.851,
+              "lfc": -0.1495
+            },
+            "SERPINE1": {
+              "z": 0.0,
+              "lfc": 0.0
+            },
+            "PFKFB4": {
+              "z": -1.182,
+              "lfc": -0.1919
+            },
+            "SLC38A2": {
+              "z": 0.0,
+              "lfc": -0.0393
+            },
+            "IER3": {
+              "z": -0.477,
+              "lfc": -0.1035
+            },
+            "FNDC3B": {
+              "z": 0.0,
+              "lfc": -0.0304
+            },
+            "VCL": {
+              "z": 0.0,
+              "lfc": -0.0503
+            },
+            "ICAM1": {
+              "z": 0.0,
+              "lfc": 0.0049
+            }
+          }
+        },
+        {
+          "name": "Vaborbactam",
+          "dose_um": 1.0,
+          "off_target_stress": 0.12,
+          "top_down": "PSD3, GRB10, JAZF1, GNB1, LPP, KCNMA1, SLC41A2, SOCS5, PFKFB4, MBD5",
+          "top_up": "EEF2, GADD45B, NCL, NPM1, PABPC1, MYH9, RPL5, RPL12, HSP90AB1, ACTG1",
+          "genes": {
+            "VDAC1": {
+              "z": 0.0,
+              "lfc": -0.0406
+            },
+            "MARCKS": {
+              "z": 0.0,
+              "lfc": -0.0218
+            },
+            "SERPINE1": {
+              "z": 0.0,
+              "lfc": 0.0
+            },
+            "PFKFB4": {
+              "z": -0.956,
+              "lfc": -0.1579
+            },
+            "SLC38A2": {
+              "z": 0.0,
+              "lfc": -0.0393
+            },
+            "IER3": {
+              "z": 0.0,
+              "lfc": -0.0321
+            },
+            "FNDC3B": {
+              "z": 0.0,
+              "lfc": -0.0304
+            },
+            "VCL": {
+              "z": 0.0,
+              "lfc": -0.0503
+            },
+            "ICAM1": {
+              "z": 0.0,
+              "lfc": 0.0049
+            }
+          }
+        },
+        {
+          "name": "DMSO",
+          "dose_um": 0.0,
+          "off_target_stress": 0.12,
+          "top_down": "(none)",
+          "top_up": "(none)",
+          "genes": {
+            "VDAC1": {
+              "z": 0.0,
+              "lfc": 0.0
+            },
+            "MARCKS": {
+              "z": 0.0,
+              "lfc": 0.0
+            },
+            "SERPINE1": {
+              "z": 0.0,
+              "lfc": 0.0
+            },
+            "PFKFB4": {
+              "z": 0.0,
+              "lfc": 0.0
+            },
+            "SLC38A2": {
+              "z": 0.0,
+              "lfc": 0.0
+            },
+            "IER3": {
+              "z": 0.0,
+              "lfc": 0.0
+            },
+            "FNDC3B": {
+              "z": 0.0,
+              "lfc": 0.0
+            },
+            "VCL": {
+              "z": 0.0,
+              "lfc": 0.0
+            },
+            "ICAM1": {
+              "z": 0.0,
+              "lfc": 0.0
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "part_c_seed_stability_T07": {
+    "cell_0": [
+      {
+        "label": "PartC_cell_0_1uM_T07_rep1",
+        "control_file": "data/matched_controls/tahoe_hs578t_cvcl_0332.json",
+        "control_id": "tahoe100m:smp_1878:96_172_100-lib_1105",
+        "dose_um": 1.0,
+        "temperature": 0.7,
+        "elapsed_s": 23.84,
+        "raw_evidence_file": "docs/raw_evidence/raw-20261207T041031Z-de39aafc_HS-578T.json",
+        "raw_evidence_sha256": "fc469bdd198b54cf827f5af7c763ba9fc102f076876b7de581c8c3a63995fc81",
+        "predictions": [
+          {
+            "name": "Eliglustat",
+            "dose_um": 1.0,
+            "off_target_stress": 0.12,
+            "top_down": "JAZF1, PFKFB4, ATXN1, SLC38A2, MT-CO3, BACH1, DPYD, SUPT3H, NREP, RGS17",
+            "top_up": "CADM1, RPL3, MYH9, GADD45B, DSTN, PABPC1, NPM1, PPP1R15A, OAZ1, PER1",
+            "genes": {
+              "VDAC1": {
+                "z": -0.256,
+                "lfc": -0.079
+              },
+              "MARCKS": {
+                "z": 0.0,
+                "lfc": -0.0218
+              },
+              "SERPINE1": {
+                "z": 0.0,
+                "lfc": 0.0
+              },
+              "PFKFB4": {
+                "z": -1.183,
+                "lfc": -0.192
+              },
+              "SLC38A2": {
+                "z": -1.201,
+                "lfc": -0.2195
+              },
+              "IER3": {
+                "z": 0.0,
+                "lfc": -0.0321
+              },
+              "FNDC3B": {
+                "z": 0.0,
+                "lfc": -0.0304
+              },
+              "VCL": {
+                "z": 0.0,
+                "lfc": -0.0503
+              },
+              "ICAM1": {
+                "z": 0.0,
+                "lfc": 0.0049
+              }
+            }
+          },
+          {
+            "name": "Cephalothin",
+            "dose_um": 1.0,
+            "off_target_stress": 0.12,
+            "top_down": "RPS21, JAZF1, MBD5, PFKFB4, GNB1, RAP1B, EMP1, CAST, IFITM3, MT-CO3",
+            "top_up": "MYH9, SPTBN1, CTSB, EEF2, PLEC, UBR4, NPM1, APP, FDFT1, NCL",
+            "genes": {
+              "VDAC1": {
+                "z": -0.745,
+                "lfc": -0.1525
+              },
+              "MARCKS": {
+                "z": -0.665,
+                "lfc": -0.1216
+              },
+              "SERPINE1": {
+                "z": 0.0,
+                "lfc": 0.0
+              },
+              "PFKFB4": {
+                "z": -1.104,
+                "lfc": -0.1802
+              },
+              "SLC38A2": {
+                "z": 0.0,
+                "lfc": -0.0393
+              },
+              "IER3": {
+                "z": -0.5,
+                "lfc": -0.107
+              },
+              "FNDC3B": {
+                "z": 0.0,
+                "lfc": -0.0304
+              },
+              "VCL": {
+                "z": 0.0,
+                "lfc": -0.0503
+              },
+              "ICAM1": {
+                "z": 0.0,
+                "lfc": 0.0049
+              }
+            }
+          },
+          {
+            "name": "Vaborbactam",
+            "dose_um": 1.0,
+            "off_target_stress": 0.12,
+            "top_down": "PSD3, KCNMA1, JAZF1, GRB10, SLC41A2, GNB1, LPP, SUPT3H, MBD5, PFKFB4",
+            "top_up": "GADD45B, KLF10, HES1, HSPA1A, NCL, PLK2, PPP1R15A, DNAJB1, EEF2, JUN",
+            "genes": {
+              "VDAC1": {
+                "z": 0.0,
+                "lfc": -0.0406
+              },
+              "MARCKS": {
+                "z": -0.397,
+                "lfc": -0.0813
+              },
+              "SERPINE1": {
+                "z": 0.0,
+                "lfc": 0.0
+              },
+              "PFKFB4": {
+                "z": -0.923,
+                "lfc": -0.1529
+              },
+              "SLC38A2": {
+                "z": 0.0,
+                "lfc": -0.0393
+              },
+              "IER3": {
+                "z": 0.0,
+                "lfc": -0.0321
+              },
+              "FNDC3B": {
+                "z": 0.0,
+                "lfc": -0.0304
+              },
+              "VCL": {
+                "z": 0.0,
+                "lfc": -0.0503
+              },
+              "ICAM1": {
+                "z": 0.0,
+                "lfc": 0.0049
+              }
+            }
+          }
+        ]
+      },
+      {
+        "label": "PartC_cell_0_1uM_T07_rep2",
+        "control_file": "data/matched_controls/tahoe_hs578t_cvcl_0332.json",
+        "control_id": "tahoe100m:smp_1878:96_172_100-lib_1105",
+        "dose_um": 1.0,
+        "temperature": 0.7,
+        "elapsed_s": 23.91,
+        "raw_evidence_file": "docs/raw_evidence/raw-20261207T041055Z-73d0e037_HS-578T.json",
+        "raw_evidence_sha256": "fb21ac3e78477153af42958257f4a5e08107f9aa5ca484870054a37814f17335",
+        "predictions": [
+          {
+            "name": "Eliglustat",
+            "dose_um": 1.0,
+            "off_target_stress": 0.12,
+            "top_down": "JAZF1, PFKFB4, ATXN1, FBXL2, RGS17, VEGFC, BACH1, SBF2, SUPT3H, LPP",
+            "top_up": "PABPC1, EEF2, MYH9, NPM1, DSTN, CALR, RPL8, LGALS1, CSDE1, PTMA",
+            "genes": {
+              "VDAC1": {
+                "z": -0.552,
+                "lfc": -0.1235
+              },
+              "MARCKS": {
+                "z": 0.0,
+                "lfc": -0.0218
+              },
+              "SERPINE1": {
+                "z": 0.0,
+                "lfc": 0.0
+              },
+              "PFKFB4": {
+                "z": -1.176,
+                "lfc": -0.1909
+              },
+              "SLC38A2": {
+                "z": -0.348,
+                "lfc": -0.0915
+              },
+              "IER3": {
+                "z": 0.0,
+                "lfc": -0.0321
+              },
+              "FNDC3B": {
+                "z": 0.0,
+                "lfc": -0.0304
+              },
+              "VCL": {
+                "z": 0.0,
+                "lfc": -0.0503
+              },
+              "ICAM1": {
+                "z": 0.0,
+                "lfc": 0.0049
+              }
+            }
+          },
+          {
+            "name": "Cephalothin",
+            "dose_um": 1.0,
+            "off_target_stress": 0.12,
+            "top_down": "RPS21, PFKFB4, BNC2, MBD5, SUPT3H, LPP, GNB1, SOCS5, FBXL2, SHISA5",
+            "top_up": "CADM1, EEF2, MYH9, GADD45B, PPP1R15A, H1-0, NCL, CTNNB1, NPM1, THBS1",
+            "genes": {
+              "VDAC1": {
+                "z": -0.552,
+                "lfc": -0.1235
+              },
+              "MARCKS": {
+                "z": -0.568,
+                "lfc": -0.1071
+              },
+              "SERPINE1": {
+                "z": 0.0,
+                "lfc": 0.0
+              },
+              "PFKFB4": {
+                "z": -1.176,
+                "lfc": -0.1909
+              },
+              "SLC38A2": {
+                "z": 0.0,
+                "lfc": -0.0393
+              },
+              "IER3": {
+                "z": 0.0,
+                "lfc": -0.0321
+              },
+              "FNDC3B": {
+                "z": 0.0,
+                "lfc": -0.0304
+              },
+              "VCL": {
+                "z": 0.0,
+                "lfc": -0.0503
+              },
+              "ICAM1": {
+                "z": 0.0,
+                "lfc": 0.0049
+              }
+            }
+          },
+          {
+            "name": "Vaborbactam",
+            "dose_um": 1.0,
+            "off_target_stress": 0.12,
+            "top_down": "PSD3, GRB10, JAZF1, SLC41A2, LPP, ZBTB38, MBD5, SUPT3H, LHFPL2, ANO10",
+            "top_up": "GADD45B, EEF2, PPP1R15A, HES1, NCL, PABPC1, NPM1, RPL12, PTMA, H2AC6",
+            "genes": {
+              "VDAC1": {
+                "z": 0.0,
+                "lfc": -0.0406
+              },
+              "MARCKS": {
+                "z": 0.0,
+                "lfc": -0.0218
+              },
+              "SERPINE1": {
+                "z": 0.0,
+                "lfc": 0.0
+              },
+              "PFKFB4": {
+                "z": -0.787,
+                "lfc": -0.1326
+              },
+              "SLC38A2": {
+                "z": 0.0,
+                "lfc": -0.0393
+              },
+              "IER3": {
+                "z": 0.0,
+                "lfc": -0.0321
+              },
+              "FNDC3B": {
+                "z": -0.092,
+                "lfc": -0.0442
+              },
+              "VCL": {
+                "z": 0.0,
+                "lfc": -0.0503
+              },
+              "ICAM1": {
+                "z": 0.0,
+                "lfc": 0.0049
+              }
+            }
+          }
+        ]
+      },
+      {
+        "label": "PartC_cell_0_1uM_T07_rep3",
+        "control_file": "data/matched_controls/tahoe_hs578t_cvcl_0332.json",
+        "control_id": "tahoe100m:smp_1878:96_172_100-lib_1105",
+        "dose_um": 1.0,
+        "temperature": 0.7,
+        "elapsed_s": 23.67,
+        "raw_evidence_file": "docs/raw_evidence/raw-20261207T041119Z-487d4d04_HS-578T.json",
+        "raw_evidence_sha256": "a623c0430ddab3732d4377d5084cb211e4c110a08d128ea8efb0282854ab29e3",
+        "predictions": [
+          {
+            "name": "Eliglustat",
+            "dose_um": 1.0,
+            "off_target_stress": 0.12,
+            "top_down": "PFKFB4, ELL2, LHFPL2, FBXL2, MT-CO3, DPYD, ZBTB20, SUPT3H, NF1, SBF2",
+            "top_up": "CADM1, MYH9, GADD45B, PPP1R15A, DSTN, ACSL3, PABPC1, NCL, CAVIN1, IRF1",
+            "genes": {
+              "VDAC1": {
+                "z": -0.413,
+                "lfc": -0.1025
+              },
+              "MARCKS": {
+                "z": 0.0,
+                "lfc": -0.0218
+              },
+              "SERPINE1": {
+                "z": 0.0,
+                "lfc": 0.0
+              },
+              "PFKFB4": {
+                "z": -1.208,
+                "lfc": -0.1957
+              },
+              "SLC38A2": {
+                "z": -0.077,
+                "lfc": -0.0509
+              },
+              "IER3": {
+                "z": 0.0,
+                "lfc": -0.0321
+              },
+              "FNDC3B": {
+                "z": 0.0,
+                "lfc": -0.0304
+              },
+              "VCL": {
+                "z": 0.0,
+                "lfc": -0.0503
+              },
+              "ICAM1": {
+                "z": 0.0,
+                "lfc": 0.0049
+              }
+            }
+          },
+          {
+            "name": "Cephalothin",
+            "dose_um": 1.0,
+            "off_target_stress": 0.12,
+            "top_down": "RPS21, PFKFB4, ANXA2, IFITM3, CAST, SLC25A36, MT-CO3, MARCKS, VIM, S100A6",
+            "top_up": "EEF2, MYH9, VEGFA, SPTBN1, NPM1, UBR4, NCL, EIF3A, APP, ST3GAL6",
+            "genes": {
+              "VDAC1": {
+                "z": -0.687,
+                "lfc": -0.1437
+              },
+              "MARCKS": {
+                "z": -0.978,
+                "lfc": -0.1685
+              },
+              "SERPINE1": {
+                "z": 0.0,
+                "lfc": 0.0
+              },
+              "PFKFB4": {
+                "z": -1.176,
+                "lfc": -0.1909
+              },
+              "SLC38A2": {
+                "z": 0.0,
+                "lfc": -0.0393
+              },
+              "IER3": {
+                "z": -0.597,
+                "lfc": -0.1216
+              },
+              "FNDC3B": {
+                "z": 0.0,
+                "lfc": -0.0304
+              },
+              "VCL": {
+                "z": 0.0,
+                "lfc": -0.0503
+              },
+              "ICAM1": {
+                "z": 0.0,
+                "lfc": 0.0049
+              }
+            }
+          },
+          {
+            "name": "Vaborbactam",
+            "dose_um": 1.0,
+            "off_target_stress": 0.12,
+            "top_down": "GRB10, PSD3, PICALM, SOCS5, GNB1, PFKFB4, LPP, JAZF1, SUPT3H, MBD5",
+            "top_up": "EEF2, GAPDH, FTH1, TXNIP, FTL, TMSB10, PABPC1, RPS27A, NCL, NPM1",
+            "genes": {
+              "VDAC1": {
+                "z": 0.0,
+                "lfc": -0.0406
+              },
+              "MARCKS": {
+                "z": -0.358,
+                "lfc": -0.0755
+              },
+              "SERPINE1": {
+                "z": 0.0,
+                "lfc": 0.0
+              },
+              "PFKFB4": {
+                "z": -1.054,
+                "lfc": -0.1727
+              },
+              "SLC38A2": {
+                "z": 0.0,
+                "lfc": -0.0393
+              },
+              "IER3": {
+                "z": 0.0,
+                "lfc": -0.0321
+              },
+              "FNDC3B": {
+                "z": -0.169,
+                "lfc": -0.0557
+              },
+              "VCL": {
+                "z": 0.0,
+                "lfc": -0.0503
+              },
+              "ICAM1": {
+                "z": 0.0,
+                "lfc": 0.0049
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "cell_1": [
+      {
+        "label": "PartC_cell_1_1uM_T07_rep1",
+        "control_file": "data/matched_controls/tahoe_hs578t_cell1_cvcl_0332.json",
+        "control_id": "tahoe100m:smp_1877:95_001_092-lib_1106",
+        "dose_um": 1.0,
+        "temperature": 0.7,
+        "elapsed_s": 24.11,
+        "raw_evidence_file": "docs/raw_evidence/raw-20261207T041143Z-55fcd6c1_HS-578T.json",
+        "raw_evidence_sha256": "70528e4fcad217138efeaade4dd28d7385ad23890abb8691c53c0eee330da8ad",
+        "predictions": [
+          {
+            "name": "Eliglustat",
+            "dose_um": 1.0,
+            "off_target_stress": 0.12,
+            "top_down": "TMEM263, YWHAZ, PHLDA1, MT-ND1, SEMA3C, DPYSL3, MSRB3, DDX17, KLF6, VDAC1",
+            "top_up": "PLEC, TNIP1, TNS1, VEGFA, FAM219A, MYH9, PES1, ITPR3, CCDC9, SART1",
+            "genes": {
+              "VDAC1": {
+                "z": -0.635,
+                "lfc": -0.136
+              },
+              "MARCKS": {
+                "z": 0.0,
+                "lfc": -0.0218
+              },
+              "SERPINE1": {
+                "z": 0.0,
+                "lfc": -0.0033
+              },
+              "PFKFB4": {
+                "z": -0.524,
+                "lfc": -0.0932
+              },
+              "SLC38A2": {
+                "z": -0.056,
+                "lfc": -0.0478
+              },
+              "IER3": {
+                "z": 0.0,
+                "lfc": -0.0321
+              },
+              "FNDC3B": {
+                "z": 0.0,
+                "lfc": -0.0304
+              },
+              "VCL": {
+                "z": 0.0,
+                "lfc": -0.0503
+              },
+              "ICAM1": {
+                "z": 0.0,
+                "lfc": 0.0049
+              }
+            }
+          },
+          {
+            "name": "Cephalothin",
+            "dose_um": 1.0,
+            "off_target_stress": 0.12,
+            "top_down": "IER3, DPYSL3, TMEM263, LRIG1, SLC39A14, UGDH, MARCKS, S100A10, PHLDA1, YWHAZ",
+            "top_up": "BNIP3L, PLEC, FLNB, OGA, CADM1, PPFIA1, FDFT1, FLNA, EIF4B, APP",
+            "genes": {
+              "VDAC1": {
+                "z": -0.495,
+                "lfc": -0.1149
+              },
+              "MARCKS": {
+                "z": -0.906,
+                "lfc": -0.1577
+              },
+              "SERPINE1": {
+                "z": -0.066,
+                "lfc": -0.0131
+              },
+              "PFKFB4": {
+                "z": -0.461,
+                "lfc": -0.0837
+              },
+              "SLC38A2": {
+                "z": 0.0,
+                "lfc": -0.0393
+              },
+              "IER3": {
+                "z": -1.558,
+                "lfc": -0.2657
+              },
+              "FNDC3B": {
+                "z": 0.0,
+                "lfc": -0.0304
+              },
+              "VCL": {
+                "z": 0.0,
+                "lfc": -0.0503
+              },
+              "ICAM1": {
+                "z": 0.0,
+                "lfc": 0.0049
+              }
+            }
+          },
+          {
+            "name": "Vaborbactam",
+            "dose_um": 1.0,
+            "off_target_stress": 0.12,
+            "top_down": "IER3, UBR5, GPR173, TMEM263, DPYSL3, SLC39A14, LRIG1, IKZF2, STARD4, PFKFB4",
+            "top_up": "SQSTM1, ACTG1, FLNA, PABPC1, EEF2, ALDOA, MYH9, RPL12, PLEC, NPM1",
+            "genes": {
+              "VDAC1": {
+                "z": 0.0,
+                "lfc": -0.0406
+              },
+              "MARCKS": {
+                "z": -0.472,
+                "lfc": -0.0926
+              },
+              "SERPINE1": {
+                "z": 0.0,
+                "lfc": -0.0033
+              },
+              "PFKFB4": {
+                "z": -0.65,
+                "lfc": -0.112
+              },
+              "SLC38A2": {
+                "z": 0.0,
+                "lfc": -0.0393
+              },
+              "IER3": {
+                "z": -1.56,
+                "lfc": -0.266
+              },
+              "FNDC3B": {
+                "z": -0.597,
+                "lfc": -0.12
+              },
+              "VCL": {
+                "z": 0.0,
+                "lfc": -0.0503
+              },
+              "ICAM1": {
+                "z": 0.0,
+                "lfc": 0.0049
+              }
+            }
+          }
+        ]
+      },
+      {
+        "label": "PartC_cell_1_1uM_T07_rep2",
+        "control_file": "data/matched_controls/tahoe_hs578t_cell1_cvcl_0332.json",
+        "control_id": "tahoe100m:smp_1877:95_001_092-lib_1106",
+        "dose_um": 1.0,
+        "temperature": 0.7,
+        "elapsed_s": 25.32,
+        "raw_evidence_file": "docs/raw_evidence/raw-20261207T041208Z-5afc9ac2_HS-578T.json",
+        "raw_evidence_sha256": "e72a895a470b7d7febc7464c0b6ce93f99f191a89adf8227dbf09f4413bf6239",
+        "predictions": [
+          {
+            "name": "Eliglustat",
+            "dose_um": 1.0,
+            "off_target_stress": 0.12,
+            "top_down": "TMEM263, MT-ND1, PRELID2, BACH1, DPYSL3, MSRB3, ATXN1, UGDH, CDH13, CLIC4",
+            "top_up": "CADM1, GADD45B, PLEC, PPP1R15A, TNIP1, PABPC1, ADM, MYH9, FLNA, AHNAK",
+            "genes": {
+              "VDAC1": {
+                "z": -0.326,
+                "lfc": -0.0895
+              },
+              "MARCKS": {
+                "z": 0.0,
+                "lfc": -0.0218
+              },
+              "SERPINE1": {
+                "z": 0.0,
+                "lfc": -0.0033
+              },
+              "PFKFB4": {
+                "z": -0.524,
+                "lfc": -0.0932
+              },
+              "SLC38A2": {
+                "z": 0.0,
+                "lfc": -0.0393
+              },
+              "IER3": {
+                "z": 0.0,
+                "lfc": -0.0321
+              },
+              "FNDC3B": {
+                "z": 0.0,
+                "lfc": -0.0304
+              },
+              "VCL": {
+                "z": 0.0,
+                "lfc": -0.0503
+              },
+              "ICAM1": {
+                "z": 0.0,
+                "lfc": 0.0049
+              }
+            }
+          },
+          {
+            "name": "Cephalothin",
+            "dose_um": 1.0,
+            "off_target_stress": 0.12,
+            "top_down": "IER3, DPYSL3, TMEM263, PHLDA1, LRIG1, SH3KBP1, RAB2A, MARCKS, EGR1, MT-ND1",
+            "top_up": "BNIP3L, MYH9, EEF2, PABPC1, TPM3, FLNA, NPM1, PLEC, SPSB1, ALDOA",
+            "genes": {
+              "VDAC1": {
+                "z": -0.057,
+                "lfc": -0.0492
+              },
+              "MARCKS": {
+                "z": -0.873,
+                "lfc": -0.1528
+              },
+              "SERPINE1": {
+                "z": 0.0,
+                "lfc": -0.0033
+              },
+              "PFKFB4": {
+                "z": -0.461,
+                "lfc": -0.0837
+              },
+              "SLC38A2": {
+                "z": 0.0,
+                "lfc": -0.0393
+              },
+              "IER3": {
+                "z": -1.557,
+                "lfc": -0.2656
+              },
+              "FNDC3B": {
+                "z": 0.0,
+                "lfc": -0.0304
+              },
+              "VCL": {
+                "z": 0.0,
+                "lfc": -0.0503
+              },
+              "ICAM1": {
+                "z": 0.0,
+                "lfc": 0.0049
+              }
+            }
+          },
+          {
+            "name": "Vaborbactam",
+            "dose_um": 1.0,
+            "off_target_stress": 0.12,
+            "top_down": "IER3, UBR5, SLC39A14, GPR173, TMEM263, LRIG1, DPYSL3, MARCKS, DTNA, DMXL1",
+            "top_up": "POLR2A, RERE, RSRP1, ALDOA, SND1, APP, SAT1, HLA-E, BRD2, PPP6R3",
+            "genes": {
+              "VDAC1": {
+                "z": 0.0,
+                "lfc": -0.0406
+              },
+              "MARCKS": {
+                "z": -0.867,
+                "lfc": -0.1519
+              },
+              "SERPINE1": {
+                "z": -0.483,
+                "lfc": -0.0758
+              },
+              "PFKFB4": {
+                "z": -0.549,
+                "lfc": -0.0969
+              },
+              "SLC38A2": {
+                "z": 0.0,
+                "lfc": -0.0393
+              },
+              "IER3": {
+                "z": -1.553,
+                "lfc": -0.2651
+              },
+              "FNDC3B": {
+                "z": 0.0,
+                "lfc": -0.0304
+              },
+              "VCL": {
+                "z": 0.0,
+                "lfc": -0.0503
+              },
+              "ICAM1": {
+                "z": 0.0,
+                "lfc": 0.0049
+              }
+            }
+          }
+        ]
+      },
+      {
+        "label": "PartC_cell_1_1uM_T07_rep3",
+        "control_file": "data/matched_controls/tahoe_hs578t_cell1_cvcl_0332.json",
+        "control_id": "tahoe100m:smp_1877:95_001_092-lib_1106",
+        "dose_um": 1.0,
+        "temperature": 0.7,
+        "elapsed_s": 24.97,
+        "raw_evidence_file": "docs/raw_evidence/raw-20261207T041233Z-3de4f870_HS-578T.json",
+        "raw_evidence_sha256": "0e161346cc4f151891c4b439c7bbb3cb4a9ffe93d6d554784edfd457d27918d6",
+        "predictions": [
+          {
+            "name": "Eliglustat",
+            "dose_um": 1.0,
+            "off_target_stress": 0.12,
+            "top_down": "TMEM263, CNTN6, MT-ND1, PHLDA1, PRELID2, DPYSL3, ATXN1, PFKFB4, BACH1, EGR1",
+            "top_up": "CADM1, PLEC, TNIP1, MYH9, FLNA, APP, PABPC1, TNS1, DSTN, RPL11",
+            "genes": {
+              "VDAC1": {
+                "z": -0.477,
+                "lfc": -0.1121
+              },
+              "MARCKS": {
+                "z": 0.0,
+                "lfc": -0.0218
+              },
+              "SERPINE1": {
+                "z": 0.0,
+                "lfc": -0.0033
+              },
+              "PFKFB4": {
+                "z": -0.71,
+                "lfc": -0.121
+              },
+              "SLC38A2": {
+                "z": -0.383,
+                "lfc": -0.0968
+              },
+              "IER3": {
+                "z": 0.0,
+                "lfc": -0.0321
+              },
+              "FNDC3B": {
+                "z": 0.0,
+                "lfc": -0.0304
+              },
+              "VCL": {
+                "z": -0.359,
+                "lfc": -0.1041
+              },
+              "ICAM1": {
+                "z": 0.0,
+                "lfc": 0.0049
+              }
+            }
+          },
+          {
+            "name": "Cephalothin",
+            "dose_um": 1.0,
+            "off_target_stress": 0.12,
+            "top_down": "IER3, TMEM263, PHLDA1, YWHAZ, LRIG1, S100A6, S100A10, MARCKS, DPYSL3, HSPB1",
+            "top_up": "BNIP3L, APP, RERE, PLEC, MYH9, FLNA, SND1, DYNC1H1, NPM1, UBR4",
+            "genes": {
+              "VDAC1": {
+                "z": -0.219,
+                "lfc": -0.0735
+              },
+              "MARCKS": {
+                "z": -0.866,
+                "lfc": -0.1518
+              },
+              "SERPINE1": {
+                "z": 0.0,
+                "lfc": -0.0033
+              },
+              "PFKFB4": {
+                "z": -0.611,
+                "lfc": -0.1062
+              },
+              "SLC38A2": {
+                "z": 0.0,
+                "lfc": -0.0393
+              },
+              "IER3": {
+                "z": -1.552,
+                "lfc": -0.2648
+              },
+              "FNDC3B": {
+                "z": 0.0,
+                "lfc": -0.0304
+              },
+              "VCL": {
+                "z": 0.0,
+                "lfc": -0.0503
+              },
+              "ICAM1": {
+                "z": 0.0,
+                "lfc": 0.0049
+              }
+            }
+          },
+          {
+            "name": "Vaborbactam",
+            "dose_um": 1.0,
+            "off_target_stress": 0.12,
+            "top_down": "SLC39A14, PTK2, DPYSL3, GPR173, MSRB3, UBR5, TMEM263, IER3, LRIG1, PPARD",
+            "top_up": "SON, EEF2, NPM1, SQSTM1, NAP1L1, TPM3, RPL12, ALDOA, UBA52, TXNIP",
+            "genes": {
+              "VDAC1": {
+                "z": 0.0,
+                "lfc": -0.0406
+              },
+              "MARCKS": {
+                "z": -0.602,
+                "lfc": -0.1121
+              },
+              "SERPINE1": {
+                "z": -0.178,
+                "lfc": -0.03
+              },
+              "PFKFB4": {
+                "z": 0.0,
+                "lfc": -0.0146
+              },
+              "SLC38A2": {
+                "z": 0.0,
+                "lfc": -0.0393
+              },
+              "IER3": {
+                "z": -1.301,
+                "lfc": -0.2272
+              },
+              "FNDC3B": {
+                "z": 0.0,
+                "lfc": -0.0304
+              },
+              "VCL": {
+                "z": 0.0,
+                "lfc": -0.0503
+              },
+              "ICAM1": {
+                "z": 0.0,
+                "lfc": 0.0049
+              }
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "raw_evidence_bound_batches": "16/16 (unique=16)",
+  "total_elapsed_s": 395.81,
+  "study_sha256": "ce421a794fb8aab350924f2ae2d74e399895b38a6b1c27ab17ebcbba977035a4"
+}

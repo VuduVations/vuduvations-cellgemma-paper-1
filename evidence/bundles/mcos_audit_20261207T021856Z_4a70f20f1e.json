@@ -1,0 +1,79 @@
+{
+  "artifact_type": "paper_1_public_case_summary",
+  "case": "LIVE 23",
+  "case_reference": "mcos_audit_20261207T021856Z_4a70f20f1e",
+  "recorded_utc": "2026-12-07T02:18:56.396300+00:00",
+  "archived_case_file_sha256": "50f48b3c8a9e63891d1629d097e62c754d9b8825d4b4607013c8e5523240b531",
+  "archived_receipt_sha256": "8e66dcd094b6b051390e30262a1bf257acb59d5ec7ce3976ac13433148fcf60b",
+  "outcome_counts": {
+    "promoted": 5,
+    "assumption_flagged": 0,
+    "hard_vetoed": 0,
+    "below_threshold": 1
+  },
+  "context_reports": [
+    {
+      "cell_line": "HepG2",
+      "target_gene": "SLC38A2",
+      "target_direction": "downregulate",
+      "model_id": "google/cellgemma-e4b (MLX-4bit)",
+      "candidates": [
+        {
+          "candidate_name": "Eliglustat",
+          "target_gene": "SLC38A2",
+          "dose_um": 1.0,
+          "predicted_residual_z": -1.418,
+          "predicted_log2fc": -0.2521,
+          "disposition": "promoted",
+          "is_vehicle_control": false
+        },
+        {
+          "candidate_name": "Pentazocine",
+          "target_gene": "SLC38A2",
+          "dose_um": 0.25,
+          "predicted_residual_z": -1.403,
+          "predicted_log2fc": -0.2498,
+          "disposition": "promoted",
+          "is_vehicle_control": false
+        },
+        {
+          "candidate_name": "Praziquantel",
+          "target_gene": "SLC38A2",
+          "dose_um": 1.0,
+          "predicted_residual_z": -1.396,
+          "predicted_log2fc": -0.2487,
+          "disposition": "promoted",
+          "is_vehicle_control": false
+        },
+        {
+          "candidate_name": "Sorivudine",
+          "target_gene": "SLC38A2",
+          "dose_um": 1.0,
+          "predicted_residual_z": -1.32,
+          "predicted_log2fc": -0.2373,
+          "disposition": "promoted",
+          "is_vehicle_control": false
+        },
+        {
+          "candidate_name": "Vaborbactam",
+          "target_gene": "SLC38A2",
+          "dose_um": 1.0,
+          "predicted_residual_z": -1.212,
+          "predicted_log2fc": -0.2211,
+          "disposition": "promoted",
+          "is_vehicle_control": false
+        },
+        {
+          "candidate_name": "DMSO",
+          "target_gene": "SLC38A2",
+          "dose_um": 0.0,
+          "predicted_residual_z": 0.0,
+          "predicted_log2fc": 0.0,
+          "disposition": "below_threshold",
+          "is_vehicle_control": true
+        }
+      ]
+    }
+  ],
+  "scope_note": "Curated from a saved computational run. Dispositions describe the recorded software screen."
+}

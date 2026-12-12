@@ -1,0 +1,903 @@
+{
+  "schema_version": "mcos.prior_art_sweep.v1",
+  "sweep_date": "2026-12-06",
+  "started_utc": "2026-12-06T22:16:03.443466+00:00",
+  "completed_utc": "2026-12-06T22:25:05.650722+00:00",
+  "sources": [
+    "NCBI PubMed E-utilities (esearch.fcgi, [Title/Abstract])",
+    "EMBL-EBI Europe PMC REST API (TITLE_ABS and full-text)"
+  ],
+  "methodology_note": "Distinguishes direct Title/Abstract evidence (PubMed [Title/Abstract] & Europe PMC TITLE_ABS) from broad full-text co-mentions (Europe PMC full-text, which often capture unrelated review tables, sepsis co-mentions, or anti-emetic standard-of-care usage). Zero hits indicates no indexed prior art under these query strings as of 2026-12-06 \u2014 not a patent legal freedom-to-operate opinion.",
+  "total_queries": 26,
+  "results": [
+    {
+      "drug": "Vaborbactam",
+      "target_or_indication": "FNDC3B",
+      "query_fulltext_epmc": "\"Vaborbactam\" AND (\"FNDC3B\" OR \"FAD104\")",
+      "query_tiab_epmc": "TITLE_ABS:\"Vaborbactam\" AND (TITLE_ABS:\"FNDC3B\" OR TITLE_ABS:\"FAD104\")",
+      "query_tiab_pubmed": "\"Vaborbactam\"[Title/Abstract] AND (\"FNDC3B\"[Title/Abstract] OR \"FAD104\"[Title/Abstract])",
+      "pubmed_tiab_hits": 0,
+      "pubmed_tiab_pmids": [],
+      "epmc_tiab_hits": 0,
+      "epmc_tiab_top_citations": [],
+      "epmc_fulltext_hits": 0,
+      "epmc_fulltext_top_citations": [],
+      "pubmed_search_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22Vaborbactam%22%5BTitle%2FAbstract%5D+AND+%28%22FNDC3B%22%5BTitle%2FAbstract%5D+OR+%22FAD104%22%5BTitle%2FAbstract%5D%29",
+      "epmc_search_url": "https://europepmc.org/search?query=%22Vaborbactam%22+AND+%28%22FNDC3B%22+OR+%22FAD104%22%29"
+    },
+    {
+      "drug": "Vaborbactam",
+      "target_or_indication": "SERPINE1",
+      "query_fulltext_epmc": "\"Vaborbactam\" AND (\"SERPINE1\" OR \"PAI-1\")",
+      "query_tiab_epmc": "TITLE_ABS:\"Vaborbactam\" AND (TITLE_ABS:\"SERPINE1\" OR TITLE_ABS:\"PAI-1\")",
+      "query_tiab_pubmed": "\"Vaborbactam\"[Title/Abstract] AND (\"SERPINE1\"[Title/Abstract] OR \"PAI-1\"[Title/Abstract])",
+      "pubmed_tiab_hits": 0,
+      "pubmed_tiab_pmids": [],
+      "epmc_tiab_hits": 0,
+      "epmc_tiab_top_citations": [],
+      "epmc_fulltext_hits": 7,
+      "epmc_fulltext_top_citations": [
+        {
+          "pmid": "35744757",
+          "pmcid": "PMC9228545",
+          "doi": "10.3390/microorganisms10061239",
+          "pubYear": "2022",
+          "journalTitle": "Microorganisms",
+          "title": "Targeting the Holy Triangle of Quorum Sensing, Biofilm Formation, and Antibiotic Resistance in Pathogenic Bacteria."
+        },
+        {
+          "pmid": "39361093",
+          "pmcid": "PMC11450122",
+          "doi": "10.1186/s40635-024-00658-z",
+          "pubYear": "2024",
+          "journalTitle": "Intensive Care Med Exp",
+          "title": "ESICM LIVES 2024. Barcelona, Spain. 5\u20139 October 2024."
+        },
+        {
+          "pmid": "39021744",
+          "pmcid": "PMC11254315",
+          "doi": "10.7759/cureus.64742",
+          "pubYear": "2024",
+          "journalTitle": "Cureus",
+          "title": "Raoultella ornithinolytica Urinary Tract Infection in a Patient With Triple-Negative Breast Cancer."
+        }
+      ],
+      "pubmed_search_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22Vaborbactam%22%5BTitle%2FAbstract%5D+AND+%28%22SERPINE1%22%5BTitle%2FAbstract%5D+OR+%22PAI-1%22%5BTitle%2FAbstract%5D%29",
+      "epmc_search_url": "https://europepmc.org/search?query=%22Vaborbactam%22+AND+%28%22SERPINE1%22+OR+%22PAI-1%22%29"
+    },
+    {
+      "drug": "Vaborbactam",
+      "target_or_indication": "RICTOR",
+      "query_fulltext_epmc": "\"Vaborbactam\" AND \"RICTOR\"",
+      "query_tiab_epmc": "TITLE_ABS:\"Vaborbactam\" AND (TITLE_ABS:\"RICTOR\")",
+      "query_tiab_pubmed": "\"Vaborbactam\"[Title/Abstract] AND (\"RICTOR\"[Title/Abstract])",
+      "pubmed_tiab_hits": 0,
+      "pubmed_tiab_pmids": [],
+      "epmc_tiab_hits": 0,
+      "epmc_tiab_top_citations": [],
+      "epmc_fulltext_hits": 0,
+      "epmc_fulltext_top_citations": [],
+      "pubmed_search_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22Vaborbactam%22%5BTitle%2FAbstract%5D+AND+%28%22RICTOR%22%5BTitle%2FAbstract%5D%29",
+      "epmc_search_url": "https://europepmc.org/search?query=%22Vaborbactam%22+AND+%22RICTOR%22"
+    },
+    {
+      "drug": "Vaborbactam",
+      "target_or_indication": "SOD2",
+      "query_fulltext_epmc": "\"Vaborbactam\" AND (\"SOD2\" OR \"MnSOD\")",
+      "query_tiab_epmc": "TITLE_ABS:\"Vaborbactam\" AND (TITLE_ABS:\"SOD2\" OR TITLE_ABS:\"MnSOD\")",
+      "query_tiab_pubmed": "\"Vaborbactam\"[Title/Abstract] AND (\"SOD2\"[Title/Abstract] OR \"MnSOD\"[Title/Abstract])",
+      "pubmed_tiab_hits": 0,
+      "pubmed_tiab_pmids": [],
+      "epmc_tiab_hits": 0,
+      "epmc_tiab_top_citations": [],
+      "epmc_fulltext_hits": 4,
+      "epmc_fulltext_top_citations": [
+        {
+          "pmid": "34043457",
+          "pmcid": "PMC8262804",
+          "doi": "10.1128/cmr.00030-19",
+          "pubYear": "2021",
+          "journalTitle": "Clin Microbiol Rev",
+          "title": "Advances in the Microbiology of Stenotrophomonas maltophilia."
+        },
+        {
+          "pmid": "41301633",
+          "pmcid": "PMC12649196",
+          "doi": "10.3390/antibiotics14111138",
+          "pubYear": "2025",
+          "journalTitle": "Antibiotics (Basel)",
+          "title": "Anti-Infective-Associated AKI: A Narrative Review of the Epidemiology, Mechanisms, Risk Factors, Biomarkers, Clinical Course, Monitoring, Prevention, and Therapeutic Strategies."
+        },
+        {
+          "pmid": null,
+          "pmcid": "PMC12640885",
+          "doi": null,
+          "pubYear": "2025",
+          "journalTitle": "Intensive Care Med Exp",
+          "title": "ESICM LIVES 2025"
+        }
+      ],
+      "pubmed_search_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22Vaborbactam%22%5BTitle%2FAbstract%5D+AND+%28%22SOD2%22%5BTitle%2FAbstract%5D+OR+%22MnSOD%22%5BTitle%2FAbstract%5D%29",
+      "epmc_search_url": "https://europepmc.org/search?query=%22Vaborbactam%22+AND+%28%22SOD2%22+OR+%22MnSOD%22%29"
+    },
+    {
+      "drug": "Vaborbactam",
+      "target_or_indication": "Pancreatic_Cancer",
+      "query_fulltext_epmc": "\"Vaborbactam\" AND (\"pancreatic cancer\" OR \"PDAC\" OR \"PANC-1\")",
+      "query_tiab_epmc": "TITLE_ABS:\"Vaborbactam\" AND (TITLE_ABS:\"pancreatic cancer\" OR TITLE_ABS:\"PDAC\" OR TITLE_ABS:\"PANC-1\")",
+      "query_tiab_pubmed": "\"Vaborbactam\"[Title/Abstract] AND (\"pancreatic cancer\"[Title/Abstract] OR \"PDAC\"[Title/Abstract] OR \"PANC-1\"[Title/Abstract])",
+      "pubmed_tiab_hits": 0,
+      "pubmed_tiab_pmids": [],
+      "epmc_tiab_hits": 0,
+      "epmc_tiab_top_citations": [],
+      "epmc_fulltext_hits": 17,
+      "epmc_fulltext_top_citations": [
+        {
+          "pmid": "33492641",
+          "pmcid": "PMC7954928",
+          "doi": "10.1007/s40121-020-00395-2",
+          "pubYear": "2021",
+          "journalTitle": "Infect Dis Ther",
+          "title": "Continuous Evolution: Perspective on the Epidemiology of Carbapenemase Resistance Among Enterobacterales and Other Gram-Negative Bacteria."
+        },
+        {
+          "pmid": "37242447",
+          "pmcid": "PMC10220821",
+          "doi": "10.3390/ph16050663",
+          "pubYear": "2023",
+          "journalTitle": "Pharmaceuticals (Basel)",
+          "title": "Recent Advances in Covalent Drug Discovery."
+        },
+        {
+          "pmid": "33363047",
+          "pmcid": "PMC7759150",
+          "doi": "10.3389/fcimb.2020.561741",
+          "pubYear": "2020",
+          "journalTitle": "Front Cell Infect Microbiol",
+          "title": "Biofilm Production by Carbapenem-Resistant <i>Klebsiella pneumoniae</i> Significantly Increases the Risk of Death in Oncological Patients."
+        }
+      ],
+      "pubmed_search_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22Vaborbactam%22%5BTitle%2FAbstract%5D+AND+%28%22pancreatic+cancer%22%5BTitle%2FAbstract%5D+OR+%22PDAC%22%5BTitle%2FAbstract%5D+OR+%22PANC-1%22%5BTitle%2FAbstract%5D%29",
+      "epmc_search_url": "https://europepmc.org/search?query=%22Vaborbactam%22+AND+%28%22pancreatic+cancer%22+OR+%22PDAC%22+OR+%22PANC-1%22%29"
+    },
+    {
+      "drug": "Vaborbactam",
+      "target_or_indication": "Lung_Cancer",
+      "query_fulltext_epmc": "\"Vaborbactam\" AND (\"lung cancer\" OR \"NSCLC\" OR \"A549\" OR \"lung adenocarcinoma\")",
+      "query_tiab_epmc": "TITLE_ABS:\"Vaborbactam\" AND (TITLE_ABS:\"lung cancer\" OR TITLE_ABS:\"NSCLC\" OR TITLE_ABS:\"A549\" OR TITLE_ABS:\"lung adenocarcinoma\")",
+      "query_tiab_pubmed": "\"Vaborbactam\"[Title/Abstract] AND (\"lung cancer\"[Title/Abstract] OR \"NSCLC\"[Title/Abstract] OR \"A549\"[Title/Abstract] OR \"lung adenocarcinoma\"[Title/Abstract])",
+      "pubmed_tiab_hits": 1,
+      "pubmed_tiab_pmids": [
+        "34992394"
+      ],
+      "epmc_tiab_hits": 1,
+      "epmc_tiab_top_citations": [
+        {
+          "pmid": "34992394",
+          "pmcid": "PMC8715797",
+          "doi": "10.2147/idr.s338827",
+          "pubYear": "2021",
+          "journalTitle": "Infect Drug Resist",
+          "title": "New \u03b2-Lactam Antibiotics and Ceragenins - A Study to Assess Their Potential in Treatment of Infections Caused by Multidrug-Resistant Strains of <i>Pseudomonas aeruginosa</i>."
+        }
+      ],
+      "epmc_fulltext_hits": 66,
+      "epmc_fulltext_top_citations": [
+        {
+          "pmid": "36008483",
+          "pmcid": "PMC9403961",
+          "doi": "10.1038/s41573-022-00542-z",
+          "pubYear": "2022",
+          "journalTitle": "Nat Rev Drug Discov",
+          "title": "Advances in covalent drug discovery."
+        },
+        {
+          "pmid": "32561442",
+          "pmcid": "PMC7297164",
+          "doi": "10.1016/j.chest.2020.05.598",
+          "pubYear": "2020",
+          "journalTitle": "Chest",
+          "title": "Treatment of Community-Acquired Pneumonia in Immunocompromised Adults: A Consensus Statement Regarding Initial Strategies."
+        },
+        {
+          "pmid": "34043457",
+          "pmcid": "PMC8262804",
+          "doi": "10.1128/cmr.00030-19",
+          "pubYear": "2021",
+          "journalTitle": "Clin Microbiol Rev",
+          "title": "Advances in the Microbiology of Stenotrophomonas maltophilia."
+        }
+      ],
+      "pubmed_search_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22Vaborbactam%22%5BTitle%2FAbstract%5D+AND+%28%22lung+cancer%22%5BTitle%2FAbstract%5D+OR+%22NSCLC%22%5BTitle%2FAbstract%5D+OR+%22A549%22%5BTitle%2FAbstract%5D+OR+%22lung+adenocarcinoma%22%5BTitle%2FAbstract%5D%29",
+      "epmc_search_url": "https://europepmc.org/search?query=%22Vaborbactam%22+AND+%28%22lung+cancer%22+OR+%22NSCLC%22+OR+%22A549%22+OR+%22lung+adenocarcinoma%22%29"
+    },
+    {
+      "drug": "Ondansetron",
+      "target_or_indication": "PDE4D",
+      "query_fulltext_epmc": "\"Ondansetron\" AND \"PDE4D\"",
+      "query_tiab_epmc": "TITLE_ABS:\"Ondansetron\" AND (TITLE_ABS:\"PDE4D\")",
+      "query_tiab_pubmed": "\"Ondansetron\"[Title/Abstract] AND (\"PDE4D\"[Title/Abstract])",
+      "pubmed_tiab_hits": 0,
+      "pubmed_tiab_pmids": [],
+      "epmc_tiab_hits": 0,
+      "epmc_tiab_top_citations": [],
+      "epmc_fulltext_hits": 18,
+      "epmc_fulltext_top_citations": [
+        {
+          "pmid": "18660825",
+          "pmcid": "PMC2567892",
+          "doi": "10.1038/bjp.2008.307",
+          "pubYear": "2008",
+          "journalTitle": "Br J Pharmacol",
+          "title": "PDE4 inhibitors: current status."
+        },
+        {
+          "pmid": "34948113",
+          "pmcid": "PMC8704264",
+          "doi": "10.3390/ijms222413302",
+          "pubYear": "2021",
+          "journalTitle": "Int J Mol Sci",
+          "title": "Genophenotypic Factors and Pharmacogenomics in Adverse Drug Reactions."
+        },
+        {
+          "pmid": "21315756",
+          "pmcid": "PMC3113643",
+          "doi": "10.1016/j.pbb.2011.02.002",
+          "pubYear": "2011",
+          "journalTitle": "Pharmacol Biochem Behav",
+          "title": "Alzheimer's disease and age-related memory decline (preclinical)."
+        }
+      ],
+      "pubmed_search_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22Ondansetron%22%5BTitle%2FAbstract%5D+AND+%28%22PDE4D%22%5BTitle%2FAbstract%5D%29",
+      "epmc_search_url": "https://europepmc.org/search?query=%22Ondansetron%22+AND+%22PDE4D%22"
+    },
+    {
+      "drug": "Ondansetron",
+      "target_or_indication": "KYNU",
+      "query_fulltext_epmc": "\"Ondansetron\" AND (\"KYNU\" OR \"kynureninase\")",
+      "query_tiab_epmc": "TITLE_ABS:\"Ondansetron\" AND (TITLE_ABS:\"KYNU\" OR TITLE_ABS:\"kynureninase\")",
+      "query_tiab_pubmed": "\"Ondansetron\"[Title/Abstract] AND (\"KYNU\"[Title/Abstract] OR \"kynureninase\"[Title/Abstract])",
+      "pubmed_tiab_hits": 0,
+      "pubmed_tiab_pmids": [],
+      "epmc_tiab_hits": 0,
+      "epmc_tiab_top_citations": [],
+      "epmc_fulltext_hits": 2,
+      "epmc_fulltext_top_citations": [
+        {
+          "pmid": "34473368",
+          "pmcid": "PMC9292703",
+          "doi": "10.1096/fj.202100702r",
+          "pubYear": "2021",
+          "journalTitle": "FASEB J",
+          "title": "Tryptophan-derived serotonin-kynurenine balance in immune activation and intestinal inflammation."
+        },
+        {
+          "pmid": null,
+          "pmcid": "PMC7172550",
+          "doi": null,
+          "pubYear": "1998",
+          "journalTitle": "Adv Pharmacol",
+          "title": "Subject Index"
+        }
+      ],
+      "pubmed_search_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22Ondansetron%22%5BTitle%2FAbstract%5D+AND+%28%22KYNU%22%5BTitle%2FAbstract%5D+OR+%22kynureninase%22%5BTitle%2FAbstract%5D%29",
+      "epmc_search_url": "https://europepmc.org/search?query=%22Ondansetron%22+AND+%28%22KYNU%22+OR+%22kynureninase%22%29"
+    },
+    {
+      "drug": "Ondansetron",
+      "target_or_indication": "IGFBP4",
+      "query_fulltext_epmc": "\"Ondansetron\" AND \"IGFBP4\"",
+      "query_tiab_epmc": "TITLE_ABS:\"Ondansetron\" AND (TITLE_ABS:\"IGFBP4\")",
+      "query_tiab_pubmed": "\"Ondansetron\"[Title/Abstract] AND (\"IGFBP4\"[Title/Abstract])",
+      "pubmed_tiab_hits": 0,
+      "pubmed_tiab_pmids": [],
+      "epmc_tiab_hits": 0,
+      "epmc_tiab_top_citations": [],
+      "epmc_fulltext_hits": 6,
+      "epmc_fulltext_top_citations": [
+        {
+          "pmid": "38005253",
+          "pmcid": "PMC10673607",
+          "doi": "10.3390/molecules28227532",
+          "pubYear": "2023",
+          "journalTitle": "Molecules",
+          "title": "Study Models of Drug-Drug Interactions Involving P-Glycoprotein: The Potential Benefit of P-Glycoprotein Modulation at the Kidney and Intestinal Levels."
+        },
+        {
+          "pmid": "30240102",
+          "pmcid": "PMC7167781",
+          "doi": "10.1002/pbc.27455",
+          "pubYear": "2018",
+          "journalTitle": "Pediatr Blood Cancer",
+          "title": "Abstracts from the 50th Congress of the International Society of Paediatric Oncology (SIOP) Kyoto, Japan November 16-19, 2018."
+        },
+        {
+          "pmid": "16374922",
+          "pmcid": "PMC7104560",
+          "doi": null,
+          "pubYear": "2005",
+          "journalTitle": "Breast Cancer Res Treat",
+          "title": "Abstracts of the 28th Annual San Antonio Breast Cancer Symposium, December 8-11, 2005, San Antonio, Texas, USA."
+        }
+      ],
+      "pubmed_search_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22Ondansetron%22%5BTitle%2FAbstract%5D+AND+%28%22IGFBP4%22%5BTitle%2FAbstract%5D%29",
+      "epmc_search_url": "https://europepmc.org/search?query=%22Ondansetron%22+AND+%22IGFBP4%22"
+    },
+    {
+      "drug": "Ondansetron",
+      "target_or_indication": "FTH1",
+      "query_fulltext_epmc": "\"Ondansetron\" AND (\"FTH1\" OR \"ferritin heavy chain\")",
+      "query_tiab_epmc": "TITLE_ABS:\"Ondansetron\" AND (TITLE_ABS:\"FTH1\" OR TITLE_ABS:\"ferritin heavy chain\")",
+      "query_tiab_pubmed": "\"Ondansetron\"[Title/Abstract] AND (\"FTH1\"[Title/Abstract] OR \"ferritin heavy chain\"[Title/Abstract])",
+      "pubmed_tiab_hits": 0,
+      "pubmed_tiab_pmids": [],
+      "epmc_tiab_hits": 0,
+      "epmc_tiab_top_citations": [],
+      "epmc_fulltext_hits": 11,
+      "epmc_fulltext_top_citations": [
+        {
+          "pmid": "35889325",
+          "pmcid": "PMC9324774",
+          "doi": "10.3390/molecules27144452",
+          "pubYear": "2022",
+          "journalTitle": "Molecules",
+          "title": "The Therapeutic Potential of Carnosine as an Antidote against Drug-Induced Cardiotoxicity and Neurotoxicity: Focus on Nrf2 Pathway."
+        },
+        {
+          "pmid": "32213001",
+          "pmcid": "PMC8454868",
+          "doi": "10.1177/2050640619854671",
+          "pubYear": "2019",
+          "journalTitle": "United European Gastroenterol J",
+          "title": "UEG Week 2019 Poster Presentations."
+        },
+        {
+          "pmid": "23949610",
+          "pmcid": "PMC7096058",
+          "doi": "10.1007/s00125-013-3012-z",
+          "pubYear": "2013",
+          "journalTitle": "Diabetologia",
+          "title": "Abstracts of the 49th EASD (European Association for the Study of Diabetes) Annual Meeting. September 23-27, 2013. Barcelona, Spain."
+        }
+      ],
+      "pubmed_search_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22Ondansetron%22%5BTitle%2FAbstract%5D+AND+%28%22FTH1%22%5BTitle%2FAbstract%5D+OR+%22ferritin+heavy+chain%22%5BTitle%2FAbstract%5D%29",
+      "epmc_search_url": "https://europepmc.org/search?query=%22Ondansetron%22+AND+%28%22FTH1%22+OR+%22ferritin+heavy+chain%22%29"
+    },
+    {
+      "drug": "Ondansetron",
+      "target_or_indication": "Pancreatic_Cancer",
+      "query_fulltext_epmc": "\"Ondansetron\" AND (\"pancreatic cancer\" OR \"PDAC\" OR \"PANC-1\")",
+      "query_tiab_epmc": "TITLE_ABS:\"Ondansetron\" AND (TITLE_ABS:\"pancreatic cancer\" OR TITLE_ABS:\"PDAC\" OR TITLE_ABS:\"PANC-1\")",
+      "query_tiab_pubmed": "\"Ondansetron\"[Title/Abstract] AND (\"pancreatic cancer\"[Title/Abstract] OR \"PDAC\"[Title/Abstract] OR \"PANC-1\"[Title/Abstract])",
+      "pubmed_tiab_hits": 3,
+      "pubmed_tiab_pmids": [
+        "34017487",
+        "33209522",
+        "12590317"
+      ],
+      "epmc_tiab_hits": 3,
+      "epmc_tiab_top_citations": [
+        {
+          "pmid": "12590317",
+          "pmcid": null,
+          "doi": "10.1007/s00066-003-1036-x",
+          "pubYear": "2003",
+          "journalTitle": "Strahlenther Onkol",
+          "title": "[Radiochemotherapy with gemcitabine and cisplatin in pancreatic cancer -- feasible and effective]."
+        },
+        {
+          "pmid": "34017487",
+          "pmcid": "PMC8129296",
+          "doi": null,
+          "pubYear": "2021",
+          "journalTitle": "Am J Transl Res",
+          "title": "Prevention and treatment of digestive tract issues induced by postoperative adjuvant chemotherapy for pancreatic cancer using Terra Flava Usta."
+        },
+        {
+          "pmid": "33209522",
+          "pmcid": "PMC7667610",
+          "doi": "10.7759/cureus.10963",
+          "pubYear": "2020",
+          "journalTitle": "Cureus",
+          "title": "A Rare Complication of Ileus Following Endoscopic Ultrasound-Guided Celiac Plexus Neurolysis: A Case Report."
+        }
+      ],
+      "epmc_fulltext_hits": 404,
+      "epmc_fulltext_top_citations": [
+        {
+          "pmid": "36327391",
+          "pmcid": "PMC9639433",
+          "doi": "10.15585/mmwr.rr7103a1",
+          "pubYear": "2022",
+          "journalTitle": "MMWR Recomm Rep",
+          "title": "CDC Clinical Practice Guideline for Prescribing Opioids for Pain - United States, 2022."
+        },
+        {
+          "pmid": "26776487",
+          "pmcid": "PMC4775468",
+          "doi": "10.1039/c5cs00798d",
+          "pubYear": "2016",
+          "journalTitle": "Chem Soc Rev",
+          "title": "Smart micro/nanoparticles in stimulus-responsive drug/gene delivery systems."
+        },
+        {
+          "pmid": "24423978",
+          "pmcid": "PMC3963263",
+          "doi": "10.1210/er.2013-1029",
+          "pubYear": "2014",
+          "journalTitle": "Endocr Rev",
+          "title": "Adrenocortical carcinoma."
+        }
+      ],
+      "pubmed_search_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22Ondansetron%22%5BTitle%2FAbstract%5D+AND+%28%22pancreatic+cancer%22%5BTitle%2FAbstract%5D+OR+%22PDAC%22%5BTitle%2FAbstract%5D+OR+%22PANC-1%22%5BTitle%2FAbstract%5D%29",
+      "epmc_search_url": "https://europepmc.org/search?query=%22Ondansetron%22+AND+%28%22pancreatic+cancer%22+OR+%22PDAC%22+OR+%22PANC-1%22%29"
+    },
+    {
+      "drug": "Pentazocine",
+      "target_or_indication": "KYNU",
+      "query_fulltext_epmc": "\"Pentazocine\" AND (\"KYNU\" OR \"kynureninase\")",
+      "query_tiab_epmc": "TITLE_ABS:\"Pentazocine\" AND (TITLE_ABS:\"KYNU\" OR TITLE_ABS:\"kynureninase\")",
+      "query_tiab_pubmed": "\"Pentazocine\"[Title/Abstract] AND (\"KYNU\"[Title/Abstract] OR \"kynureninase\"[Title/Abstract])",
+      "pubmed_tiab_hits": 0,
+      "pubmed_tiab_pmids": [],
+      "epmc_tiab_hits": 0,
+      "epmc_tiab_top_citations": [],
+      "epmc_fulltext_hits": 1,
+      "epmc_fulltext_top_citations": [
+        {
+          "pmid": null,
+          "pmcid": "PMC7672678",
+          "doi": null,
+          "pubYear": "2017",
+          "journalTitle": "United European Gastroenterol J",
+          "title": "UEG Week 2017 Poster Presentations"
+        }
+      ],
+      "pubmed_search_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22Pentazocine%22%5BTitle%2FAbstract%5D+AND+%28%22KYNU%22%5BTitle%2FAbstract%5D+OR+%22kynureninase%22%5BTitle%2FAbstract%5D%29",
+      "epmc_search_url": "https://europepmc.org/search?query=%22Pentazocine%22+AND+%28%22KYNU%22+OR+%22kynureninase%22%29"
+    },
+    {
+      "drug": "Pentazocine",
+      "target_or_indication": "IGFBP4",
+      "query_fulltext_epmc": "\"Pentazocine\" AND \"IGFBP4\"",
+      "query_tiab_epmc": "TITLE_ABS:\"Pentazocine\" AND (TITLE_ABS:\"IGFBP4\")",
+      "query_tiab_pubmed": "\"Pentazocine\"[Title/Abstract] AND (\"IGFBP4\"[Title/Abstract])",
+      "pubmed_tiab_hits": 0,
+      "pubmed_tiab_pmids": [],
+      "epmc_tiab_hits": 0,
+      "epmc_tiab_top_citations": [],
+      "epmc_fulltext_hits": 2,
+      "epmc_fulltext_top_citations": [
+        {
+          "pmid": "38005253",
+          "pmcid": "PMC10673607",
+          "doi": "10.3390/molecules28227532",
+          "pubYear": "2023",
+          "journalTitle": "Molecules",
+          "title": "Study Models of Drug-Drug Interactions Involving P-Glycoprotein: The Potential Benefit of P-Glycoprotein Modulation at the Kidney and Intestinal Levels."
+        },
+        {
+          "pmid": null,
+          "pmcid": "PMC7672678",
+          "doi": null,
+          "pubYear": "2017",
+          "journalTitle": "United European Gastroenterol J",
+          "title": "UEG Week 2017 Poster Presentations"
+        }
+      ],
+      "pubmed_search_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22Pentazocine%22%5BTitle%2FAbstract%5D+AND+%28%22IGFBP4%22%5BTitle%2FAbstract%5D%29",
+      "epmc_search_url": "https://europepmc.org/search?query=%22Pentazocine%22+AND+%22IGFBP4%22"
+    },
+    {
+      "drug": "Pentazocine",
+      "target_or_indication": "SCD",
+      "query_fulltext_epmc": "\"Pentazocine\" AND (\"SCD\" OR \"SCD1\" OR \"stearoyl-CoA desaturase\")",
+      "query_tiab_epmc": "TITLE_ABS:\"Pentazocine\" AND (TITLE_ABS:\"SCD\" OR TITLE_ABS:\"SCD1\" OR TITLE_ABS:\"stearoyl-CoA desaturase\")",
+      "query_tiab_pubmed": "\"Pentazocine\"[Title/Abstract] AND (\"SCD\"[Title/Abstract] OR \"SCD1\"[Title/Abstract] OR \"stearoyl-CoA desaturase\"[Title/Abstract])",
+      "pubmed_tiab_hits": 5,
+      "pubmed_tiab_pmids": [
+        "42331679",
+        "42032171",
+        "38562381"
+      ],
+      "epmc_tiab_hits": 5,
+      "epmc_tiab_top_citations": [
+        {
+          "pmid": "12510384",
+          "pmcid": null,
+          "doi": "10.1248/yakushi.122.1037",
+          "pubYear": "2002",
+          "journalTitle": "Yakugaku Zasshi",
+          "title": "[Biopharmaceutical studies on molecular mechanisms of membrane transport]."
+        },
+        {
+          "pmid": "31934231",
+          "pmcid": "PMC6945663",
+          "doi": "10.11604/pamj.2019.34.88.17257",
+          "pubYear": "2019",
+          "journalTitle": "Pan Afr Med J",
+          "title": "Clinical and socio-demographic determinants of pentazocine misuse among patients with sickle cell disease, Benin City, Nigeria: a case-control study."
+        },
+        {
+          "pmid": "38562381",
+          "pmcid": "PMC10980324",
+          "doi": "10.4103/jwas.jwas_90_23",
+          "pubYear": "2024",
+          "journalTitle": "J West Afr Coll Surg",
+          "title": "Tissue Necrosis: A Burden of Pentazocine Abuse in South East Nigeria."
+        }
+      ],
+      "epmc_fulltext_hits": 67,
+      "epmc_fulltext_top_citations": [
+        {
+          "pmid": "37709773",
+          "pmcid": "PMC10502142",
+          "doi": "10.1038/s41392-023-01570-w",
+          "pubYear": "2023",
+          "journalTitle": "Signal Transduct Target Ther",
+          "title": "Endoplasmic reticulum stress: molecular mechanism and therapeutic targets."
+        },
+        {
+          "pmid": "18574361",
+          "pmcid": "PMC3286630",
+          "doi": "10.1097/ajp.0b013e318169d03b",
+          "pubYear": "2008",
+          "journalTitle": "Clin J Pain",
+          "title": "De facto long-term opioid therapy for noncancer pain."
+        },
+        {
+          "pmid": "19718704",
+          "pmcid": "PMC3280087",
+          "doi": "10.1002/pds.1833",
+          "pubYear": "2009",
+          "journalTitle": "Pharmacoepidemiol Drug Saf",
+          "title": "Trends in long-term opioid therapy for chronic non-cancer pain."
+        }
+      ],
+      "pubmed_search_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22Pentazocine%22%5BTitle%2FAbstract%5D+AND+%28%22SCD%22%5BTitle%2FAbstract%5D+OR+%22SCD1%22%5BTitle%2FAbstract%5D+OR+%22stearoyl-CoA+desaturase%22%5BTitle%2FAbstract%5D%29",
+      "epmc_search_url": "https://europepmc.org/search?query=%22Pentazocine%22+AND+%28%22SCD%22+OR+%22SCD1%22+OR+%22stearoyl-CoA+desaturase%22%29"
+    },
+    {
+      "drug": "Pentazocine",
+      "target_or_indication": "FTH1",
+      "query_fulltext_epmc": "\"Pentazocine\" AND (\"FTH1\" OR \"ferritin heavy chain\")",
+      "query_tiab_epmc": "TITLE_ABS:\"Pentazocine\" AND (TITLE_ABS:\"FTH1\" OR TITLE_ABS:\"ferritin heavy chain\")",
+      "query_tiab_pubmed": "\"Pentazocine\"[Title/Abstract] AND (\"FTH1\"[Title/Abstract] OR \"ferritin heavy chain\"[Title/Abstract])",
+      "pubmed_tiab_hits": 0,
+      "pubmed_tiab_pmids": [],
+      "epmc_tiab_hits": 0,
+      "epmc_tiab_top_citations": [],
+      "epmc_fulltext_hits": 2,
+      "epmc_fulltext_top_citations": [
+        {
+          "pmid": "28820649",
+          "pmcid": "PMC5963639",
+          "doi": "10.1089/jop.2017.0041",
+          "pubYear": "2018",
+          "journalTitle": "J Ocul Pharmacol Ther",
+          "title": "Targets of Neuroprotection in Glaucoma."
+        },
+        {
+          "pmid": "31754958",
+          "pmcid": "PMC7223946",
+          "doi": "10.1007/s12072-019-10000-5",
+          "pubYear": "2020",
+          "journalTitle": "Hepatol Int",
+          "title": "Change in antibiotic regimen for emerging multidrug resistance in nosocomial ascitic fluid infection."
+        }
+      ],
+      "pubmed_search_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22Pentazocine%22%5BTitle%2FAbstract%5D+AND+%28%22FTH1%22%5BTitle%2FAbstract%5D+OR+%22ferritin+heavy+chain%22%5BTitle%2FAbstract%5D%29",
+      "epmc_search_url": "https://europepmc.org/search?query=%22Pentazocine%22+AND+%28%22FTH1%22+OR+%22ferritin+heavy+chain%22%29"
+    },
+    {
+      "drug": "Cephalothin",
+      "target_or_indication": "RICTOR",
+      "query_fulltext_epmc": "\"Cephalothin\" AND \"RICTOR\"",
+      "query_tiab_epmc": "TITLE_ABS:\"Cephalothin\" AND (TITLE_ABS:\"RICTOR\")",
+      "query_tiab_pubmed": "\"Cephalothin\"[Title/Abstract] AND (\"RICTOR\"[Title/Abstract])",
+      "pubmed_tiab_hits": 0,
+      "pubmed_tiab_pmids": [],
+      "epmc_tiab_hits": 0,
+      "epmc_tiab_top_citations": [],
+      "epmc_fulltext_hits": 1,
+      "epmc_fulltext_top_citations": [
+        {
+          "pmid": null,
+          "pmcid": "PMC7163973",
+          "doi": null,
+          "pubYear": "2012",
+          "journalTitle": "FEBS J",
+          "title": "Poster Presentations"
+        }
+      ],
+      "pubmed_search_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22Cephalothin%22%5BTitle%2FAbstract%5D+AND+%28%22RICTOR%22%5BTitle%2FAbstract%5D%29",
+      "epmc_search_url": "https://europepmc.org/search?query=%22Cephalothin%22+AND+%22RICTOR%22"
+    },
+    {
+      "drug": "Cephalothin",
+      "target_or_indication": "FTH1",
+      "query_fulltext_epmc": "\"Cephalothin\" AND (\"FTH1\" OR \"ferritin heavy chain\")",
+      "query_tiab_epmc": "TITLE_ABS:\"Cephalothin\" AND (TITLE_ABS:\"FTH1\" OR TITLE_ABS:\"ferritin heavy chain\")",
+      "query_tiab_pubmed": "\"Cephalothin\"[Title/Abstract] AND (\"FTH1\"[Title/Abstract] OR \"ferritin heavy chain\"[Title/Abstract])",
+      "pubmed_tiab_hits": 0,
+      "pubmed_tiab_pmids": [],
+      "epmc_tiab_hits": 0,
+      "epmc_tiab_top_citations": [],
+      "epmc_fulltext_hits": 1,
+      "epmc_fulltext_top_citations": [
+        {
+          "pmid": null,
+          "pmcid": "PMC7163973",
+          "doi": null,
+          "pubYear": "2012",
+          "journalTitle": "FEBS J",
+          "title": "Poster Presentations"
+        }
+      ],
+      "pubmed_search_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22Cephalothin%22%5BTitle%2FAbstract%5D+AND+%28%22FTH1%22%5BTitle%2FAbstract%5D+OR+%22ferritin+heavy+chain%22%5BTitle%2FAbstract%5D%29",
+      "epmc_search_url": "https://europepmc.org/search?query=%22Cephalothin%22+AND+%28%22FTH1%22+OR+%22ferritin+heavy+chain%22%29"
+    },
+    {
+      "drug": "Cephalothin",
+      "target_or_indication": "IGFBP4",
+      "query_fulltext_epmc": "\"Cephalothin\" AND \"IGFBP4\"",
+      "query_tiab_epmc": "TITLE_ABS:\"Cephalothin\" AND (TITLE_ABS:\"IGFBP4\")",
+      "query_tiab_pubmed": "\"Cephalothin\"[Title/Abstract] AND (\"IGFBP4\"[Title/Abstract])",
+      "pubmed_tiab_hits": 0,
+      "pubmed_tiab_pmids": [],
+      "epmc_tiab_hits": 0,
+      "epmc_tiab_top_citations": [],
+      "epmc_fulltext_hits": 0,
+      "epmc_fulltext_top_citations": [],
+      "pubmed_search_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22Cephalothin%22%5BTitle%2FAbstract%5D+AND+%28%22IGFBP4%22%5BTitle%2FAbstract%5D%29",
+      "epmc_search_url": "https://europepmc.org/search?query=%22Cephalothin%22+AND+%22IGFBP4%22"
+    },
+    {
+      "drug": "Sorivudine",
+      "target_or_indication": "FTH1",
+      "query_fulltext_epmc": "\"Sorivudine\" AND (\"FTH1\" OR \"ferritin heavy chain\")",
+      "query_tiab_epmc": "TITLE_ABS:\"Sorivudine\" AND (TITLE_ABS:\"FTH1\" OR TITLE_ABS:\"ferritin heavy chain\")",
+      "query_tiab_pubmed": "\"Sorivudine\"[Title/Abstract] AND (\"FTH1\"[Title/Abstract] OR \"ferritin heavy chain\"[Title/Abstract])",
+      "pubmed_tiab_hits": 0,
+      "pubmed_tiab_pmids": [],
+      "epmc_tiab_hits": 0,
+      "epmc_tiab_top_citations": [],
+      "epmc_fulltext_hits": 0,
+      "epmc_fulltext_top_citations": [],
+      "pubmed_search_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22Sorivudine%22%5BTitle%2FAbstract%5D+AND+%28%22FTH1%22%5BTitle%2FAbstract%5D+OR+%22ferritin+heavy+chain%22%5BTitle%2FAbstract%5D%29",
+      "epmc_search_url": "https://europepmc.org/search?query=%22Sorivudine%22+AND+%28%22FTH1%22+OR+%22ferritin+heavy+chain%22%29"
+    },
+    {
+      "drug": "Sorivudine",
+      "target_or_indication": "SOD2",
+      "query_fulltext_epmc": "\"Sorivudine\" AND (\"SOD2\" OR \"MnSOD\")",
+      "query_tiab_epmc": "TITLE_ABS:\"Sorivudine\" AND (TITLE_ABS:\"SOD2\" OR TITLE_ABS:\"MnSOD\")",
+      "query_tiab_pubmed": "\"Sorivudine\"[Title/Abstract] AND (\"SOD2\"[Title/Abstract] OR \"MnSOD\"[Title/Abstract])",
+      "pubmed_tiab_hits": 0,
+      "pubmed_tiab_pmids": [],
+      "epmc_tiab_hits": 0,
+      "epmc_tiab_top_citations": [],
+      "epmc_fulltext_hits": 1,
+      "epmc_fulltext_top_citations": [
+        {
+          "pmid": "34065757",
+          "pmcid": "PMC8156779",
+          "doi": "10.3390/ph14050470",
+          "pubYear": "2021",
+          "journalTitle": "Pharmaceuticals (Basel)",
+          "title": "Statin as a Potential Chemotherapeutic Agent: Current Updates as a Monotherapy, Combination Therapy, and Treatment for Anti-Cancer Drug Resistance."
+        }
+      ],
+      "pubmed_search_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22Sorivudine%22%5BTitle%2FAbstract%5D+AND+%28%22SOD2%22%5BTitle%2FAbstract%5D+OR+%22MnSOD%22%5BTitle%2FAbstract%5D%29",
+      "epmc_search_url": "https://europepmc.org/search?query=%22Sorivudine%22+AND+%28%22SOD2%22+OR+%22MnSOD%22%29"
+    },
+    {
+      "drug": "Sorivudine",
+      "target_or_indication": "SCD",
+      "query_fulltext_epmc": "\"Sorivudine\" AND (\"SCD\" OR \"SCD1\" OR \"stearoyl-CoA desaturase\")",
+      "query_tiab_epmc": "TITLE_ABS:\"Sorivudine\" AND (TITLE_ABS:\"SCD\" OR TITLE_ABS:\"SCD1\" OR TITLE_ABS:\"stearoyl-CoA desaturase\")",
+      "query_tiab_pubmed": "\"Sorivudine\"[Title/Abstract] AND (\"SCD\"[Title/Abstract] OR \"SCD1\"[Title/Abstract] OR \"stearoyl-CoA desaturase\"[Title/Abstract])",
+      "pubmed_tiab_hits": 0,
+      "pubmed_tiab_pmids": [],
+      "epmc_tiab_hits": 0,
+      "epmc_tiab_top_citations": [],
+      "epmc_fulltext_hits": 1,
+      "epmc_fulltext_top_citations": [
+        {
+          "pmid": "34065757",
+          "pmcid": "PMC8156779",
+          "doi": "10.3390/ph14050470",
+          "pubYear": "2021",
+          "journalTitle": "Pharmaceuticals (Basel)",
+          "title": "Statin as a Potential Chemotherapeutic Agent: Current Updates as a Monotherapy, Combination Therapy, and Treatment for Anti-Cancer Drug Resistance."
+        }
+      ],
+      "pubmed_search_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22Sorivudine%22%5BTitle%2FAbstract%5D+AND+%28%22SCD%22%5BTitle%2FAbstract%5D+OR+%22SCD1%22%5BTitle%2FAbstract%5D+OR+%22stearoyl-CoA+desaturase%22%5BTitle%2FAbstract%5D%29",
+      "epmc_search_url": "https://europepmc.org/search?query=%22Sorivudine%22+AND+%28%22SCD%22+OR+%22SCD1%22+OR+%22stearoyl-CoA+desaturase%22%29"
+    },
+    {
+      "drug": "Praziquantel",
+      "target_or_indication": "FTH1",
+      "query_fulltext_epmc": "\"Praziquantel\" AND (\"FTH1\" OR \"ferritin heavy chain\")",
+      "query_tiab_epmc": "TITLE_ABS:\"Praziquantel\" AND (TITLE_ABS:\"FTH1\" OR TITLE_ABS:\"ferritin heavy chain\")",
+      "query_tiab_pubmed": "\"Praziquantel\"[Title/Abstract] AND (\"FTH1\"[Title/Abstract] OR \"ferritin heavy chain\"[Title/Abstract])",
+      "pubmed_tiab_hits": 0,
+      "pubmed_tiab_pmids": [],
+      "epmc_tiab_hits": 0,
+      "epmc_tiab_top_citations": [],
+      "epmc_fulltext_hits": 7,
+      "epmc_fulltext_top_citations": [
+        {
+          "pmid": "28783896",
+          "pmcid": "PMC5945254",
+          "doi": "10.5009/gnl17102",
+          "pubYear": "2018",
+          "journalTitle": "Gut Liver",
+          "title": "Liver Fluke-Associated Biliary Tract Cancer."
+        },
+        {
+          "pmid": "24401274",
+          "pmcid": "PMC3904611",
+          "doi": "10.1172/jci70090",
+          "pubYear": "2014",
+          "journalTitle": "J Clin Invest",
+          "title": "Neuronal ferritin heavy chain and drug abuse affect HIV-associated cognitive dysfunction."
+        },
+        {
+          "pmid": "32374726",
+          "pmcid": "PMC7263636",
+          "doi": "10.1371/journal.pntd.0007743",
+          "pubYear": "2020",
+          "journalTitle": "PLoS Negl Trop Dis",
+          "title": "Transcriptome of the parasitic flatworm Schistosoma mansoni during intra-mammalian development."
+        }
+      ],
+      "pubmed_search_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22Praziquantel%22%5BTitle%2FAbstract%5D+AND+%28%22FTH1%22%5BTitle%2FAbstract%5D+OR+%22ferritin+heavy+chain%22%5BTitle%2FAbstract%5D%29",
+      "epmc_search_url": "https://europepmc.org/search?query=%22Praziquantel%22+AND+%28%22FTH1%22+OR+%22ferritin+heavy+chain%22%29"
+    },
+    {
+      "drug": "Praziquantel",
+      "target_or_indication": "IGFBP4",
+      "query_fulltext_epmc": "\"Praziquantel\" AND \"IGFBP4\"",
+      "query_tiab_epmc": "TITLE_ABS:\"Praziquantel\" AND (TITLE_ABS:\"IGFBP4\")",
+      "query_tiab_pubmed": "\"Praziquantel\"[Title/Abstract] AND (\"IGFBP4\"[Title/Abstract])",
+      "pubmed_tiab_hits": 0,
+      "pubmed_tiab_pmids": [],
+      "epmc_tiab_hits": 0,
+      "epmc_tiab_top_citations": [],
+      "epmc_fulltext_hits": 1,
+      "epmc_fulltext_top_citations": [
+        {
+          "pmid": "30561866",
+          "pmcid": "PMC6298205",
+          "doi": "10.1111/cas.13904",
+          "pubYear": "2018",
+          "journalTitle": "Cancer Sci",
+          "title": "\"Abstracts of the 77th Annual Meeting of the Japanese Cancer Association; 2018 Sept 27-29; Osaka, Japan\" as Cancer Science, Supplement 2, Vol 109 (2018)."
+        }
+      ],
+      "pubmed_search_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22Praziquantel%22%5BTitle%2FAbstract%5D+AND+%28%22IGFBP4%22%5BTitle%2FAbstract%5D%29",
+      "epmc_search_url": "https://europepmc.org/search?query=%22Praziquantel%22+AND+%22IGFBP4%22"
+    },
+    {
+      "drug": "Pentazocine",
+      "target_or_indication": "SCD_disambiguated",
+      "query_fulltext_epmc": "\"Pentazocine\" AND (\"SCD1\" OR \"stearoyl-CoA desaturase\")",
+      "query_tiab_epmc": "TITLE_ABS:\"Pentazocine\" AND (TITLE_ABS:\"SCD1\" OR TITLE_ABS:\"stearoyl-CoA desaturase\")",
+      "query_tiab_pubmed": "\"Pentazocine\"[Title/Abstract] AND (\"SCD1\"[Title/Abstract] OR \"stearoyl-CoA desaturase\"[Title/Abstract])",
+      "pubmed_tiab_hits": 0,
+      "pubmed_tiab_pmids": [],
+      "epmc_tiab_hits": 0,
+      "epmc_tiab_top_citations": [],
+      "epmc_fulltext_hits": 7,
+      "epmc_fulltext_top_citations": [
+        {
+          "pmid": "37709773",
+          "pmcid": "PMC10502142",
+          "doi": "10.1038/s41392-023-01570-w",
+          "pubYear": "2023",
+          "journalTitle": "Signal Transduct Target Ther",
+          "title": "Endoplasmic reticulum stress: molecular mechanism and therapeutic targets."
+        },
+        {
+          "pmid": "3979758",
+          "pmcid": "PMC7111309",
+          "doi": null,
+          "pubYear": "1985",
+          "journalTitle": "Gastroenterology",
+          "title": "Abstracts of papers submitted to the American Gastroenterological Association. 86th annual meeting, May 11-17, 1985, New York."
+        },
+        {
+          "pmid": "31754958",
+          "pmcid": "PMC7223946",
+          "doi": "10.1007/s12072-019-10000-5",
+          "pubYear": "2020",
+          "journalTitle": "Hepatol Int",
+          "title": "Change in antibiotic regimen for emerging multidrug resistance in nosocomial ascitic fluid infection."
+        }
+      ],
+      "pubmed_search_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22Pentazocine%22%5BTitle%2FAbstract%5D+AND+%28%22SCD1%22%5BTitle%2FAbstract%5D+OR+%22stearoyl-CoA+desaturase%22%5BTitle%2FAbstract%5D%29",
+      "epmc_search_url": "https://europepmc.org/search?query=%22Pentazocine%22+AND+%28%22SCD1%22+OR+%22stearoyl-CoA+desaturase%22%29"
+    },
+    {
+      "drug": "Eliglustat",
+      "target_or_indication": "HSPD1",
+      "query_fulltext_epmc": "\"Eliglustat\" AND (\"HSPD1\" OR \"HSP60\")",
+      "query_tiab_epmc": "TITLE_ABS:\"Eliglustat\" AND (TITLE_ABS:\"HSPD1\" OR TITLE_ABS:\"HSP60\")",
+      "query_tiab_pubmed": "\"Eliglustat\"[Title/Abstract] AND (\"HSPD1\"[Title/Abstract] OR \"HSP60\"[Title/Abstract])",
+      "pubmed_tiab_hits": 0,
+      "pubmed_tiab_pmids": [],
+      "epmc_tiab_hits": 0,
+      "epmc_tiab_top_citations": [],
+      "epmc_fulltext_hits": 8,
+      "epmc_fulltext_top_citations": [
+        {
+          "pmid": "33341443",
+          "pmcid": "PMC7753127",
+          "doi": "10.1016/j.ebiom.2020.103166",
+          "pubYear": "2021",
+          "journalTitle": "EBioMedicine",
+          "title": "Impaired autophagy: The collateral damage of lysosomal storage disorders."
+        },
+        {
+          "pmid": "20821054",
+          "pmcid": "PMC3026677",
+          "doi": "10.1007/s10545-010-9178-3",
+          "pubYear": "2011",
+          "journalTitle": "J Inherit Metab Dis",
+          "title": "Determination of cystathionine beta-synthase activity in human plasma by LC-MS/MS: potential use in diagnosis of CBS deficiency."
+        },
+        {
+          "pmid": "39449071",
+          "pmcid": "PMC11515389",
+          "doi": "10.1186/s12967-024-05756-w",
+          "pubYear": "2024",
+          "journalTitle": "J Transl Med",
+          "title": "Human in vitro models for Fabry disease: new paths for unravelling disease mechanisms and therapies."
+        }
+      ],
+      "pubmed_search_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22Eliglustat%22%5BTitle%2FAbstract%5D+AND+%28%22HSPD1%22%5BTitle%2FAbstract%5D+OR+%22HSP60%22%5BTitle%2FAbstract%5D%29",
+      "epmc_search_url": "https://europepmc.org/search?query=%22Eliglustat%22+AND+%28%22HSPD1%22+OR+%22HSP60%22%29"
+    },
+    {
+      "drug": "Cephalothin",
+      "target_or_indication": "HSP90AB1",
+      "query_fulltext_epmc": "\"Cephalothin\" AND (\"HSP90AB1\" OR \"HSP90\")",
+      "query_tiab_epmc": "TITLE_ABS:\"Cephalothin\" AND (TITLE_ABS:\"HSP90AB1\" OR TITLE_ABS:\"HSP90\")",
+      "query_tiab_pubmed": "\"Cephalothin\"[Title/Abstract] AND (\"HSP90AB1\"[Title/Abstract] OR \"HSP90\"[Title/Abstract])",
+      "pubmed_tiab_hits": 0,
+      "pubmed_tiab_pmids": [],
+      "epmc_tiab_hits": 0,
+      "epmc_tiab_top_citations": [],
+      "epmc_fulltext_hits": 12,
+      "epmc_fulltext_top_citations": [
+        {
+          "pmid": "24092857",
+          "pmcid": "PMC3811233",
+          "doi": "10.1128/cmr.00022-13",
+          "pubYear": "2013",
+          "journalTitle": "Clin Microbiol Rev",
+          "title": "Recent advances in understanding enteric pathogenic Escherichia coli."
+        },
+        {
+          "pmid": "18654632",
+          "pmcid": "PMC2453333",
+          "doi": "10.1371/journal.pgen.1000141",
+          "pubYear": "2008",
+          "journalTitle": "PLoS Genet",
+          "title": "Complete genome sequence of the N2-fixing broad host range endophyte Klebsiella pneumoniae 342 and virulence predictions verified in mice."
+        },
+        {
+          "pmid": null,
+          "pmcid": "PMC7138092",
+          "doi": null,
+          "pubYear": "2010",
+          "journalTitle": "J Vet Intern Med",
+          "title": "Research Abstract Program of the 2010 ACVIM Forum"
+        }
+      ],
+      "pubmed_search_url": "https://pubmed.ncbi.nlm.nih.gov/?term=%22Cephalothin%22%5BTitle%2FAbstract%5D+AND+%28%22HSP90AB1%22%5BTitle%2FAbstract%5D+OR+%22HSP90%22%5BTitle%2FAbstract%5D%29",
+      "epmc_search_url": "https://europepmc.org/search?query=%22Cephalothin%22+AND+%28%22HSP90AB1%22+OR+%22HSP90%22%29"
+    }
+  ]
+}

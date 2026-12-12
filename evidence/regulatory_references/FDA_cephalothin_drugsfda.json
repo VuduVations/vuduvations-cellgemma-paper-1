@@ -1,0 +1,60 @@
+{
+  "submissions": [
+    {
+      "submission_type": "SUPPL",
+      "submission_number": "2",
+      "submission_status": "AP",
+      "submission_status_date": "19921112",
+      "submission_class_code": "LABELING",
+      "submission_class_code_description": "Labeling"
+    },
+    {
+      "submission_type": "ORIG",
+      "submission_number": "1",
+      "submission_status": "AP",
+      "submission_status_date": "19870305"
+    },
+    {
+      "submission_type": "SUPPL",
+      "submission_number": "1",
+      "submission_status": "AP",
+      "submission_status_date": "19920325",
+      "submission_class_code": "LABELING",
+      "submission_class_code_description": "Labeling"
+    }
+  ],
+  "application_number": "ANDA062730",
+  "sponsor_name": "BAXTER HLTHCARE",
+  "products": [
+    {
+      "product_number": "002",
+      "reference_drug": "No",
+      "brand_name": "CEPHALOTHIN SODIUM W/ DEXTROSE IN PLASTIC CONTAINER",
+      "active_ingredients": [
+        {
+          "name": "CEPHALOTHIN SODIUM",
+          "strength": "EQ 40MG BASE/ML"
+        }
+      ],
+      "reference_standard": "No",
+      "dosage_form": "INJECTABLE",
+      "route": "INJECTION",
+      "marketing_status": "Discontinued"
+    },
+    {
+      "product_number": "001",
+      "reference_drug": "No",
+      "brand_name": "CEPHALOTHIN SODIUM W/ DEXTROSE IN PLASTIC CONTAINER",
+      "active_ingredients": [
+        {
+          "name": "CEPHALOTHIN SODIUM",
+          "strength": "EQ 20MG BASE/ML"
+        }
+      ],
+      "reference_standard": "No",
+      "dosage_form": "INJECTABLE",
+      "route": "INJECTION",
+      "marketing_status": "Discontinued"
+    }
+  ]
+}

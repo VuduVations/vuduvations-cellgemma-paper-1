@@ -1,0 +1,123 @@
+{
+  "artifact_type": "paper_1_public_case_summary",
+  "case": "LIVE 3",
+  "case_reference": "mcos_audit_20261206T082049Z_2512c2c8de",
+  "recorded_utc": "2026-12-06T08:20:49.102116+00:00",
+  "archived_case_file_sha256": "fb0a12a6d89370816f70bed691aee3d177b341c1d9cf03a213f0be88a7f4d417",
+  "archived_receipt_sha256": "4dacea6cd9ffc73475cc3cded20d156a4dc8575ab0baf46826a05c0c50124a06",
+  "outcome_counts": {
+    "promoted": 2,
+    "assumption_flagged": 0,
+    "hard_vetoed": 0,
+    "below_threshold": 8
+  },
+  "context_reports": [
+    {
+      "cell_line": "TAHOE_CELL_0",
+      "target_gene": "HSP90AB1",
+      "target_direction": "upregulate",
+      "model_id": "google/cellgemma-e4b (MLX-4bit)",
+      "candidates": [
+        {
+          "candidate_name": "NVP-BHG712",
+          "target_gene": "HSP90AB1",
+          "dose_um": 0.5,
+          "predicted_residual_z": 0.647,
+          "predicted_log2fc": 0.2358,
+          "disposition": "promoted",
+          "is_vehicle_control": false
+        },
+        {
+          "candidate_name": "Panobinostat",
+          "target_gene": "HSP90AB1",
+          "dose_um": 1.5,
+          "predicted_residual_z": 0.0,
+          "predicted_log2fc": 0.1387,
+          "disposition": "below_threshold",
+          "is_vehicle_control": false
+        },
+        {
+          "candidate_name": "Trametinib",
+          "target_gene": "HSP90AB1",
+          "dose_um": 0.5,
+          "predicted_residual_z": 0.0,
+          "predicted_log2fc": 0.1387,
+          "disposition": "below_threshold",
+          "is_vehicle_control": false
+        },
+        {
+          "candidate_name": "Vorinostat",
+          "target_gene": "HSP90AB1",
+          "dose_um": 0.5,
+          "predicted_residual_z": 0.0,
+          "predicted_log2fc": 0.1387,
+          "disposition": "below_threshold",
+          "is_vehicle_control": false
+        },
+        {
+          "candidate_name": "DMSO",
+          "target_gene": "HSP90AB1",
+          "dose_um": 0.0,
+          "predicted_residual_z": 0.0,
+          "predicted_log2fc": 0.0,
+          "disposition": "below_threshold",
+          "is_vehicle_control": true
+        }
+      ]
+    },
+    {
+      "cell_line": "K562",
+      "target_gene": "HSP90AB1",
+      "target_direction": "upregulate",
+      "model_id": "google/cellgemma-e4b (MLX-4bit)",
+      "candidates": [
+        {
+          "candidate_name": "Vorinostat",
+          "target_gene": "HSP90AB1",
+          "dose_um": 0.5,
+          "predicted_residual_z": 0.626,
+          "predicted_log2fc": -0.0424,
+          "disposition": "promoted",
+          "is_vehicle_control": false
+        },
+        {
+          "candidate_name": "Panobinostat",
+          "target_gene": "HSP90AB1",
+          "dose_um": 1.5,
+          "predicted_residual_z": 0.0,
+          "predicted_log2fc": -0.1362,
+          "disposition": "below_threshold",
+          "is_vehicle_control": false
+        },
+        {
+          "candidate_name": "Trametinib",
+          "target_gene": "HSP90AB1",
+          "dose_um": 0.5,
+          "predicted_residual_z": 0.016,
+          "predicted_log2fc": -0.1338,
+          "disposition": "below_threshold",
+          "is_vehicle_control": false
+        },
+        {
+          "candidate_name": "NVP-BHG712",
+          "target_gene": "HSP90AB1",
+          "dose_um": 0.5,
+          "predicted_residual_z": -0.751,
+          "predicted_log2fc": -0.2489,
+          "disposition": "below_threshold",
+          "is_vehicle_control": false
+        },
+        {
+          "candidate_name": "DMSO",
+          "target_gene": "HSP90AB1",
+          "dose_um": 0.0,
+          "predicted_residual_z": 0.0,
+          "predicted_log2fc": 0.0,
+          "disposition": "below_threshold",
+          "is_vehicle_control": true
+        }
+      ]
+    }
+  ],
+  "scope_note": "Curated from a saved computational run. Dispositions describe the recorded software screen."
+}

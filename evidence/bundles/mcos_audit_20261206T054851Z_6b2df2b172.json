@@ -1,0 +1,142 @@
+{
+  "artifact_type": "paper_1_public_case_summary",
+  "case": "LIVE 9",
+  "case_reference": "mcos_audit_20261206T054851Z_6b2df2b172",
+  "recorded_utc": "2026-12-06T05:48:51.172940+00:00",
+  "archived_case_file_sha256": "231a23599cc41ddcb95ad90793924dfaf2830b545efe3b2dc16081f1f1084194",
+  "archived_receipt_sha256": "851421780f4654e3a19edc52f988149cd7de8a7a1abecad27e3c207e12d53a20",
+  "outcome_counts": {
+    "promoted": 5,
+    "assumption_flagged": 0,
+    "hard_vetoed": 0,
+    "below_threshold": 8
+  },
+  "context_reports": [
+    {
+      "cell_line": "A549",
+      "target_gene": "IGFBP4",
+      "target_direction": "downregulate",
+      "model_id": "google/cellgemma-e4b (MLX-4bit)",
+      "candidates": [
+        {
+          "candidate_name": "Ribavirin",
+          "target_gene": "IGFBP4",
+          "dose_um": 1.0,
+          "predicted_residual_z": -0.926,
+          "predicted_log2fc": -0.1617,
+          "disposition": "promoted",
+          "is_vehicle_control": false
+        },
+        {
+          "candidate_name": "Cephalothin",
+          "target_gene": "IGFBP4",
+          "dose_um": 1.0,
+          "predicted_residual_z": -0.866,
+          "predicted_log2fc": -0.1528,
+          "disposition": "promoted",
+          "is_vehicle_control": false
+        },
+        {
+          "candidate_name": "Pentazocine",
+          "target_gene": "IGFBP4",
+          "dose_um": 0.2,
+          "predicted_residual_z": -0.804,
+          "predicted_log2fc": -0.1434,
+          "disposition": "promoted",
+          "is_vehicle_control": false
+        },
+        {
+          "candidate_name": "Ondansetron",
+          "target_gene": "IGFBP4",
+          "dose_um": 1.0,
+          "predicted_residual_z": -0.796,
+          "predicted_log2fc": -0.1422,
+          "disposition": "promoted",
+          "is_vehicle_control": false
+        },
+        {
+          "candidate_name": "Praziquantel",
+          "target_gene": "IGFBP4",
+          "dose_um": 0.2,
+          "predicted_residual_z": -0.741,
+          "predicted_log2fc": -0.1339,
+          "disposition": "promoted",
+          "is_vehicle_control": false
+        },
+        {
+          "candidate_name": "Vaborbactam",
+          "target_gene": "IGFBP4",
+          "dose_um": 1.0,
+          "predicted_residual_z": 0.0,
+          "predicted_log2fc": -0.0229,
+          "disposition": "below_threshold",
+          "is_vehicle_control": false
+        },
+        {
+          "candidate_name": "Eliglustat",
+          "target_gene": "IGFBP4",
+          "dose_um": 1.0,
+          "predicted_residual_z": -0.415,
+          "predicted_log2fc": -0.0851,
+          "disposition": "below_threshold",
+          "is_vehicle_control": false
+        },
+        {
+          "candidate_name": "Bupivacaine",
+          "target_gene": "IGFBP4",
+          "dose_um": 1.0,
+          "predicted_residual_z": -0.415,
+          "predicted_log2fc": -0.0851,
+          "disposition": "below_threshold",
+          "is_vehicle_control": false
+        },
+        {
+          "candidate_name": "Pinacidil Anhydrous",
+          "target_gene": "IGFBP4",
+          "dose_um": 1.0,
+          "predicted_residual_z": -0.178,
+          "predicted_log2fc": -0.0495,
+          "disposition": "below_threshold",
+          "is_vehicle_control": false
+        },
+        {
+          "candidate_name": "Fluphenazine Decanoate",
+          "target_gene": "IGFBP4",
+          "dose_um": 1.0,
+          "predicted_residual_z": -0.335,
+          "predicted_log2fc": -0.0731,
+          "disposition": "below_threshold",
+          "is_vehicle_control": false
+        },
+        {
+          "candidate_name": "Feprazone",
+          "target_gene": "IGFBP4",
+          "dose_um": 0.5,
+          "predicted_residual_z": 0.0,
+          "predicted_log2fc": -0.0229,
+          "disposition": "below_threshold",
+          "is_vehicle_control": false
+        },
+        {
+          "candidate_name": "Sorivudine",
+          "target_gene": "IGFBP4",
+          "dose_um": 0.5,
+          "predicted_residual_z": 0.0,
+          "predicted_log2fc": -0.0229,
+          "disposition": "below_threshold",
+          "is_vehicle_control": false
+        },
+        {
+          "candidate_name": "DMSO",
+          "target_gene": "IGFBP4",
+          "dose_um": 0.0,
+          "predicted_residual_z": 0.0,
+          "predicted_log2fc": 0.0,
+          "disposition": "below_threshold",
+          "is_vehicle_control": true
+        }
+      ]
+    }
+  ],
+  "scope_note": "Curated from a saved computational run. Dispositions describe the recorded software screen."
+}

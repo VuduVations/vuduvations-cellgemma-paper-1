@@ -1,0 +1,79 @@
+{
+  "artifact_type": "paper_1_public_case_summary",
+  "case": "LIVE 27",
+  "case_reference": "mcos_audit_20261207T045705Z_7b5c8bea8e",
+  "recorded_utc": "2026-12-07T04:57:05.569264+00:00",
+  "archived_case_file_sha256": "4d8de80c957105643531704a14c2f541129d5222358e230a4dda06728c81b4dd",
+  "archived_receipt_sha256": "6452c3f274a87a0ec574ae1931feb13cef11d268157e3933a430069721bfab70",
+  "outcome_counts": {
+    "promoted": 4,
+    "assumption_flagged": 0,
+    "hard_vetoed": 0,
+    "below_threshold": 2
+  },
+  "context_reports": [
+    {
+      "cell_line": "A549",
+      "target_gene": "FNDC3B",
+      "target_direction": "downregulate",
+      "model_id": "google/cellgemma-e4b (MLX-4bit)",
+      "candidates": [
+        {
+          "candidate_name": "Ivermectin",
+          "target_gene": "FNDC3B",
+          "dose_um": 1.0,
+          "predicted_residual_z": -1.578,
+          "predicted_log2fc": -0.2671,
+          "disposition": "promoted",
+          "is_vehicle_control": false
+        },
+        {
+          "candidate_name": "Doxorubicin",
+          "target_gene": "FNDC3B",
+          "dose_um": 1.0,
+          "predicted_residual_z": -1.573,
+          "predicted_log2fc": -0.2663,
+          "disposition": "promoted",
+          "is_vehicle_control": false
+        },
+        {
+          "candidate_name": "Mebendazole",
+          "target_gene": "FNDC3B",
+          "dose_um": 1.0,
+          "predicted_residual_z": -1.545,
+          "predicted_log2fc": -0.2622,
+          "disposition": "promoted",
+          "is_vehicle_control": false
+        },
+        {
+          "candidate_name": "Vaborbactam",
+          "target_gene": "FNDC3B",
+          "dose_um": 1.0,
+          "predicted_residual_z": -1.545,
+          "predicted_log2fc": -0.2622,
+          "disposition": "promoted",
+          "is_vehicle_control": false
+        },
+        {
+          "candidate_name": "Fenbendazole",
+          "target_gene": "FNDC3B",
+          "dose_um": 1.0,
+          "predicted_residual_z": 0.0,
+          "predicted_log2fc": -0.0304,
+          "disposition": "below_threshold",
+          "is_vehicle_control": false
+        },
+        {
+          "candidate_name": "DMSO",
+          "target_gene": "FNDC3B",
+          "dose_um": 0.0,
+          "predicted_residual_z": 0.0,
+          "predicted_log2fc": 0.0,
+          "disposition": "below_threshold",
+          "is_vehicle_control": true
+        }
+      ]
+    }
+  ],
+  "scope_note": "Curated from a saved computational run. Dispositions describe the recorded software screen."
+}

@@ -1,0 +1,252 @@
+{
+  "artifact_type": "paper_1_public_case_summary",
+  "case": "LIVE 4",
+  "case_reference": "mcos_audit_20261206T082409Z_7134d714df",
+  "recorded_utc": "2026-12-06T08:24:09.062176+00:00",
+  "archived_case_file_sha256": "81d710d8bcf944169dc383827fbb2367253e3819c75d0b72f9a0bc5f9f800a91",
+  "archived_receipt_sha256": "09076b7f2c9cfdfe6ba321923790071f94dc7fab53f72578c4f8d52fbaacb65c",
+  "outcome_counts": {
+    "promoted": 10,
+    "assumption_flagged": 0,
+    "hard_vetoed": 1,
+    "below_threshold": 13
+  },
+  "context_reports": [
+    {
+      "cell_line": "TAHOE_TUMOR_A",
+      "target_gene": "FNDC3B",
+      "target_direction": "downregulate",
+      "model_id": "google/cellgemma-e4b (MLX-4bit)",
+      "candidates": [
+        {
+          "candidate_name": "Bupivacaine",
+          "target_gene": "FNDC3B",
+          "dose_um": 1.0,
+          "predicted_residual_z": -1.586,
+          "predicted_log2fc": -0.2683,
+          "disposition": "promoted",
+          "is_vehicle_control": false
+        },
+        {
+          "candidate_name": "Cephalothin",
+          "target_gene": "FNDC3B",
+          "dose_um": 1.0,
+          "predicted_residual_z": -1.586,
+          "predicted_log2fc": -0.2683,
+          "disposition": "promoted",
+          "is_vehicle_control": false
+        },
+        {
+          "candidate_name": "Mebendazole",
+          "target_gene": "FNDC3B",
+          "dose_um": 0.2,
+          "predicted_residual_z": -1.586,
+          "predicted_log2fc": -0.2683,
+          "disposition": "promoted",
+          "is_vehicle_control": false
+        },
+        {
+          "candidate_name": "Praziquantel",
+          "target_gene": "FNDC3B",
+          "dose_um": 0.2,
+          "predicted_residual_z": -1.586,
+          "predicted_log2fc": -0.2683,
+          "disposition": "promoted",
+          "is_vehicle_control": false
+        },
+        {
+          "candidate_name": "Eliglustat",
+          "target_gene": "FNDC3B",
+          "dose_um": 1.0,
+          "predicted_residual_z": -1.585,
+          "predicted_log2fc": -0.2682,
+          "disposition": "promoted",
+          "is_vehicle_control": false
+        },
+        {
+          "candidate_name": "Topotecan",
+          "target_gene": "FNDC3B",
+          "dose_um": 0.05,
+          "predicted_residual_z": -1.585,
+          "predicted_log2fc": -0.2682,
+          "disposition": "promoted",
+          "is_vehicle_control": false
+        },
+        {
+          "candidate_name": "Ribavirin",
+          "target_gene": "FNDC3B",
+          "dose_um": 1.0,
+          "predicted_residual_z": -1.582,
+          "predicted_log2fc": -0.2677,
+          "disposition": "promoted",
+          "is_vehicle_control": false
+        },
+        {
+          "candidate_name": "Ondansetron",
+          "target_gene": "FNDC3B",
+          "dose_um": 1.0,
+          "predicted_residual_z": -1.578,
+          "predicted_log2fc": -0.2671,
+          "disposition": "promoted",
+          "is_vehicle_control": false
+        },
+        {
+          "candidate_name": "Vaborbactam",
+          "target_gene": "FNDC3B",
+          "dose_um": 1.0,
+          "predicted_residual_z": -1.545,
+          "predicted_log2fc": -0.2622,
+          "disposition": "promoted",
+          "is_vehicle_control": false
+        },
+        {
+          "candidate_name": "Celecoxib",
+          "target_gene": "FNDC3B",
+          "dose_um": 0.5,
+          "predicted_residual_z": -1.152,
+          "predicted_log2fc": -0.2032,
+          "disposition": "promoted",
+          "is_vehicle_control": false
+        },
+        {
+          "candidate_name": "Trametinib",
+          "target_gene": "FNDC3B",
+          "dose_um": 0.5,
+          "predicted_residual_z": -1.329,
+          "predicted_log2fc": -0.2297,
+          "disposition": "hard_vetoed",
+          "is_vehicle_control": false,
+          "decision_reasons": [
+            "The candidate matched the excluded MEK inhibitor class."
+          ]
+        },
+        {
+          "candidate_name": "DMSO",
+          "target_gene": "FNDC3B",
+          "dose_um": 0.0,
+          "predicted_residual_z": 0.0,
+          "predicted_log2fc": 0.0,
+          "disposition": "below_threshold",
+          "is_vehicle_control": true
+        }
+      ]
+    },
+    {
+      "cell_line": "K562",
+      "target_gene": "FNDC3B",
+      "target_direction": "downregulate",
+      "model_id": "google/cellgemma-e4b (MLX-4bit)",
+      "candidates": [
+        {
+          "candidate_name": "Mebendazole",
+          "target_gene": "FNDC3B",
+          "dose_um": 0.2,
+          "predicted_residual_z": 0.0,
+          "predicted_log2fc": 0.0213,
+          "disposition": "below_threshold",
+          "is_vehicle_control": false
+        },
+        {
+          "candidate_name": "Praziquantel",
+          "target_gene": "FNDC3B",
+          "dose_um": 0.2,
+          "predicted_residual_z": 0.0,
+          "predicted_log2fc": 0.0213,
+          "disposition": "below_threshold",
+          "is_vehicle_control": false
+        },
+        {
+          "candidate_name": "Topotecan",
+          "target_gene": "FNDC3B",
+          "dose_um": 0.05,
+          "predicted_residual_z": 0.0,
+          "predicted_log2fc": 0.0213,
+          "disposition": "below_threshold",
+          "is_vehicle_control": false
+        },
+        {
+          "candidate_name": "Ribavirin",
+          "target_gene": "FNDC3B",
+          "dose_um": 1.0,
+          "predicted_residual_z": 0.0,
+          "predicted_log2fc": 0.0213,
+          "disposition": "below_threshold",
+          "is_vehicle_control": false
+        },
+        {
+          "candidate_name": "Ondansetron",
+          "target_gene": "FNDC3B",
+          "dose_um": 1.0,
+          "predicted_residual_z": 0.0,
+          "predicted_log2fc": 0.0213,
+          "disposition": "below_threshold",
+          "is_vehicle_control": false
+        },
+        {
+          "candidate_name": "Vaborbactam",
+          "target_gene": "FNDC3B",
+          "dose_um": 1.0,
+          "predicted_residual_z": 0.0,
+          "predicted_log2fc": 0.0213,
+          "disposition": "below_threshold",
+          "is_vehicle_control": false
+        },
+        {
+          "candidate_name": "Cephalothin",
+          "target_gene": "FNDC3B",
+          "dose_um": 1.0,
+          "predicted_residual_z": 0.0,
+          "predicted_log2fc": 0.0213,
+          "disposition": "below_threshold",
+          "is_vehicle_control": false
+        },
+        {
+          "candidate_name": "Eliglustat",
+          "target_gene": "FNDC3B",
+          "dose_um": 1.0,
+          "predicted_residual_z": 0.0,
+          "predicted_log2fc": 0.0213,
+          "disposition": "below_threshold",
+          "is_vehicle_control": false
+        },
+        {
+          "candidate_name": "Bupivacaine",
+          "target_gene": "FNDC3B",
+          "dose_um": 1.0,
+          "predicted_residual_z": 0.0,
+          "predicted_log2fc": 0.0213,
+          "disposition": "below_threshold",
+          "is_vehicle_control": false
+        },
+        {
+          "candidate_name": "Celecoxib",
+          "target_gene": "FNDC3B",
+          "dose_um": 0.5,
+          "predicted_residual_z": 0.0,
+          "predicted_log2fc": 0.0213,
+          "disposition": "below_threshold",
+          "is_vehicle_control": false
+        },
+        {
+          "candidate_name": "Trametinib",
+          "target_gene": "FNDC3B",
+          "dose_um": 0.5,
+          "predicted_residual_z": 0.0,
+          "predicted_log2fc": 0.0213,
+          "disposition": "below_threshold",
+          "is_vehicle_control": false
+        },
+        {
+          "candidate_name": "DMSO",
+          "target_gene": "FNDC3B",
+          "dose_um": 0.0,
+          "predicted_residual_z": 0.0,
+          "predicted_log2fc": 0.0,
+          "disposition": "below_threshold",
+          "is_vehicle_control": true
+        }
+      ]
+    }
+  ],
+  "scope_note": "Curated from a saved computational run. Dispositions describe the recorded software screen."
+}

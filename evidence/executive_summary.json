@@ -1,0 +1,105 @@
+{
+  "schema": "vuduvations.mcos.scholarly_executive_summary.v4.1_r2",
+  "version": "V4.1-r2",
+  "mode": "SCHOLARLY_READ_ONLY_COMPANION",
+  "generated_at_utc": "2026-12-08T04:48:15.013544+00:00",
+  "epistemic_notice": "All CellGemma, AutoDock Vina, and Boltz-2 outputs are in-silico computational hypotheses prioritizing independent laboratory validation; they are not wet-lab proof, clinical validation, or medical advice.",
+  "screening_stages_scope": {
+    "stage1_primary_library_sweep": {
+      "total_ledger_records": 2026,
+      "seeded_prior_wave_records": 120,
+      "uploaded_library_wave_records": 1906,
+      "missing_first_approval_records": 301,
+      "profile_and_target_evaluated": "Uploaded-library waves evaluated only the first cell-line profile ([0], TAHOE_TUMOR_A / A549) and first target gene ([0], FNDC3B); the ledger also includes 120 seeded prior-wave records (wave='batch3_prior'). The 2,026-compound library was NOT screened exhaustively across all eight cancer models."
+    },
+    "stage2_eight_model_followup": {
+      "models_evaluated": 8,
+      "cell_lines": [
+        "A549",
+        "NCI-H460",
+        "PANC-1",
+        "HS-578T",
+        "BT-474",
+        "HT-29",
+        "HepG2",
+        "K562"
+      ],
+      "scope": "Targeted follow-up of shortlisted compounds and benchmark subsets in 5-cell heterogeneity panels, dose ladders, seed replicates, and pinned audit bundles."
+    }
+  },
+  "kpis": {
+    "stage1_chembl_max_phase4_ledger_records": 2026,
+    "stage1_seeded_prior_records": 120,
+    "stage1_uploaded_wave_records": 1906,
+    "stage1_records_missing_first_approval": 301,
+    "stage2_followup_models_evaluated": 8,
+    "stage2_models_with_tier1_graduated_rows": 4,
+    "tier1_graduated_compounds": 5,
+    "tier1_graduated_rows": 13,
+    "single_cell_outliers_downgraded": 2,
+    "atlas_total_points": 141,
+    "atlas_rows_with_validation_study_file": 87,
+    "atlas_rows_with_linked_audit_bundle": 79,
+    "atlas_bt474_display_proxy_points": 12,
+    "literature_raw_zero_hit_pairs": 30,
+    "literature_archived_no_direct_report_pairs": 31,
+    "literature_audited_total": 33,
+    "alphafold_proteins": 19,
+    "vina_docked": 13,
+    "vina_blocked_disordered": 3,
+    "boltz_complexes": 8,
+    "best_boltz_tier1_iptm": 0.972,
+    "pinned_audit_bundles_in_zip": 28
+  },
+  "tier1_graduation_summary": {
+    "rule": "Row-level tier1_graduated requires >= 3/5 (>= 60%) independent single cells with modeled CellGemma residual z <= -0.5 in the archived 5-cell heterogeneity study for that cell line, excluding compounds under an active pharmacokinetic/QTc hold (Ondansetron on A549). Zero ad-hoc per-gene whitelists applied. Every 5-cell row sets source_file and validation_study_file directly to its 5-cell study JSON; linked single-cell audit bundles are retained separately in linked_bundle_file.",
+    "compounds": [
+      "Cephalothin",
+      "Eliglustat",
+      "Pentazocine",
+      "Praziquantel",
+      "Vaborbactam"
+    ],
+    "cell_lines": [
+      "A549",
+      "NCI-H460",
+      "PANC-1",
+      "HS-578T"
+    ],
+    "row_tally_by_cell_line": {
+      "A549": 5,
+      "NCI-H460": 4,
+      "PANC-1": 1,
+      "HS-578T": 3
+    },
+    "row_tally_by_compound": {
+      "Cephalothin": 2,
+      "Eliglustat": 1,
+      "Pentazocine": 5,
+      "Praziquantel": 1,
+      "Vaborbactam": 4
+    }
+  },
+  "regulatory_and_exposure_summary": {
+    "library_selection_criterion": "EMBL-EBI ChEMBL max_phase=4, molecule_type='Small molecule', mw_freebase<=650 Da, single-component SMILES <=400 chars (no pool-wide US FDA active-marketing verification).",
+    "vaborbactam_free_cmax_verified": {
+      "source": "regulatory_references/FDA_vaborbactam_openFDA_label.json (NDA209776, Vabomere meropenem-vaborbactam IV combo)",
+      "healthy_adult_total_cmax_mg_l": 55.6,
+      "healthy_adult_total_cmax_um": 187.1,
+      "plasma_protein_binding_pct": 33,
+      "healthy_adult_unbound_cmax_um": 125.4,
+      "patient_total_cmax_mg_l": 71.3,
+      "patient_unbound_cmax_um": 160.8,
+      "ratio_vs_1_0_um_working_dose": 125.4,
+      "ratio_vs_0_10_um_med": 1254.0
+    },
+    "other_graduated_leads_note": "Favorable unbound Cmax headroom at 0.10-1.0 uM is NOT established by archived labels for the other four graduated leads: Eliglustat (NDA205494, 76-83% PPB, 12.1-25.0 ng/mL EM Cmax) yields ~0.005-0.015 uM unbound Cmax in CYP2D6 EMs (below 0.05-1.0 uM); Praziquantel (ANDA208820) reports total Cmax 0.83 +/- 0.52 mcg/mL (~2.66 uM total) without label PPB; Pentazocine (ANDA075735) lacks a label PK/PPB section; Cephalothin (ANDA062730) is US-discontinued with no label PK archived."
+  },
+  "boltz2_affinity_policy": "Boltz-2 v2.2.1 optional binding-affinity head completed on SIGMAR1 x Pentazocine (ipTM=0.971, affinity_probability_binary=0.2744) and stalled on Apple Silicon MPS on subsequent complexes; intentionally omitted on the remaining 7/8 complexes. All 8/8 3D co-folded structures and ipTM/pTM/pLDDT confidence metrics completed and are archived.",
+  "provenance_legend": {
+    "modeled_cellgemma_z": "In-silico single-cell perturbation z-score from local google/cellgemma-e4b (4-bit MLX).",
+    "recurrence_display_proxy": "Non-modeled visualization coordinate derived solely from multi-cell recurrence count (BT-474 atlas rows; z_score=null).",
+    "external_experimental_reference": "Published external datasets (DepMap CRISPR via Open Targets GraphQL v4, HPA, ChEMBL, Tahoe-100M, openFDA/Drugs@FDA, PubMed/Europe PMC).",
+    "reduced_structural_trace": "C-alpha protein backbone traces, ligand heavy atoms/bonds, contact summaries, and SHA-256 digests of local .cif/.pdbqt files."
+  }
+}
